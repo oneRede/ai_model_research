@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：35 篇文章**。最近一次同步：2026-08-21。
+> **当前规模：36 篇文章**。最近一次同步：2026-08-21。
 ---
 
 ## 📚 文章索引
@@ -636,9 +636,27 @@
   - 项目作用域搜索：轻量级数据源引用（不复制），用户默认项目自动限定范围
 - **技术价值**：A 级（完整的企业级 RAG 系统工程实践，15,000 次/天生产验证）
 
+### 36. 分离式推理：专用硬件如何重塑 AI 推理架构
+- **原标题**：Disaggregated Inference
+- **作者**：Sarah Chieng
+- **日期**：2026
+- **类型**：技术博客
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-disaggregated-inference-translation.md](../works/cerebras-disaggregated-inference-translation.md)
+- **原文**：https://www.cerebras.ai/blog/disaggregated-inference
+- **核心创新**：
+  - 分离式推理架构：将 LLM 推理的 prefill（预填充）和 decode（解码）阶段分离到不同硬件
+  - 异构分离：prefill 使用计算优化型硬件，decode 使用内存带宽优化型硬件
+  - AWS + Cerebras 合作案例：AWS Trainium（prefill）+ Cerebras CS-3/WSE-3（decode）
+  - Cerebras WSE-3：世界最大芯片，4 万亿晶体管，90 万 AI 核心，44GB 片上 SRAM，21 PB/s 内存带宽
+  - 性能突破：5× token 吞吐量提升，4.5× P95 延迟改善，1000-2000× 内存带宽优势（vs NVIDIA B200）
+  - 消除预填充停顿：彻底解决尾部延迟问题，智能体响应从 30 秒降至 3 秒
+  - 行业趋势：AWS、NVIDIA（收购 Groq）、Oracle、Azure 等主要厂商都在转向分离式架构
+- **技术价值**：A 级（推理系统架构重大创新，异构硬件优化，云规模工程实践）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 35 篇）
+## 🔍 观察项 / 候选材料（不计入 36 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
