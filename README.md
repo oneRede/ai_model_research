@@ -46,13 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（37 篇）
+### 翻译作品（39 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | Kimi K3：开放前沿智能 | 技术报告 | 2026-07-27 | [works/kimi-k3-open-frontier-intelligence.md](works/kimi-k3-open-frontier-intelligence.md) |
 | 在 NVIDIA GB300 NVL72 上创造 MoE 预训练世界记录 | 技术博客 | 2026-07-21 | [works/nvidia-gb300-moe-training-world-record.md](works/nvidia-gb300-moe-training-world-record.md) |
-| 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能 | 技术博客 | 2026-08-21 | [works/nvidia-dsx-maxlps-translation.md](works/nvidia-dsx-maxlps-translation.md) |
 | OlmoEarth 平台：行星级地理空间推理 | 技术博客 | 2026-07-28 | [works/olmoearth-infrastructure-translation.md](works/olmoearth-infrastructure-translation.md) |
 | CoSA：通过代理-内核协同设计的稀疏注意力加速长上下文推理 | 学术论文 | 2026-07-28 | [works/cosa-sparse-attention-translation.md](works/cosa-sparse-attention-translation.md) |
 | ForgetBench: 大语言模型长期参数记忆遗忘动态基准 | 学术论文 | 2026-07-29 | [works/forgetbench-translation.md](works/forgetbench-translation.md) |
@@ -89,6 +88,7 @@ ai_application_research/
 | 分离式推理：专用硬件如何重塑 AI 推理架构 | 技术博客 | 2026 | [works/cerebras-disaggregated-inference-translation.md](works/cerebras-disaggregated-inference-translation.md) |
 | Sentence Transformers 中的多向量（晚期交互）嵌入模型 | 技术教程 | 2026-08-18 | [works/multi-vector-encoder-translation.md](works/multi-vector-encoder-translation.md) |
 | 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速 | 技术博客 | 2026-08-20 | [works/liquid-ai-lfm25-dspark-translation.md](works/liquid-ai-lfm25-dspark-translation.md) |
+| 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能 | 技术博客 | 2026-08-21 | [works/nvidia-dsx-maxlps-translation.md](works/nvidia-dsx-maxlps-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
