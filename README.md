@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（40 篇）
+### 翻译作品（41 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -90,6 +90,7 @@ ai_application_research/
 | 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速 | 技术博客 | 2026-08-20 | [works/liquid-ai-lfm25-dspark-translation.md](works/liquid-ai-lfm25-dspark-translation.md) |
 | 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能 | 技术博客 | 2026-08-21 | [works/nvidia-dsx-maxlps-translation.md](works/nvidia-dsx-maxlps-translation.md) |
 | 指挥者与引擎：通往协同设计推理之路 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19762-translation.md](works/arxiv-2509-19762-translation.md) |
+| DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码 | 学术论文 | 2025-05-25 | [works/arxiv-2505-19201-translation.md](works/arxiv-2505-19201-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

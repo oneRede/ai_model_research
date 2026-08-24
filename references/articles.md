@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：40 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：41 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -738,9 +738,34 @@
   - 协同设计愿景：从固定模板转向动态编排，模型能力工具化（规划、分解、验证、反思），编排者从"提示器"升级为"计算思维的编排者"
 - **技术价值**：A 级（推理优化工程实践方法论，中小模型超越大模型的系统级解决方案，完整消融实验与开源承诺）
 
+### 41. DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码
+- **原标题**：DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding
+- **作者**：Yunhai Hu, Tianhua Xia, Zining Liu, Rahul Raman, Xingyu Liu, Bo Bao, Eric Sather, Vithursan Thangarasa, Sai Qian Zhang
+- **日期**：2025-05-25
+- **类型**：学术论文
+- **来源**：arXiv:2505.19201
+- **译文**：[works/arxiv-2505-19201-translation.md](../works/arxiv-2505-19201-translation.md)
+- **原文**：https://arxiv.org/abs/2505.19201
+- **代码**：https://github.com/SAI-Lab-NYU/DREAM.git
+- **核心创新**：
+  - 专为视觉-语言模型（VLM）设计的推测解码框架，解决 VLM 推理加速难题
+  - 交叉注意力机制：将目标模型中间特征注入草稿模型，使用草稿 token 嵌入作为查询检索缓存目标特征，保持多模态信息完整性
+  - 熵自适应特征选择：动态选择注意力熵最低的中间层特征监督草稿模型训练，提升预测准确性和 token 接受长度
+  - 视觉 token 压缩：基于目标模型注意力权重计算重要性分数，保留 75% 关键视觉 tokens，实现 7% 额外加速
+  - 三重损失函数：最终层特征对齐（$\mathcal{L}_{feat}$）+ 中间层蒸馏（$\mathcal{L}_{intermed}$）+ KL 散度（$\mathcal{L}_{\mathrm{KL}}$）
+  - 树形解码：宽度 k=4、深度 6、最大草稿长度 32 tokens，结合 EAGLE-2 的 top-k 重排序和树掩码策略
+- **实验结果**：
+  - 模型覆盖：LLaVA-v1.6-Vicuna-7B/13B、Pixtral-12B、SmolVLM-2B、Gemma3-12B
+  - 基准测试：MMT-Bench、SEED-Bench-2、ScienceQA、OCRBench、ChartQA、MathVista
+  - 加速比：相比传统解码实现 1.5×-3.6× 加速，比 EAGLE-2 提升 20%-40%
+  - 最佳性能：LLaVA-v1.6-Vicuna-13B 上达到 3.68× 加速（MMT-Bench, T=0）
+  - Token 接受长度：平均 τ=2.36-5.51，显著优于 SPD、Kangaroo、Medusa、Hydra、EAGLE 1/2
+  - 消融实验：交叉注意力机制贡献最大（移除后性能下降 52%-68%），动态熵选择优于静态层选择
+- **技术价值**：A 级（VLM 推测解码领域填补空白，系统化方法论，5 个 VLM × 6 个基准 × 6 个基线的完整验证）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 40 篇）
+## 🔍 观察项 / 候选材料（不计入 41 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
