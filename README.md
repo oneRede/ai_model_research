@@ -91,6 +91,7 @@ ai_application_research/
 | 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能 | 技术博客 | 2026-08-21 | [works/nvidia-dsx-maxlps-translation.md](works/nvidia-dsx-maxlps-translation.md) |
 | 指挥者与引擎：通往协同设计推理之路 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19762-translation.md](works/arxiv-2509-19762-translation.md) |
 | DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码 | 学术论文 | 2025-05-25 | [works/arxiv-2505-19201-translation.md](works/arxiv-2505-19201-translation.md) |
+| 别偷懒：CompleteP 实现计算高效的深度 Transformer | 学术论文 | 2025-05-02 | [works/arxiv-2505-01618-translation.md](works/arxiv-2505-01618-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
