@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（36 篇）
+### 翻译作品（37 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -86,6 +86,7 @@ ai_application_research/
 | AI 推理的经济学：何时「思考」反而拖累性能 | 技术分析 | 2026 年初 | [works/cerebras-economics-ai-reasoning-translation.md](works/cerebras-economics-ai-reasoning-translation.md) |
 | Cerebras 如何构建企业知识库 | 工程实践 | 2026 | [works/cerebras-kb-build-translation.md](works/cerebras-kb-build-translation.md) |
 | 分离式推理：专用硬件如何重塑 AI 推理架构 | 技术博客 | 2026 | [works/cerebras-disaggregated-inference-translation.md](works/cerebras-disaggregated-inference-translation.md) |
+| Sentence Transformers 中的多向量（晚期交互）嵌入模型 | 技术教程 | 2026-08-18 | [works/multi-vector-encoder-translation.md](works/multi-vector-encoder-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

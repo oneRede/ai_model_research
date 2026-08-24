@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：36 篇文章**。最近一次同步：2026-08-21。
+> **当前规模：37 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -654,9 +654,30 @@
   - 行业趋势：AWS、NVIDIA（收购 Groq）、Oracle、Azure 等主要厂商都在转向分离式架构
 - **技术价值**：A 级（推理系统架构重大创新，异构硬件优化，云规模工程实践）
 
+### 37. Sentence Transformers 中的多向量（晚期交互）嵌入模型
+- **原标题**：Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers
+- **作者**：Hugging Face
+- **日期**：2026-08-18
+- **类型**：技术教程
+- **来源**：Hugging Face 官方博客
+- **译文**：[works/multi-vector-encoder-translation.md](../works/multi-vector-encoder-translation.md)
+- **原文**：https://huggingface.co/blog/multi-vector-encoder
+- **核心创新**：
+  - Sentence Transformers v6.0 引入 MultiVectorEncoder，支持 ColBERT 风格的晚期交互检索
+  - Token 级匹配：为每个 token 保留一个向量，避免单向量模型的信息压缩损失
+  - MaxSim 算子：查询 token 与文档 token 的细粒度交互，软对齐机制
+  - 多模态统一：同一 API 支持文本、图像、音频、视频检索
+  - 4 种向量数据库索引方案：fast-plaid（PLAID 索引）、Qdrant、Weaviate、Vespa
+  - Token Pooling 压缩技术：2-5× 索引压缩，性能损失 <1%
+  - 推理优化：Flash Attention fp16（2.44× 吞吐量）、OpenVINO int8
+  - 视觉文档检索：ColPali 模型直接匹配页面图像，无需 OCR
+  - 80+ 个支持的模型列表，30+ 个完整代码示例
+  - NanoBEIR 评估：LateOn vs DenseOn 对比验证（0.6868 vs 0.6764）
+- **技术价值**：A 级（晚期交互检索系统性介绍，完整实践指南，多模态统一框架）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 36 篇）
+## 🔍 观察项 / 候选材料（不计入 37 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
