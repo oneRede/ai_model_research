@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（42 篇）
+### 翻译作品（43 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -92,6 +92,7 @@ ai_application_research/
 | 指挥者与引擎：通往协同设计推理之路 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19762-translation.md](works/arxiv-2509-19762-translation.md) |
 | DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码 | 学术论文 | 2025-05-25 | [works/arxiv-2505-19201-translation.md](works/arxiv-2505-19201-translation.md) |
 | 别偷懒：CompleteP 实现计算高效的深度 Transformer | 学术论文 | 2025-05-02 | [works/arxiv-2505-01618-translation.md](works/arxiv-2505-01618-translation.md) |
+| PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能 | 学术论文 | 2025-10-27 | [works/arxiv-2510-23198-translation.md](works/arxiv-2510-23198-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

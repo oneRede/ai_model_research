@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：42 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：43 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -788,9 +788,27 @@
   - 硬件平台：Cerebras CS-3 系统，最大训练规模 1.9B 参数 × 30B tokens
 - **技术价值**：A 级（解决深度模型训练的根本性问题，完整理论框架 + 大规模实验验证 + 开源实现，填补参数化方法技术空白）
 
+### 43. PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能
+- **原标题**：PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets
+- **作者**：Avraham Sheinin, Natalia Vassilieva, Shaheer Muhammad (Cerebras Systems), Preslav Nakov (MBZUAI)
+- **日期**：2025-10-27
+- **类型**：学术论文
+- **来源**：arXiv:2510.23198
+- **译文**：[works/arxiv-2510-23198-translation.md](../works/arxiv-2510-23198-translation.md)
+- **原文**：https://arxiv.org/abs/2510.23198
+- **核心创新**：
+  - 将预训练预算（PTPP，tokens-per-parameter）作为显式变量纳入 CPT 缩放定律，实现跨预算预测
+  - 三种 PTPP-aware 公式形式：加性先验（下界调节）、门控数据指数（学习曲线形状调节）、门控+下界（双重作用）
+  - 早期阶段预测验证：在 PTPP={15,31} 上拟合的定律准确预测 PTPP=279 的目标损失，优于 PTPP-agnostic 基线
+  - 锚点机制：在评估阶段添加 20 个小规模（241M）校准点，以低成本提升预测精度（斜率→1）
+  - 多语言实验：英语/阿拉伯语→法语适应，跨 4 个模型规模（241M-8.1B）和 3 个回放比例验证
+  - 约束优化应用：在计算限制下规划最优回放比例（34%）和适应 token 预算（8.9 ATPP），同时满足目标性能和遗忘约束
+  - 实验发现：PTPP 同时影响损失下界和适应效率；首选函数形式依赖领域和监督程度；少样本锚点有效提升校准
+- **技术价值**：A 级（CPT 缩放定律预测能力重大突破，填补跨预算预测空白，方法论完整且具备实践指导价值）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 42 篇）
+## 🔍 观察项 / 候选材料（不计入 43 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
