@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：41 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：42 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -763,9 +763,34 @@
   - 消融实验：交叉注意力机制贡献最大（移除后性能下降 52%-68%），动态熵选择优于静态层选择
 - **技术价值**：A 级（VLM 推测解码领域填补空白，系统化方法论，5 个 VLM × 6 个基准 × 6 个基线的完整验证）
 
+### 42. 别偷懒：CompleteP 实现计算高效的深度 Transformer
+- **原标题**：Don't be lazy: CompleteP enables compute-efficient deep transformers
+- **作者**：Nolan Dey, Bin Claire Zhang, Lorenzo Noci, Mufan Li, Blake Bordelon, Shane Bergsma, Cengiz Pehlevan, Boris Hanin, Joel Hestness
+- **日期**：2025-05-02（v4: 2026-01-19）
+- **类型**：学术论文
+- **来源**：arXiv:2505.01618v4
+- **译文**：[works/arxiv-2505-01618-translation.md](../works/arxiv-2505-01618-translation.md)
+- **原文**：https://arxiv.org/abs/2505.01618
+- **代码**：https://github.com/EleutherAI/nanoGPT-mup/tree/completep
+- **核心创新**：
+  - CompleteP 参数化方法：设置残差缩放因子 α=1，首次实现深度方向的超参数迁移（depth-wise HP transfer）
+  - 三个理论必要条件（desiderata）：稳定初始化 + 最大残差流更新 + 完全特征学习（非懒惰学习）
+  - 懒惰学习（lazy learning）诊断：证明 α=0.5 和 μP 存在懒惰学习问题，只有 α=1 实现所有层的完全特征学习
+  - 扩展参数化规则：LayerNorm 学习率 η_base · m_L^(α-1)，AdamW 权重衰减 λ_base · m_N，AdamW ε 参数动态调整
+  - 计算最优形状重新审视：CompleteP 使 N:L≈10 保持计算最优（μP 需要 N:L≈39），为低内存硬件的权重流式传输场景提供更大灵活性
+- **实验结果**：
+  - 深度范围：2-128 层（超过 LLaMA-405B 的 126 层），宽度 256-1984
+  - 模型规模：75M-1.9B 参数（非嵌入参数），20 TPP 和 200 TPP 两种训练预算
+  - 数据集：SlimPajama 预训练 + 6 个下游任务（HellaSwag, ARC-Easy, LAMBADA, RACE, PIQA, BoolQ）
+  - FLOP 节省：1.9B 参数模型在最优 N:L 下节省 11.8%，在最深配置（N:L=4.6, L=179）下节省 34.4%
+  - 超参数迁移验证：α=1 在 2-128 层范围内学习率和初始化标准差保持稳定，μP 和 α=0.5 需要重新调优
+  - 下游任务：CompleteP 在最优和最深配置下均优于 μP 和 α=0.5，平均任务准确率提升 0.9-4.2 个百分点
+  - 硬件平台：Cerebras CS-3 系统，最大训练规模 1.9B 参数 × 30B tokens
+- **技术价值**：A 级（解决深度模型训练的根本性问题，完整理论框架 + 大规模实验验证 + 开源实现，填补参数化方法技术空白）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 41 篇）
+## 🔍 观察项 / 候选材料（不计入 42 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
