@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：37 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：39 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -675,9 +675,52 @@
   - NanoBEIR 评估：LateOn vs DenseOn 对比验证（0.6868 vs 0.6764）
 - **技术价值**：A 级（晚期交互检索系统性介绍，完整实践指南，多模态统一框架）
 
+### 38. 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速
+- **原标题**：Up to 3.2x Faster Inference with LFM2.5-DSpark
+- **作者**：Liquid AI 团队
+- **日期**：2026-08-20
+- **类型**：技术博客
+- **来源**：Hugging Face Blog
+- **译文**：[works/liquid-ai-lfm25-dspark-translation.md](../works/liquid-ai-lfm25-dspark-translation.md)
+- **原文**：https://huggingface.co/blog/LiquidAI/lfm25-dspark
+- **核心创新**：
+  - DSpark 推测解码：轻量级草稿模型（约 300M 参数）+ 目标模型批量验证
+  - 三组件架构：DFlash 风格并行骨干网络 + 马尔可夫链序列化头部 + 置信度调度验证器
+  - 性能提升：GPU 上最高 3.18× 吞吐量，边缘设备最高 2.87× 吞吐量
+  - 函数调用优化：LFM2.5-2.6B 延迟降低 57%
+  - 首日框架支持：llama.cpp（边缘设备 Metal 后端）+ SGLang（GPU 服务器）
+  - 质量保证：贪婪解码输出与基线完全相同
+  - 完整基准：3 个模型 × 2 个平台 × 5 个数据集（MATH500、HumanEval、MBPP、GSM8K、MT-Bench）
+  - 开源集成：llama.cpp PR#27383、SGLang PR#31041
+- **技术价值**：A 级（推测解码前沿技术，完整工程落地方案，从数据中心到边缘设备）
+
+### 39. 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能
+- **原标题**：Maximizing AI Factory Performance per Watt with NVIDIA DSX MaxLPS
+- **作者**：Sarah McKenney, Harry Petty
+- **日期**：2026-08-21
+- **类型**：技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-dsx-maxlps-translation.md](../works/nvidia-dsx-maxlps-translation.md)
+- **原文**：https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps/
+- **核心创新**：
+  - MaxLPS 三层优化：动态功率分配（DPS 软件）+ 先进每瓦性能技术（WPPS/APPM）+ 45°C 液冷热效率
+  - 动态功率分配：持续监控 GPU/机架/组级功率遥测，回收闲置功率余量（stranded headroom），在策略范围内重新分配
+  - 功率预算优化：100 MW 案例分析（60% 用于 AI 负载，40% 被设施开销/机架损耗/运维低效消耗），静态机架配置造成功率闲置
+  - DPS 控制循环：收集遥测 → 识别未用容量 → 重新分配 → 验证合规 → 响应功率事件
+  - 工作负载配置功率方案（WPPS）：针对推理/训练/内存受限/计算受限的预验证配置文件
+  - 应用性能与功率管理器（APPM）：将配置应用于 GPU，协同 NVIDIA Dynamo 优化跨机架性能
+  - 45°C 温水液冷：提高自然冷却（free cooling）使用频率，降低 PUE，将冷却功率回收用于计算
+  - 技术冷却系统（TCS）循环 + 设施冷却循环：GPU 冷板 → CDU → 冷水机/干冷却器，支持 PID 控制和 AI 智能体控制
+  - 实测性能：GB200 NVL72（125 kW → 90 kW，39% 更多机架，1.5× 每瓦性能），Vera Rubin NVL72（136 kW → 101 kW，35% 更多机架，1.3-1.4× 每瓦性能）
+  - 容量提升：在相同功率预算内可实现多达 40% 的 Rubin GPU 容量
+  - 站点规模规划：固定功率范围 → PUE 调整 → 网络规划 → GPU 机架位置数量，支持生命周期容量目标（Day 1 训练为主 → 逐步转向推理）
+  - DSX Exchange：开源事件总线，连接 DPS 与楼宇管理/电力监控/冷却基础设施/电网接口/计算调度器
+  - 验证路径：DPS 文档 + NVL72 推理功率试点 + 站点热设计验证
+- **技术价值**：A 级（AI 数据中心能效优化系统级方案，软件-硬件-设施三层协同，完整实施路径）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 37 篇）
+## 🔍 观察项 / 候选材料（不计入 39 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
