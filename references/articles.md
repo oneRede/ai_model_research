@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：43 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：44 篇文章**。最近一次同步：2026-08-24。
 ---
 
 ## 📚 文章索引
@@ -808,7 +808,30 @@
 
 ---
 
-## 🔍 观察项 / 候选材料（不计入 43 篇）
+## 🔍 观察项 / 候选材料（不计入 44 篇）
+
+### 44. Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
+- **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
+- **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
+- **日期**：2025-04-06
+- **类型**：学术论文
+- **来源**：arXiv:2504.04453 [q-bio.BM]
+- **译文**：[works/arxiv-2504-04453-translation.md](../works/arxiv-2504-04453-translation.md)
+- **原文**：https://arxiv.org/abs/2504.04453
+- **核心创新**：
+  - 首个将 LLaMA decoder-only 架构成功迁移到蛋白质语言建模的工作
+  - 支持最长 8,192 个氨基酸序列（远超现有 pLM 的 ~1,024 限制），通过渐进式持续预训练（1K→2K→4K→8K tokens）
+  - 参数规模：500M（Base）和 1.1B（Large），在 Cerebras CS-2（850,000 AI 核心）上训练
+  - 仅基于序列的蛋白质结合剂生成：无需 3D 结构或结合位点信息，实现高亲和力结合剂设计
+  - PEER benchmark 14 项任务展示 SOTA 性能（β-内酰胺酶活性预测 0.876 斯皮尔曼相关系数）
+  - 多模态扩展：结合 Gene42 基因组嵌入，生成 DNA 序列特异性结合蛋白
+  - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
+  - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
+- **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
+
+---
+
+## 🔍 观察项 / 候选材料（不计入 44 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

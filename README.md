@@ -93,6 +93,7 @@ ai_application_research/
 | DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码 | 学术论文 | 2025-05-25 | [works/arxiv-2505-19201-translation.md](works/arxiv-2505-19201-translation.md) |
 | 别偷懒：CompleteP 实现计算高效的深度 Transformer | 学术论文 | 2025-05-02 | [works/arxiv-2505-01618-translation.md](works/arxiv-2505-01618-translation.md) |
 | PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能 | 学术论文 | 2025-10-27 | [works/arxiv-2510-23198-translation.md](works/arxiv-2510-23198-translation.md) |
+| Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族 | 学术论文 | 2025-04-06 | [works/arxiv-2504-04453-translation.md](works/arxiv-2504-04453-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
