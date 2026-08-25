@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：44 篇文章**。最近一次同步：2026-08-24。
+> **当前规模：44 篇文章**。最近一次同步：2026-08-25。
 ---
 
 ## 📚 文章索引
@@ -806,11 +806,35 @@
   - 实验发现：PTPP 同时影响损失下界和适应效率；首选函数形式依赖领域和监督程度；少样本锚点有效提升校准
 - **技术价值**：A 级（CPT 缩放定律预测能力重大突破，填补跨预算预测空白，方法论完整且具备实践指导价值）
 
+### 44. 校准推理：面向动态高效问题求解的解释性验证器
+- **原标题**：Calibrated Reasoning: An Explanatory Verifier for Dynamic and Efficient Problem-Solving
+- **作者**：Anisha Garg, Engin Tekin, Yash More, David Bick, Nishit Neema, Ganesh Venkatesh (Cerebras)
+- **日期**：2025-09-24
+- **类型**：学术论文
+- **来源**：arXiv:2509.19681 | NeurIPS 2025 Workshop: Efficient Reasoning
+- **译文**：[works/arxiv-2509-19681-translation.md](../works/arxiv-2509-19681-translation.md)
+- **原文**：https://arxiv.org/abs/2509.19681
+- **核心创新**：
+  - 成对解释性验证器（Explanatory Verifier）：通过 GRPO 强化学习训练，输出校准置信度分数 + 自然语言推理
+  - 成对比较框架：对两个候选答案进行关系分析，而非单独评估
+  - 连续评分机制：0-10 评分尺度 + 奖励塑形（二元交叉熵变体），鼓励校准输出
+  - 关键能力：识别"两个答案都错误"的场景，多数投票失效时仍能成功
+  - 效率提升：best-of-n 采样中 token 消耗减少 1-3×，准确率提升 2-6 个百分点
+  - 涌现能力：验证器在生成任务上性能不降反升（pass@1 相当）
+  - 训练数据：3,634 样本对（628 问题），Numina Math + CodeForces + LeetCode
+  - 两阶段训练：数学（MSL 8K）→ 数学+代码（MSL 16K），动态过滤 + 熵系数
+- **实验验证**：
+  - AIME 2024/2025：准确率提升 2-6 个百分点
+  - Token 效率：Qwen3-32B 在 AIME 2025 上节省 25% tokens（0.77 准确率）
+  - 校准分析：评分与实际正确率高度一致，优于基线模型
+  - 跨模型泛化：8B 验证器有效评估 32B 模型输出
+- **技术价值**：A 级（首次系统性训练成对解释性验证器，测试时计算扩展重要突破，方法论完整，实验充分）
+
 ---
 
 ## 🔍 观察项 / 候选材料（不计入 44 篇）
 
-### 44. Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
+### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
 - **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
 - **日期**：2025-04-06

@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（43 篇）
+### 翻译作品（44 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -94,6 +94,7 @@ ai_application_research/
 | 别偷懒：CompleteP 实现计算高效的深度 Transformer | 学术论文 | 2025-05-02 | [works/arxiv-2505-01618-translation.md](works/arxiv-2505-01618-translation.md) |
 | PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能 | 学术论文 | 2025-10-27 | [works/arxiv-2510-23198-translation.md](works/arxiv-2510-23198-translation.md) |
 | Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族 | 学术论文 | 2025-04-06 | [works/arxiv-2504-04453-translation.md](works/arxiv-2504-04453-translation.md) |
+| 校准推理：面向动态高效问题求解的解释性验证器 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19681-translation.md](works/arxiv-2509-19681-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
