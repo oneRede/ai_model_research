@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：44 篇文章**。最近一次同步：2026-08-25。
+> **当前规模：45 篇文章**。最近一次同步：2026-08-27。
 ---
 
 ## 📚 文章索引
@@ -830,9 +830,31 @@
   - 跨模型泛化：8B 验证器有效评估 32B 模型输出
 - **技术价值**：A 级（首次系统性训练成对解释性验证器，测试时计算扩展重要突破，方法论完整，实验充分）
 
+### 45. 量化感知修复：一个超越其全精度原模型的压缩4位模型
+- **原标题**：Quantization-Aware Healing: A Practical Recipe for Recovering Compressed, 4-Bit LLMs
+- **作者**：Multiverse Computing Team
+- **日期**：2026-08-07
+- **类型**：技术博客（配套论文：arXiv:2608.20953）
+- **来源**：Hugging Face Blog
+- **译文**：[works/quantization-aware-healing-translation.md](../works/quantization-aware-healing-translation.md)
+- **原文**：https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing
+- **核心创新**：
+  - 量化感知修复（QAH）：直接从原始未压缩模型蒸馏到4位量化学生，而非从已恢复的bfloat16检查点蒸馏
+  - 重新定义量化阶段：从"有损后处理步骤"转变为"第二轮完整蒸馏过程"
+  - 训练稳定性优势：KL蒸馏锚定固定教师分布，避免QAT的崩溃风险
+  - 分块KL散度损失：支持长达32k tokens的长上下文修复，适应固定GPU内存预算
+  - GPT-OSS 120B→60B→MXFP4完整流水线：4位模型在9个基准测试中的7个上超越bfloat16源模型
+- **实验验证**：
+  - 9项基准测试：AA-LCR (+7.4)、AIME 2025 (+5.6)、Aider (+2.7)、τ²-bench (+2.3)、GPQA Diamond (+1.7)、IFBench (+1.5)、LiveCodeBench (+1.0)
+  - 最大提升在压缩通常最损害的能力：长上下文推理和数学问题求解
+  - QAH vs QAT对比：训练速度快7倍（100步 vs 700步），QAH保持稳定而QAT在1200步时崩溃19个点
+  - 效率收益：4位精度使权重内存减少4倍，参数减半使计算量减半，综合约8倍效率提升
+  - 开源模型：Hypernova-60B（60B参数，MXFP4量化）
+- **技术价值**：A 级（量化修复方法论突破，颠覆"量化必然损失精度"假设，工业级验证完整，开源模型可直接应用）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 44 篇）
+## 🔍 观察项 / 候选材料（不计入 45 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -855,7 +877,7 @@
 
 ---
 
-## 🔍 观察项 / 候选材料（不计入 44 篇）
+## 🔍 观察项 / 候选材料（不计入 45 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
