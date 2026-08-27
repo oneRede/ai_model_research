@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（46 篇）
+### 翻译作品（47 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -63,6 +63,7 @@ ai_application_research/
 | GFlowRL：将分布匹配强化学习扩展到大语言模型 | 学术论文 | 2026-07-27 | [works/gflowrl-scaling-distribution-matching-llm-post-training.md](works/gflowrl-scaling-distribution-matching-llm-post-training.md) |
 | AURORA-LM：面向连续潜在扩散语言建模的自编码统一表示 | 学术论文 | 2026-08-03 | [works/aurora-lm-continuous-latent-diffusion-translation.md](works/aurora-lm-continuous-latent-diffusion-translation.md) |
 | MA-LoT：基于多智能体 Lean 的长链式思考推理增强形式化定理证明 | 学术论文 | 2025-03 | [works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md](works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md) |
+| Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族 | 学术论文 | 2025-04-06 | [works/arxiv-2504-04453-translation.md](works/arxiv-2504-04453-translation.md) |
 | 轻量语言模型的检索增强推理 | 学术论文 | 2025-08-15 | [works/lean-language-model-rag-reasoning-translation.md](works/lean-language-model-rag-reasoning-translation.md) |
 | LLaDA MoE v2：扩展混合专家扩散语言模型 | 学术论文 | 2026-08-04 | [works/llada-moe-v2-scaling-diffusion-language-models-translation.md](works/llada-moe-v2-scaling-diffusion-language-models-translation.md) |
 | 全带宽 Transformer | 学术论文 | 2026-08-09 | [works/arxiv-2608-08888-translation.md](works/arxiv-2608-08888-translation.md) |
@@ -96,6 +97,7 @@ ai_application_research/
 | 校准推理：面向动态高效问题求解的解释性验证器 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19681-translation.md](works/arxiv-2509-19681-translation.md) |
 | 量化感知修复：一个超越其全精度原模型的压缩4位模型 | 技术博客 | 2026-08-07 | [works/quantization-aware-healing-translation.md](works/quantization-aware-healing-translation.md) |
 | Maia 200：用于大规模 AI 加速的软件定义数据流系统 | 学术论文 | 2026-08-25 | [works/arxiv-2608-24664-translation.md](works/arxiv-2608-24664-translation.md) |
+| 使用集成光子学的可编程传输中计算 | 学术论文 | 2026-08-21 | [works/arxiv-2608-21536-translation.md](works/arxiv-2608-21536-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

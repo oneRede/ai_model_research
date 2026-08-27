@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：46 篇文章**。最近一次同步：2026-08-27。
+> **当前规模：47 篇文章**。最近一次同步：2026-08-27。
 ---
 
 ## 📚 文章索引
@@ -873,9 +873,27 @@
   - 端到端验证：Qwen 2.5 7B 模型实测 2,434 tokens/s，达预估性能的 70%+
 - **技术价值**：S 级（工业界最高水平的 AI 加速器架构论文，SDLA 概念可能影响整个行业，从理论到实现到部署的完整闭环，TSMC 3nm 工艺 140B 晶体管）
 
+### 47. 使用集成光子学的可编程传输中计算
+- **原标题**：Programmable Compute-in-Transit using Integrated Photonics
+- **作者**：Imon Kundu, Livi Hammond, Jamie Todd, Kriti Goel, Peter Simpson, Jaganath Rajendra, Florent Michel, Jack Crawford, Flavio Bergamaschi, Robert Todd, Nick New（Optalysys）
+- **日期**：2026-08-21
+- **类型**：学术论文
+- **来源**：arXiv:2608.21536 [cs.AR]
+- **译文**：[works/arxiv-2608-21536-translation.md](../works/arxiv-2608-21536-translation.md)
+- **原文**：https://arxiv.org/abs/2608.21536
+- **核心创新**：
+  - 传输中计算（Compute-in-Transit）架构：将计算嵌入数据传输路径，在数据移动过程中直接执行运算，解决 AI 和密码学中的数据移动瓶颈
+  - 光子集成电路（PIC）原型：集成 MZM 调制器、光学傅里叶变换（OFT）器件、平衡光电二极管、热光相移器
+  - 可编程串行计算流水线：在标准 QSFP56 端口的高速收发器通道上运行，支持 FFT、NTT、MAC、模运算等操作
+  - 性能指标：14 GBaud/s（28 Gbps PAM4）运行速率，接口支持 56 GBaud/s（112 Gbps PAM4），模块功耗 9.7W
+  - 全同态加密（FHE）验证：OpenFHE CKKS 自举流程，65536 点 NTT，约 420 GB 流数据，功能正确性已验证
+  - 后量子密码学（PQC）应用：集成 ML-KEM（FIPS 203 标准），验证光子计算在格密码学工作负载中的适用性
+  - 未来路线图：112 GBaud/s 单片集成，45 GFLOPS FP4 MAC，额外功耗仅 1 pJ/bit
+- **技术价值**：A 级（光子计算从理论到硬件原型的重要突破，针对现实数据移动瓶颈提供创新解决方案，在 FHE 和 PQC 场景验证实用性）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 46 篇）
+## 🔍 观察项 / 候选材料（不计入 47 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -898,7 +916,7 @@
 
 ---
 
-## 🔍 观察项 / 候选材料（不计入 46 篇）
+## 🔍 观察项 / 候选材料（不计入 47 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
