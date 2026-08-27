@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：47 篇文章**。最近一次同步：2026-08-27。
+> **当前规模：48 篇文章**。最近一次同步：2026-08-27。
 ---
 
 ## 📚 文章索引
@@ -891,9 +891,29 @@
   - 未来路线图：112 GBaud/s 单片集成，45 GFLOPS FP4 MAC，额外功耗仅 1 pJ/bit
 - **技术价值**：A 级（光子计算从理论到硬件原型的重要突破，针对现实数据移动瓶颈提供创新解决方案，在 FHE 和 PQC 场景验证实用性）
 
+### 48. Cerebras CS-4 发布：最快的 AI 加速器再次提速
+- **原标题**：Introducing Cerebras CS-4: The Fastest AI Gets Faster
+- **作者**：Angela Yeung, Eric Gardner
+- **日期**：2026-08-27
+- **类型**：产品发布技术博客
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-cs4-translation.md](../works/cerebras-cs4-translation.md)
+- **原文**：https://www.cerebras.ai/blog/introducing-cerebras-cs-4
+- **核心创新**：
+  - 性能突破：推理速度比 GPU 快达 30 倍，10T 参数模型达到每秒 1000 个 token
+  - 基于三颗 WSE-3 Turbo 晶圆级引擎处理器构建
+  - 晶圆间互连延迟降低到 2 微秒，保持超大规模模型的交互式体验
+  - 每瓦吞吐量比 CS-3 提高 10 倍
+  - Nexus 平台架构：模块化机架设计，计算/供电/I/O 解耦
+  - 晶圆级背包（Wafer-Scale Backpack）：自包含计算模块，组件减少 50%，部署时间从数天缩短到数小时
+  - 高密度供电：电源转换距离处理器近 100 倍，几乎消除板级功耗损失
+  - 分离式推理原生支持：将 prefill 和 decode 分配到异构硬件（AMD Helios、AWS Trainium 等）
+  - 模块化 I/O 子系统：RoCE v2 RDMA + 直连晶圆链路，支持无交换机连接
+- **技术价值**：A 级（推理硬件系统工程重大创新，模块化架构实现部署时间数量级缩短，分离式推理原生硬件支持，与第 36 篇分离式推理概念形成工程实现互补）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 47 篇）
+## 🔍 观察项 / 候选材料（不计入 48 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
