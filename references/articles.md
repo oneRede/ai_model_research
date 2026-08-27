@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：45 篇文章**。最近一次同步：2026-08-27。
+> **当前规模：46 篇文章**。最近一次同步：2026-08-27。
 ---
 
 ## 📚 文章索引
@@ -852,9 +852,30 @@
   - 开源模型：Hypernova-60B（60B参数，MXFP4量化）
 - **技术价值**：A 级（量化修复方法论突破，颠覆"量化必然损失精度"假设，工业级验证完整，开源模型可直接应用）
 
+### 46. Maia 200：用于大规模 AI 加速的软件定义数据流系统
+- **原标题**：Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration
+- **作者**：Sherry Xu, Marco Heddes, Jackson Peng, Tom Savell, Monica Tang, Prashant Ranjan, Jesse Benson, Ofer Dekel, Saurabh Dighe, Anupama Kurpad, Artour Levin, Matthew Mattina, George Petre, Cheng Tang, Yuan Yu, Li Zhang, Torsten Hoefler（Microsoft Corporation）
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.24664
+- **译文**：[works/arxiv-2608-24664-translation.md](../works/arxiv-2608-24664-translation.md)
+- **原文**：https://arxiv.org/abs/2608.24664
+- **核心创新**：
+  - SDLA 架构范式：软件定义局部访问数据流架构（Software Defined Locally Accessed Dataflow Architectures），将控制流与数据流分离，从线程中心转向数据移动中心
+  - 数据管理分类法：扩展 Flynn 分类法，提出数据访问（局部/全局）× 数据移动（Load/Store/软件定义）二维分类体系
+  - 顶级性能：10,145 Tflop/s FP4 / 5,072 Tflop/s FP8，750W TDP，7 TB/s HBM 带宽
+  - 矩阵乘法性能：BF16 达峰值的 99.69%，FP8 达 96%
+  - 显式可编程暂存存储器：详细论证 Scratchpad vs Cache 的优势，数据无关工作负载的静态数据移动规划
+  - 层次化架构：Device → Cluster（4个）→ Tile（9-10个）→ TTU/TVP，每层配备专用控制处理器、SRAM、DMA、同步引擎
+  - 数据流 ISA：包含前置条件、宏指令、后置条件的指令集架构，信号量驱动异步执行
+  - 大规模网络：28 个集成 400 Gbps AI 网络控制器（ANC），ATLv2 传输协议，支持 6,144 芯片扩展
+  - 实际部署：已在 Microsoft Azure 生产环境运行，节省 30% TCO 和 15% 能耗
+  - 端到端验证：Qwen 2.5 7B 模型实测 2,434 tokens/s，达预估性能的 70%+
+- **技术价值**：S 级（工业界最高水平的 AI 加速器架构论文，SDLA 概念可能影响整个行业，从理论到实现到部署的完整闭环，TSMC 3nm 工艺 140B 晶体管）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 45 篇）
+## 🔍 观察项 / 候选材料（不计入 46 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -877,7 +898,7 @@
 
 ---
 
-## 🔍 观察项 / 候选材料（不计入 45 篇）
+## 🔍 观察项 / 候选材料（不计入 46 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
