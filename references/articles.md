@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：56 篇文章**。最近一次同步：2026-08-28。
+> **当前规模：57 篇文章**。最近一次同步：2026-08-28。
 ---
 
 ## 📚 文章索引
@@ -950,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 56 篇）
+## 🔍 观察项 / 候选材料（不计入 57 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1072,9 +1072,27 @@
   - 为长上下文推理部署提供定量架构选择依据
 - **技术价值**：A 级（填补注意力机制能耗扩展研究空白，方法论严谨，为模型部署提供实证指导）
 
+### 57. SelfGraphRAG: 用合成问答生成弥合基于图的 RAG 中的监督空白
+- **原标题**：SelfGraphRAG: Bridging the Supervision Gap in Graph-Based RAG with Synthetic QA Generation
+- **作者**：Ben Lagnese, Manas Gaur
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.25123
+- **译文**：[works/arxiv-2608-25123-translation.md](../works/arxiv-2608-25123-translation.md)
+- **原文**：https://arxiv.org/abs/2608.25123
+- **核心创新**：
+  - 自监督框架：从知识图谱结构自动生成合成问答对，无需人工标注即可训练图检索模型
+  - 双类型问答生成：多跳问题（训练跨非相邻节点推理）+ 节点摘要问题（训练邻域证据聚合）
+  - 端到端流水线：Doc2Graph（图构建）→ SynthGen（合成数据生成）→ GraphLM（检索模型训练）
+  - 实验验证：在 MoreHopQA、MultiHop-RAG、PubMedQA 三个基准上优于 RAG、GraphRAG、LightRAG
+  - MultiHop-RAG 上 F1 提升显著：24.62 vs 2.60（RAG）、0.98（LightRAG）
+  - 本地模型栈：使用 Llama2-7b/Mistral-7b，无需专有 API，适用于私有语料库场景
+  - 解决 Graph RAG 核心瓶颈：图检索模型需要标注问答数据，但自动抽取的知识图谱无标注
+- **技术价值**：A 级（填补 Graph RAG 实际部署的监督学习空白，提供从问题定义到方法论到实验验证的完整闭环，为无标注场景下的图检索训练提供可复现方案）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 56 篇）
+## 🔍 观察项 / 候选材料（不计入 57 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
