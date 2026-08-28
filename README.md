@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（55 篇）
+### 翻译作品（56 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -106,6 +106,7 @@ ai_application_research/
 | 层序反转：重新审视大语言模型中的潜在多跳推理 | 学术论文 | 2026-01-07 | [works/arxiv-2601-03542-translation.md](works/arxiv-2601-03542-translation.md) |
 | 揭秘语言模型的强化学习后训练 | 学术论文 | 2026-08-24 | [works/arxiv-2608-24949-translation.md](works/arxiv-2608-24949-translation.md) |
 | 前缀滑动：实现高效的测试时扩展 | 学术论文 | 2026-08-26 | [works/arxiv-2608-26070-translation.md](works/arxiv-2608-26070-translation.md) |
+| 理解大语言模型推理的能耗扩展：跨上下文长度与注意力架构的研究 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25096-translation.md](works/arxiv-2608-25096-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
