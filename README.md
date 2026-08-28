@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（48 篇）
+### 翻译作品（49 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -98,6 +98,7 @@ ai_application_research/
 | 量化感知修复：一个超越其全精度原模型的压缩4位模型 | 技术博客 | 2026-08-07 | [works/quantization-aware-healing-translation.md](works/quantization-aware-healing-translation.md) |
 | Maia 200：用于大规模 AI 加速的软件定义数据流系统 | 学术论文 | 2026-08-25 | [works/arxiv-2608-24664-translation.md](works/arxiv-2608-24664-translation.md) |
 | 使用集成光子学的可编程传输中计算 | 学术论文 | 2026-08-21 | [works/arxiv-2608-21536-translation.md](works/arxiv-2608-21536-translation.md) |
+| FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理 | 学术论文 | 2026-07-11 | [works/arxiv-2607-10186-translation.md](works/arxiv-2607-10186-translation.md) |
 | Cerebras CS-4 发布：最快的 AI 加速器再次提速 | 产品发布技术博客 | 2026-08-27 | [works/cerebras-cs4-translation.md](works/cerebras-cs4-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
