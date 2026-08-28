@@ -950,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 54 篇）
+## 🔍 观察项 / 候选材料（不计入 55 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1035,9 +1035,28 @@
   - 调和文献矛盾：统一解释"虚假奖励"现象、pass@k 局限性、RL 能否学习新行为
 - **技术价值**：S 级（填补 RL 后训练机制理解空白，调和文献矛盾，为"RL 是否能学习新行为"提供细致答案，明确定位为教学导向的 primer，连接经典 RL 与 LLM 后训练的桥梁）
 
+### 55. 前缀滑动：实现高效的测试时扩展
+- **原标题**：Prefix Sliding for efficient test-time scaling
+- **作者**：Niklas Muennighoff, Zhengyang Wang, Zeyi Chen, Weijia Shi, Binyuan Hui, John Yang, Dapeng Jiang, Mika Senghaas, Fares Obeid, Johannes Hagemann, Sami Jaghouar, Ludwig Schmidt, Percy Liang, Jason Wei, Andrew Y. Ng, Luke Zettlemoyer, Yejin Choi, Mike Lewis
+- **日期**：2026-08-26
+- **类型**：学术论文
+- **来源**：arXiv:2608.26070
+- **译文**：[works/arxiv-2608-26070-translation.md](../works/arxiv-2608-26070-translation.md)
+- **原文**：https://arxiv.org/abs/2608.26070
+- **核心创新**：
+  - 前缀滑动方法：推理时只保留前缀（系统指令、工具）和最近W个token的滑动窗口，丢弃中间推理token
+  - 核心洞察：大多数中间推理token随推理继续而失去重要性，前缀和最近token始终保持高重要性
+  - 恒定内存成本：无论推理长度T多大，内存使用保持O(P+W)而非O(T)，每token成本恒定
+  - 无需训练加速：使现有模型快3倍，同时保持性能（W=4096在GPQA、MATH500、AIME25上与全注意力相当）
+  - 支持超长RL训练：通过截断反向传播（TBPTT），成功训练超过10万token的推理轨迹，4×W上下文保证梯度准确性
+  - 定制FlashAttention内核：块内掩码 + 块间跳过，推理速度与常规滑动窗口相当
+  - 优于替代方案：消融实验证明优于last-k（token重处理开销）、summary（多次迭代质量下降）、vanilla sliding window（忘记任务信息）
+  - 单一超参数：仅窗口大小W，最小复杂度实现最佳性能-效率权衡
+- **技术价值**：A+ 级（解决长上下文推理成本痛点，方法简单有效，作者阵容顶级，开箱即用支持预训练模型，为测试时扩展开辟新可能）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 54 篇）
+## 🔍 观察项 / 候选材料（不计入 55 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
