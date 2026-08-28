@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（49 篇）
+### 翻译作品（52 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -102,6 +102,7 @@ ai_application_research/
 | Cerebras CS-4 发布：最快的 AI 加速器再次提速 | 产品发布技术博客 | 2026-08-27 | [works/cerebras-cs4-translation.md](works/cerebras-cs4-translation.md) |
 | FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25062-translation.md](works/arxiv-2608-25062-translation.md) |
 | TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义 | 学术论文 | 2026-04-15 | [works/arxiv-2604-13523-translation.md](works/arxiv-2604-13523-translation.md) |
+| Zomboss：重新思考新兴加速器的智能体内核生成 | 学术论文 | 2026-08-01 | [works/arxiv-2608-00894-translation.md](works/arxiv-2608-00894-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
