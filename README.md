@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（52 篇）
+### 翻译作品（53 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -103,6 +103,7 @@ ai_application_research/
 | FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25062-translation.md](works/arxiv-2608-25062-translation.md) |
 | TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义 | 学术论文 | 2026-04-15 | [works/arxiv-2604-13523-translation.md](works/arxiv-2604-13523-translation.md) |
 | Zomboss：重新思考新兴加速器的智能体内核生成 | 学术论文 | 2026-08-01 | [works/arxiv-2608-00894-translation.md](works/arxiv-2608-00894-translation.md) |
+| 层序反转：重新审视大语言模型中的潜在多跳推理 | 学术论文 | 2026-01-07 | [works/arxiv-2601-03542-translation.md](works/arxiv-2601-03542-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
