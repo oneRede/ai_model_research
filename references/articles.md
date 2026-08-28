@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：49 篇文章**。最近一次同步：2026-08-28。
+> **当前规模：50 篇文章**。最近一次同步：2026-08-28。
 ---
 
 ## 📚 文章索引
@@ -914,6 +914,26 @@
 ---
 
 ### 49. FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理
+
+### 50. FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速
+- **原标题**：FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
+- **作者**：Geraldo F. Oliveira, Arash Tavakkol, Xiangyu Zhu, Ahmet Caner Yüzügüler, Vamanan Arulchelvan, Lukas Cavigelli, Renzo Andri, Mohammad Sadrosadati, Jia Xinglei, Onur Mutlu, Zhou Ke, Shai Bergman, Ji Zhang（华为技术瑞士 AG、华为技术有限公司、ETH Zürich、HUST）
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.25062 [cs.AR]
+- **译文**：[works/arxiv-2608-25062-translation.md](../works/arxiv-2608-25062-translation.md)
+- **原文**：https://arxiv.org/abs/2608.25062
+- **核心创新**：
+  - 工作负载驱动的 HBF 基板设计：从动态读访问流驱动 HBF，而非静态编译时预测
+  - 突发缓冲控制器（Burst-Buffer Controller）：动态合并细粒度读请求，利用 HBF 内部页缓冲和缓存缓冲，消除专用 SRAM 暂存缓冲区
+  - 幻影平面刷新（Phantom-Plane Refresh）：N+1 物理平面设计，一个离线作为幻影平面吸收刷新流量，将刷新操作从关键推理路径移除
+  - 只读闪存转换层（Read-Only FTL）：突发传输粒度地址转换（256K 条目 vs 传统 SSD 的 128M 条目），简化为突发转换表 + 块粒度重定位表 + 读计数器
+  - 解决三大 HBF 采用挑战：静态预取低效（H³ 浪费 86-96% 流量）、在线刷新阻塞（单次刷新 54.2ms）、通用 FTL 过度配置
+  - 显著性能提升：解码吞吐量比 HBM-only 提升 2.2×、比 H³ 提升 6.2×；能耗比 H³ 降低 6.8×；满足 50ms TPOT SLO 所需 GPU 封装减少 3.1×
+  - 在 6 个生产 LLM 上验证（DeepSeek-V3/V4-Pro、Qwen3-235B、Llama-4 Maverick、Kimi K2、Llama 3.1-405B）
+  - 硬件成本可控：HBF die 面积增加 3.1%，base die 增加 3.9mm²（7nm 工艺）
+  - 可靠性保证：幻影平面刷新使设备寿命在 10⁵ P/E cycles 下达 29 天（连续解码）至 0.8 年（10⁶ cycles）
+- **技术价值**：S 级（首个工作负载驱动的 HBF 推理系统，解决超大 LLM 单 GPU 部署难题，幻影平面刷新为闪存可靠性管理提供新范式，完整的问题识别-机制设计-实验验证闭环，HBF 商业化前夜的关键技术参考）
 - **原标题**：FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
 - **作者**：Xinyu Wang, Yalong Xue, Xiaotian Sun, Xiaoyu Zhang, Xinjiang Zhang, Chunmeng Dou, Xueqi Li, Xiaoming Chen（中科院计算所）
 - **日期**：2026-07-11
@@ -930,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 49 篇）
+## 🔍 观察项 / 候选材料（不计入 50 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation

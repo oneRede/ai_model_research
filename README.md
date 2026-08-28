@@ -100,6 +100,7 @@ ai_application_research/
 | 使用集成光子学的可编程传输中计算 | 学术论文 | 2026-08-21 | [works/arxiv-2608-21536-translation.md](works/arxiv-2608-21536-translation.md) |
 | FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理 | 学术论文 | 2026-07-11 | [works/arxiv-2607-10186-translation.md](works/arxiv-2607-10186-translation.md) |
 | Cerebras CS-4 发布：最快的 AI 加速器再次提速 | 产品发布技术博客 | 2026-08-27 | [works/cerebras-cs4-translation.md](works/cerebras-cs4-translation.md) |
+| FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25062-translation.md](works/arxiv-2608-25062-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
