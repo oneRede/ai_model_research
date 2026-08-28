@@ -10,6 +10,7 @@ publishDate: 2026-04-15
 translationDate: 2026-08-28
 pipelineRunId: arxiv-2604-13523
 pipelineSource: translate/arxiv-2604-13523
+sourceFigureCount: 3
 ---
 
 # TensorLift: 通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
@@ -39,7 +40,7 @@ Ruijie Gao<sup>1</sup>、Haoran Jin<sup>1</sup>、Jirong Yang<sup>2*</sup>、Nat
 
 ## 1. 引言
 
-![概览流程图，对比两种现有方法与本工作。自顶向下路径（ACT 生态系统）从人工架构师编写的手写张量级 TAIDL ISA 规范开始，产生测试预言机、编译器后端和经验证的重写。自底向上路径（ILA 框架与 autoGenILA）从 RTL 设计开始，仅产生 LLVM IR 中的标量级模型。它们之间的红色横杠标志着关键差距：没有从 RTL 到张量级规范的自动化路径。下方，TensorLift 分三个阶段跨越这一差距，将 Verilog RTL 转换为低级 MLIR，进行语义提升，并组装成可供同样的下游 ACT 工具使用的 TAIDL 加速器定义。](imgs/img-001-overview.png)
+![概览流程图，对比两种现有方法与本工作。自顶向下路径（ACT 生态系统）从人工架构师编写的手写张量级 TAIDL ISA 规范开始，产生测试预言机、编译器后端和经验证的重写。自底向上路径（ILA 框架与 autoGenILA）从 RTL 设计开始，仅产生 LLVM IR 中的标量级模型。它们之间的红色横杠标志着关键差距：没有从 RTL 到张量级规范的自动化路径。下方，TensorLift 分三个阶段跨越这一差距，将 Verilog RTL 转换为低级 MLIR，进行语义提升，并组装成可供同样的下游 ACT 工具使用的 TAIDL 加速器定义。](imgs/arxiv-2604-13523/img-001-overview.png)
 
 **图 1**. 现有技术格局概览。TensorLift 弥合了自底向上 RTL 提取（标量级模型）与自顶向下编译器自动化（假设手写 TAIDL 规范）之间的差距。
 
@@ -69,7 +70,7 @@ Ruijie Gao<sup>1</sup>、Haoran Jin<sup>1</sup>、Jirong Yang<sup>2*</sup>、Nat
 
 这一瓶颈已有充分记录：编写正式的加速器模型被称为"繁琐且易出错" [^44]，以及"对于可能没有与处理器相当的销量或生命周期的加速器来说是一个重大负担" [^43]。RTL 设计快速迭代，而 TAIDL 和 ACT 自动化了 ISA 规范下游的所有工作，但没有规范就无法运作。先前的努力如 ILA [^16] 和 3LA [^15] 形式化了加速器接口，但仍需要手动编写模型，而依赖于机器可读硬件语义的基于大语言模型（LLM）的电子设计自动化（EDA）代理 [^47] [^26] [^14] [^42] 在这种语义不存在时无法运行。
 
-![三个堆叠的代码面板展示一个 Gemmini 处理单元。顶部面板显示 SystemVerilog RTL 源代码。中间面板显示由 autoGenILA 提取产生的 686 行位级 MLIR，其中实际的乘累加算术被淹没在符号扩展和位打包操作中。底部面板显示 TensorLift 提升后剩余的 17 行高级 MLIR，带有明确的 MAC 和钳位注释，命名了恢复的硬件结构和饱和行为。](imgs/img-002-code.png)
+![三个堆叠的代码面板展示一个 Gemmini 处理单元。顶部面板显示 SystemVerilog RTL 源代码。中间面板显示由 autoGenILA 提取产生的 686 行位级 MLIR，其中实际的乘累加算术被淹没在符号扩展和位打包操作中。底部面板显示 TensorLift 提升后剩余的 17 行高级 MLIR，带有明确的 MAC 和钳位注释，命名了恢复的硬件结构和饱和行为。](imgs/arxiv-2604-13523/img-002-code.png)
 
 **图 2**. TensorLift 对 Gemmini PE 的语义提升：从 RTL 源代码（顶部）经过 686 行位级 MLIR（中间）到 49 行提升后的 MLIR（底部，压缩 92.9%）。
 
@@ -145,7 +146,7 @@ MLIR（多层次中间表示）使缺失的步骤变得可行。MLIR 没有提�
 
 ## 3. TensorLift 管道
 
-![TensorLift 三阶段的框图。阶段 1 将 Verilog 或 SystemVerilog RTL 设计转换为 arith 和 memref 方言的低级 MLIR。阶段 2，语义提升阶段，应用规范化和类型收窄，然后循环重建和控制专门化，然后提升到 linalg 语义，最后生成 taidl 元数据。阶段 3 通过计算和 DMA 路径以及有限状态机（FSM）顺序恢复，将带注释的 MLIR 组装成 TAIDL 加速器定义。](imgs/img-003-pipeline.png)
+![TensorLift 三阶段的框图。阶段 1 将 Verilog 或 SystemVerilog RTL 设计转换为 arith 和 memref 方言的低级 MLIR。阶段 2，语义提升阶段，应用规范化和类型收窄，然后循环重建和控制专门化，然后提升到 linalg 语义，最后生成 taidl 元数据。阶段 3 通过计算和 DMA 路径以及有限状态机（FSM）顺序恢复，将带注释的 MLIR 组装成 TAIDL 加速器定义。](imgs/arxiv-2604-13523/img-003-pipeline.png)
 
 **图 3**. TensorLift 的三阶段管道：RTL 到 MLIR 提取（阶段 1）、8 遍语义提升（阶段 2）和带计算/DMA 路径及 FSM 恢复的 TAIDL 组装（阶段 3）。
 
@@ -202,7 +203,7 @@ TensorLift 用保留两者的 MLIR 代码生成器替换该后端：条件更新
 
 ### 4.2. 语义提升有效性
 
-![各 Gemmini 和 VTA 模块提升前后的 MLIR 行数；百分比表示压缩率。分组条形图，垂直轴为 MLIR 行数的对数刻度，比较每个模块的提升前和提升后条形。四个 Gemmini 模块是 PE、ExecuteController、LoadController 和 StoreController，分别压缩了 92.9、23.9、33.5 和 31.7%。四个 VTA 模块是 TensorGemm、TensorAlu、Store 和 GenVMECmd，分别压缩了 96.0、69.7、13.6 和 30.2%。计算密集型模块 PE 和 TensorGemm 显示出迄今为止最大的下降。](imgs/img-004-reduction.png)
+![各 Gemmini 和 VTA 模块提升前后的 MLIR 行数；百分比表示压缩率。分组条形图，垂直轴为 MLIR 行数的对数刻度，比较每个模块的提升前和提升后条形。四个 Gemmini 模块是 PE、ExecuteController、LoadController 和 StoreController，分别压缩了 92.9、23.9、33.5 和 31.7%。四个 VTA 模块是 TensorGemm、TensorAlu、Store 和 GenVMECmd，分别压缩了 96.0、69.7、13.6 和 30.2%。计算密集型模块 PE 和 TensorGemm 显示出迄今为止最大的下降。](imgs/arxiv-2604-13523/img-004-reduction.png)
 
 **图 4**. 8 遍提升前后的 MLIR 行数，跨所有 Gemmini 和 VTA 模块。
 
@@ -269,7 +270,7 @@ TensorLift 为 Gemmini 的三个控制器解码的每条硬件指令提取 TAIDL
 
 ### 4.5. 端到端编译器后端生成
 
-![手写 Gemmini 内核与 Spike 上 TensorLift+ACT 后端的周期级延迟；标签显示加速比。分组条形图，垂直轴为 Spike 仿真器周期数的对数刻度，比较七个基准测试的手写内核与 TensorLift 加 ACT 后端：mlp3、mlp2、mlp1、transformer\_linear、mlp4、resnet50\_chain 和 mobilenet\_struct。配对的条形在每个基准测试中视觉上无法区分，每个基准测试的加速比分别为 1.047、1.049、1.010、0.981、1.010、1.000 和 1.000 倍。](imgs/img-005-performance.png)
+![手写 Gemmini 内核与 Spike 上 TensorLift+ACT 后端的周期级延迟；标签显示加速比。分组条形图，垂直轴为 Spike 仿真器周期数的对数刻度，比较七个基准测试的手写内核与 TensorLift 加 ACT 后端：mlp3、mlp2、mlp1、transformer\_linear、mlp4、resnet50\_chain 和 mobilenet\_struct。配对的条形在每个基准测试中视觉上无法区分，每个基准测试的加速比分别为 1.047、1.049、1.010、0.981、1.010、1.000 和 1.000 倍。](imgs/arxiv-2604-13523/img-005-performance.png)
 
 **图 5**. Spike 仿真器周期中的手写 Gemmini 内核与 TensorLift+ACT 后端。
 

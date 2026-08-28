@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：50 篇文章**。最近一次同步：2026-08-28。
+> **当前规模：51 篇文章**。最近一次同步：2026-08-28。
 ---
 
 ## 📚 文章索引
@@ -950,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 50 篇）
+## 🔍 观察项 / 候选材料（不计入 51 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -970,6 +970,18 @@
   - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
   - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
 - **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
+
+
+### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
+- **原标题**：TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting
+- **作者**：Ruijie Gao, Haoran Jin, Jirong Yang, Nathaniel Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
+- **日期**：2026-04-15（arXiv v1），2026-08-26（v3）
+- **类型**：学术论文（ICCAD 2026 会议论文）
+- **来源**：arXiv:2604.13523
+- **译文**：[works/arxiv-2604-13523-translation.md](../works/arxiv-2604-13523-translation.md)
+- **原文**：https://arxiv.org/abs/2604.13523
+- **核心内容**：首个从 RTL 自动提取张量级 ISA 语义的 MLIR 管道，8 遍优化从位级算术恢复张量结构（MAC 模式检测、饱和语义、循环重建、linalg 提升），在 Gemmini/VTA 上验证，代码压缩 24.8%-92.9%，生成的编译器后端性能与手写内核持平（1.014×），完成 RTL → TAIDL → ACT → XLA 完整自动化路径
+- **技术价值**：S 级（开创性系统，填补 RTL 到 ISA 自动提取空白，消除加速器软件栈最大瓶颈，完整方法论 + 形式化验证 + 端到端评估）
 
 ---
 
