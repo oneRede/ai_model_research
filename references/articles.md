@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：57 篇文章**。最近一次同步：2026-08-28。
+> **当前规模：58 篇文章**。最近一次同步：2026-08-29。
 ---
 
 ## 📚 文章索引
@@ -950,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 57 篇）
+## 🔍 观察项 / 候选材料（不计入 58 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1090,9 +1090,28 @@
   - 解决 Graph RAG 核心瓶颈：图检索模型需要标注问答数据，但自动抽取的知识图谱无标注
 - **技术价值**：A 级（填补 Graph RAG 实际部署的监督学习空白，提供从问题定义到方法论到实验验证的完整闭环，为无标注场景下的图检索训练提供可复现方案）
 
+### 58. 基于MLLM路由的异构集成模型：实现鲁棒的跨数据集图像分类
+- **原标题**：MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification
+- **作者**：Daniel Perkins, John Squires, Janou Milligan, Chandra Raskoti, Linda Ungerboeck（田纳西大学）
+- **日期**：2026-08-27
+- **类型**：学术论文
+- **来源**：arXiv:2608.13463v2
+- **译文**：[works/arxiv-2608-13463-translation.md](../works/arxiv-2608-13463-translation.md)
+- **原文**：https://arxiv.org/abs/2608.13463
+- **核心创新**：
+  - ARMDIL框架：用零样本MLLM智能体替代传统训练型路由器，实现动态路由
+  - 异构集成：整合ResNets、自监督学习（SSL）、视觉语言模型（VLM）三大架构族
+  - 智能路由机制：MLLM（Gemma-4-12B）作为域分类器 + 图像质量评估（模糊度、亮度、对比度、噪声）+ 链式思考推理
+  - 跨域评估：在CIFAR10（自然图像）、EuroSAT（卫星）、FER2013（人脸表情）、OrganAMNIST（医学影像）四个视觉域验证
+  - 性能指标：90.78%准确率，超过最佳单一骨干网络（DINOv3）1.17%，仅比训练型NN-Router低0.40%但F1高0.30%
+  - 零样本优势：无需路由训练，通过prompt修改即可适配新域，提供自然语言推理过程增强可解释性
+  - 域路由准确率：FER2013达99.82%（最佳），EuroSAT为78.20%（MLLM最不确定的域）
+  - 消融实验：自洽性（self-consistency）和图像质量统计对不同域的影响，CoT推理对路由决策的贡献
+- **技术价值**：A 级（MLLM作为智能体路由器的重要应用突破，跨域泛化是实际部署关键问题，零样本路由避免额外训练成本，提供开源实现）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 57 篇）
+## 🔍 观察项 / 候选材料（不计入 58 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
