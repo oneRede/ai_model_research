@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：58 篇文章**。最近一次同步：2026-08-29。
+> **当前规模：59 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -950,7 +950,7 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 58 篇）
+## 🔍 观察项 / 候选材料（不计入 59 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1109,9 +1109,27 @@
   - 消融实验：自洽性（self-consistency）和图像质量统计对不同域的影响，CoT推理对路由决策的贡献
 - **技术价值**：A 级（MLLM作为智能体路由器的重要应用突破，跨域泛化是实际部署关键问题，零样本路由避免额外训练成本，提供开源实现）
 
+### 59. Cocoon：基于相关噪声的差分隐私训练系统架构
+- **原标题**：Cocoon: A System Architecture for Differentially Private Training with Correlated Noises
+- **作者**：Donghwan Kim, Xin Gu（宾夕法尼亚州立大学）；Jinho Baek, Timothy Lo, Younghoon Min, Kwangsik Shin, Jongryool Kim（SK 海力士）；Jongse Park（韩国科学技术院）；Kiwan Maeng（宾夕法尼亚州立大学）
+- **日期**：2026-07
+- **类型**：学术论文
+- **来源**：USENIX OSDI 2026
+- **译文**：[works/osdi26-kim-donghwan-translation.md](../works/osdi26-kim-donghwan-translation.md)
+- **原文**：https://www.usenix.org/conference/osdi26/presentation/kim-donghwan
+- **核心创新**：
+  - 异构噪声历史管理：智能分区存储噪声历史矩阵到 GPU/CPU/CXL 内存三层，根据访问模式动态迁移（热噪声-温噪声-冷噪声）
+  - 稀疏嵌入优化：惰性噪声生成（仅为实际访问的嵌入生成噪声）+ 增量更新（紧凑表示存储非零条目）+ 有损压缩（冷噪声量化）
+  - 近内存处理集成：利用 NMP 设备卸载随机数生成、矩阵运算、压缩/解压缩，减少数据移动
+  - 性能突破：1.23-10.82× 加速（ResNet-50 1.23×、BERT-Large 4.87×、DLRM 10.82×）
+  - 内存优化：峰值 GPU 内存使用量减少 40-65%
+  - 真实硬件验证：基于 FPGA 的 NMP 原型（Xilinx Alveo U280）+ CXL 内存扩展
+  - 解决相关噪声机制的系统挑战：DP-FTRL 和 Matrix Mechanism 的噪声历史达数十到数百 GB，超出 GPU 内存容量
+- **技术价值**：A 级（填补差分隐私训练系统优化空白，OSDI 2026 系统顶会，完整的性能特征分析-系统设计-真实硬件实现闭环，为隐私保护 AI 的实际部署提供关键系统支持）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 58 篇）
+## 🔍 观察项 / 候选材料（不计入 59 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

@@ -44,6 +44,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | virtual-width-networks-translation.md | Virtual Width Networks | arXiv:2511.11238 | Transformer 架构创新 |
 | arxiv-2608-17188-translation.md | Token Optimization and Context Window Management in Multi-Agent AI Workflows | arXiv:2608.17188 | 多智能体工作流优化 |
 | cerebras-disaggregated-inference-translation.md | Disaggregated Inference | Cerebras Blog | 推理架构与硬件优化 |
+| osdi26-kim-donghwan-translation.md | Cocoon: A System Architecture for Differentially Private Training with Correlated Noises | USENIX OSDI 2026 | 差分隐私训练系统架构 |
 
 ## 作品方向参考
 
