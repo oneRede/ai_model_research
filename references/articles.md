@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：61 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：62 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -964,7 +964,7 @@
   - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
   - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-## 🔍 观察项 / 候选材料（不计入 61 篇）
+## 🔍 观察项 / 候选材料（不计入 62 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1159,9 +1159,26 @@
   - 完整分析：理论量化通信量和算术强度，揭示朴素 TP 在瓶颈架构下的扩展瓶颈
 - **技术价值**：A 级（首个针对低秩预训练优化张量并行的工作，系统-算法协同设计，填补低秩 LLM 训练可扩展性空白，开源实现）
 
+### 62. SONAR：去中心化学习中的拓扑与协作基准测试
+- **原标题**：SONAR: Benchmarking Topology and Collaboration in Decentralized Learning
+- **作者**：Joyce Yuan, Yichuan Shi, Abhishek Singh, Rishi Sharma, Ramesh Raskar, Jonas Blanc, Martin Jaggi（MIT Media Lab, Microsoft Research, EPFL）
+- **日期**：2026
+- **类型**：学术论文
+- **来源**：MLSys 2026 口头报告
+- **译文**：[works/mlsys-2026-oral-3857-translation.md](../works/mlsys-2026-oral-3857-translation.md)
+- **原文**：https://mlsys.org/virtual/2026/oral/3857
+- **核心创新**：
+  - SONAR 框架：首个统一的拓扑感知去中心化学习评测框架（通信+拓扑管理+遥测）
+  - 拓扑是一等系统变量：影响随规模和数据异质性放大，需与算法协同设计
+  - 效率前沿：环形拓扑在 10% 通信开销下达到完全图 95% 准确率，稀疏结构化拓扑可匹配密集图性能
+  - 协作者崩溃：首次系统性识别自适应协作故障模式（相似度选择→多样性降低→泛化退化）
+  - 三角权衡：量化准确率-通信效率-隐私保护的系统级权衡关系
+  - 实践指导：五项设计建议，代码与基准测试开源
+- **技术价值**：A 级（去中心化学习拓扑研究的重要突破，MLSys 2026 系统顶会，填补拓扑评测框架空白）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 61 篇）
+## 🔍 观察项 / 候选材料（不计入 62 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

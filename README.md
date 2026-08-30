@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（59 篇）
+### 翻译作品（62 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -110,6 +110,9 @@ ai_application_research/
 | SelfGraphRAG: 用合成问答生成弥合基于图的 RAG 中的监督空白 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25123-translation.md](works/arxiv-2608-25123-translation.md) |
 | 基于MLLM路由的异构集成模型：实现鲁棒的跨数据集图像分类 | 学术论文 | 2026-08-27 | [works/arxiv-2608-13463-translation.md](works/arxiv-2608-13463-translation.md) |
 | Cocoon：基于相关噪声的差分隐私训练系统架构 | 学术论文 | 2026-07 | [works/osdi26-kim-donghwan-translation.md](works/osdi26-kim-donghwan-translation.md) |
+| OSWorld-Human：计算机使用代理效率基准测试 | 学术论文 | 2026-05-18 | [works/osworld-human-translation.md](works/osworld-human-translation.md) |
+| BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架 | 学术论文 | 2025-12-13 | [works/arxiv-2512-12131-translation.md](works/arxiv-2512-12131-translation.md) |
+| SONAR：去中心化学习中的拓扑与协作基准测试 | 学术论文 | 2026 | [works/mlsys-2026-oral-3857-translation.md](works/mlsys-2026-oral-3857-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
