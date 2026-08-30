@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：62 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：63 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -964,7 +964,7 @@
   - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
   - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-## 🔍 观察项 / 候选材料（不计入 62 篇）
+## 🔍 观察项 / 候选材料（不计入 63 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1176,9 +1176,29 @@
   - 实践指导：五项设计建议，代码与基准测试开源
 - **技术价值**：A 级（去中心化学习拓扑研究的重要突破，MLSys 2026 系统顶会，填补拓扑评测框架空白）
 
+### 63. CAKE：基于层级偏好的级联自适应KV缓存淘汰
+- **原标题**：CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences
+- **作者**：Ziran Qin, Yuchen Cao, Mingbao Lin, Wen Hu, Shixuan Fan, Ke Cheng, Weiyao Lin, Jianguo Li（上海交通大学，蚂蚁集团）
+- **日期**：2025-03-16（初次提交），2025-12-24（v2更新）
+- **类型**：学术论文
+- **来源**：arXiv:2503.12491v2
+- **译文**：[works/cake-kv-cache-eviction-translation.md](../works/cake-kv-cache-eviction-translation.md)
+- **原文**：https://arxiv.org/abs/2503.12491
+- **代码**：https://github.com/antgroup/cakekv
+- **核心创新**：
+  - "切蛋糕问题"类比：将KV缓存分配视为在固定内存预算下的最优分配问题
+  - 双维度层级偏好评估：空间分散度（注意力熵）+ 时间变化（注意力方差）
+  - 自适应缓存分配：根据每层的注意力模式动态分配缓存大小，突破均匀分配和固定模式的局限
+  - 级联内存管理：在预填充阶段逐层管理内存预算，确保峰值内存不超限
+  - 容忍注意力偏移的淘汰指标：考虑token重要性随时间的持续性和变化性
+  - 性能突破：仅用3.2%的KV缓存保持模型性能，128K token时实现10倍以上解码延迟加速
+  - 广泛验证：5种模型（Llama2/3, Mistral, Qwen2.5, Gemma）× 2个基准（LongBench 16数据集，NeedleBench）
+  - 方法通用性：与现有KV淘汰方法（StreamingLLM, H2O等）和量化技术兼容
+- **技术价值**：A 级（LLM推理优化的重要突破，首次从注意力动态双维度优化KV缓存分配，理论严谨（数学证明），实验全面，代码开源）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 62 篇）
+## 🔍 观察项 / 候选材料（不计入 63 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
