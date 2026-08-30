@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：59 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：60 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -950,7 +950,21 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-## 🔍 观察项 / 候选材料（不计入 59 篇）
+
+### 60. OSWorld-Human：计算机使用代理效率基准测试
+- **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
+- **作者**：Reyna Abhyankar, Qi Qi, Yiying Zhang
+- **日期**：2026-05-18
+- **类型**：学术论文
+- **来源**：arXiv:2506.16042v2
+- **译文**：[works/osworld-human-translation.md](../works/osworld-human-translation.md)
+- **原文**：https://arxiv.org/abs/2506.16042
+- **核心创新**：
+  - 首次系统研究：对计算机使用代理（CUA）的时序性能进行首次系统性分析，发现LLM调用（规划/判断/反思）占总延迟的75-96%
+  - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
+  - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
+  - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
+## 🔍 观察项 / 候选材料（不计入 60 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1129,7 +1143,7 @@
 
 ---
 
-## 🔍 观察项 / 候选材料（不计入 59 篇）
+## 🔍 观察项 / 候选材料（不计入 60 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
