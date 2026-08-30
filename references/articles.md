@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：60 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：61 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -964,7 +964,7 @@
   - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
   - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-## 🔍 观察项 / 候选材料（不计入 60 篇）
+## 🔍 观察项 / 候选材料（不计入 61 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1141,9 +1141,27 @@
   - 解决相关噪声机制的系统挑战：DP-FTRL 和 Matrix Mechanism 的噪声历史达数十到数百 GB，超出 GPU 内存容量
 - **技术价值**：A 级（填补差分隐私训练系统优化空白，OSDI 2026 系统顶会，完整的性能特征分析-系统设计-真实硬件实现闭环，为隐私保护 AI 的实际部署提供关键系统支持）
 
+### 61. BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架
+- **原标题**：BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models
+- **作者**：Zhengyang Wang, Ziyue Liu, Ruijie Zhang, Avinash Maurya, Paul Hovland, Bogdan Nicolae, Franck Cappello, Zheng Zhang
+- **日期**：2025-12-13
+- **类型**：学术论文
+- **来源**：arXiv:2512.12131v2
+- **译文**：[works/arxiv-2512-12131-translation.md](../works/arxiv-2512-12131-translation.md)
+- **原文**：https://arxiv.org/abs/2512.12131
+- **核心创新**：
+  - 瓶颈感知张量并行（BTP）：将 TP 分块边界移至低秩瓶颈处，沿大维度切分、在低维度通信，通信量减少 5.7× vs 朴素低秩 TP
+  - 在线 RMSNorm：融合统计量交换到 TP 集合通信，消除独立的小负载通信，保持数学等价性和数值稳定性
+  - 线性层分组：下投影拼接 + 上投影批量 GEMM，减少核函数启动、提升算术强度和有效带宽
+  - 无通信低秩激活检查点：重前向完全在 TP 分块内部，利用低秩激活节省内存的同时无额外通信开销
+  - 性能突破：1.46-1.91× 加速 vs 全秩基线，1.87-2.27× 加速 vs 朴素低秩 TP（1B-40B 模型，NERSC Perlmutter）
+  - 通用性：适用于多种瓶颈架构（SVD、CoLA、LaX），提供可组合的 Nanotron 引擎实现
+  - 完整分析：理论量化通信量和算术强度，揭示朴素 TP 在瓶颈架构下的扩展瓶颈
+- **技术价值**：A 级（首个针对低秩预训练优化张量并行的工作，系统-算法协同设计，填补低秩 LLM 训练可扩展性空白，开源实现）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 60 篇）
+## 🔍 观察项 / 候选材料（不计入 61 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
