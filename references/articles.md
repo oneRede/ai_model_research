@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：63 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：64 篇文章**。最近一次同步：2026-08-30。
 ---
 
 ## 📚 文章索引
@@ -964,7 +964,7 @@
   - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
   - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-## 🔍 观察项 / 候选材料（不计入 63 篇）
+## 🔍 观察项 / 候选材料（不计入 64 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1196,9 +1196,31 @@
   - 方法通用性：与现有KV淘汰方法（StreamingLLM, H2O等）和量化技术兼容
 - **技术价值**：A 级（LLM推理优化的重要突破，首次从注意力动态双维度优化KV缓存分配，理论严谨（数学证明），实验全面，代码开源）
 
+### 64. FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎
+- **原标题**：FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving
+- **作者**：Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, Stephanie Wang, Tianqi Chen, Baris Kasikci, Vinod Grover, Arvind Krishnamurthy, Luis Ceze
+- **日期**：2025-01-02（初次提交），2025-04-21（v2更新）
+- **类型**：学术论文
+- **来源**：arXiv:2501.01005v2 [cs.DC]
+- **会议**：MLSys 2025（已接收）
+- **译文**：[works/arxiv-2501-01005-translation.md](../works/arxiv-2501-01005-translation.md)
+- **原文**：https://arxiv.org/abs/2501.01005
+- **项目主页**：http://flashinfer.ai/
+- **代码**：https://github.com/flashinfer-ai/flashinfer
+- **核心创新**：
+  - 统一的块稀疏格式（BSR）：将 PagedAttention、RadixAttention 等多样化 KV 缓存存储模式统一为块稀疏矩阵，支持任意块大小 $(B_r, B_c)$ 和向量级稀疏
+  - 可组合格式（Composable Formats）：根据前缀共享等先验知识分解 KV 缓存，使用不同块大小的多个稀疏矩阵提升内存效率和共享内存重用
+  - 可定制的注意力模板与 JIT 编译：提供 CUDA 模板和编程接口，支持用户自定义注意力变体（logits 变换、掩码、RoPE 融合等），通过 JIT 编译生成优化内核
+  - 动态负载均衡调度：分离编译时瓦片大小选择与运行时调度，使用 Stream-K 风格算法适应变长序列，同时兼容 CUDAGraph 静态配置要求
+  - 多种瓦片尺寸微内核：支持 ${(1,16,32,64,128) \times (32,64,128)}$ 瓦片大小，根据硬件架构（Turing 到 Hopper）和工作负载（prefill/decode）选择最优配置
+  - 头组融合（Head-Group Fusion）：GQA 中将查询头与查询长度维度融合，单次共享内存加载服务整个组，提升短查询场景的 KV 缓存重用
+  - 性能突破：相比 Triton 后端实现 29-69% 的逐 token 延迟降低，长上下文推理延迟降低 28-30%，并行生成加速 13-17%
+  - 主流框架集成：已集成到 vLLM、SGLang、MLC-Engine 等生产级 LLM 服务系统
+- **技术价值**：A 级（MLSys 2025 论文，LLM 推理服务注意力优化的系统性解决方案，从 GPU 架构到系统集成的完整技术栈，已在工业界大规模部署）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 63 篇）
+## 🔍 观察项 / 候选材料（不计入 64 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
