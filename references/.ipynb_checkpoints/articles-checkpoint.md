@@ -1,0 +1,1207 @@
+# 文章索引
+
+> **本文件是文章索引与计数的唯一权威源（single source of truth）。**
+>
+> **计数规则（machine-checkable）：**
+> 一篇文章 = 一个 `### N. {标题}` 形式的编号小节，且不属于本文末尾的"已跟踪产品 / 项目"段落。
+> 占位条目（"未找到 / 待补充"）**不写在编号正文里**，而是统一进 `references/AGENTS.md` 的"待补充"列表，避免污染计数。
+> 全局连续编号（不按脉络重置），最大编号 = 文章总数。
+>
+> **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
+> 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
+>
+> **当前规模：63 篇文章**。最近一次同步：2026-08-30。
+---
+
+## 📚 文章索引
+
+### 1. Kimi K3：开放前沿智能
+- **原标题**：KIMI K3: OPEN FRONTIER INTELLIGENCE
+- **作者**：Kimi 团队（月之暗面 Moonshot AI）
+- **日期**：2026-07-27
+- **类型**：技术报告
+- **来源**：arXiv:2607.24653v1
+- **译文**：[works/kimi-k3-open-frontier-intelligence.md](../works/kimi-k3-open-frontier-intelligence.md)
+- **原文**：https://arxiv.org/abs/2607.24653v1
+- **核心创新**：
+  - 2.8T 参数 MoE 模型，104B 激活参数，100 万 token 上下文
+  - Kimi Delta 注意力（KDA）：混合线性注意力机制
+  - 注意力残差（AttnRes）：跨层信息流
+  - 稳定潜在混合专家：896 路由专家 + 分位数均衡
+  - MXFP4/MXFP8 量化感知训练
+  - 百万 token 智能体强化学习
+- **技术价值**：S 级（全球首个开放 3T 级模型，开源前沿重大突破）
+
+### 2. 在 NVIDIA GB300 NVL72 上创造 MoE 预训练世界记录
+- **原标题**：Setting a World Record for MoE Pre-Training on NVIDIA GB300 NVL72
+- **作者**：Kirthi Devleker
+- **日期**：2026-07-21
+- **类型**：官方技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-gb300-moe-training-world-record.md](../works/nvidia-gb300-moe-training-world-record.md)
+- **原文**：https://developer.nvidia.com/blog/setting-a-world-record-for-moe-pre-training-on-nvidia-gb300-nvl72/
+- **核心创新**：
+  - 1,648 TFLOPs/GPU 训练性能世界记录（DeepSeek-V3 671B）
+  - 3× 性能提升（GB300 vs GB200）
+  - 第五代 NVLink：1.8 TB/s 单 GPU 带宽，130 TB/s 全对全
+  - 算法-系统协同设计
+  - 6 个月内软件优化 1.5× 性能提升
+  - 框架优化：Megatron Core、TorchTitan（6×）、JAX（10×）
+- **技术价值**：A 级（MoE 训练基础设施新标杆）
+
+### 3. 大规模隐藏解码：大语言模型的潜在计算扩展
+- **原标题**：Hidden Decoding at Scale: Latent Computation Scaling for Large Language Models
+- **作者**：WeChat AI Team（微信 AI 团队）
+- **日期**：2026-07-09
+- **类型**：学术论文
+- **来源**：arXiv:2607.08186
+- **译文**：[works/hidden-decoding-at-scale.md](../works/hidden-decoding-at-scale.md)
+- **原文**：https://arxiv.org/abs/2607.08186
+- **核心创新**：
+  - Hidden Decoding：序列长度扩展方法（固定 Transformer 骨干）
+  - Stream-Factorized Attention：注意力成本从 O(n²) 降至 O(n)
+  - 首个在 100B+ MoE 规模展示的序列扩展方法
+  - 在 WeLM-HD4-80B 和 WeLM-HD4-617B 上验证
+  - 扩展因子 n=1→2→4→8，增益单调增长
+  - 与流水线并行兼容，解决循环模型扩展难题
+- **技术价值**：A 级（新的模型扩展范式）
+
+### 4. OlmoEarth 平台：行星级地理空间推理
+- **原标题**：The OlmoEarth Platform: Geospatial inference at planetary scale
+- **作者**：Allen Institute for AI
+- **日期**：2026-07-28
+- **类型**：技术博客
+- **来源**：Allen Institute for AI Blog
+- **译文**：[works/olmoearth-infrastructure-translation.md](../works/olmoearth-infrastructure-translation.md)
+- **原文**：https://allenai.org/blog/olmoearth-infrastructure
+- **核心创新**：
+  - OlmoEarth Run：行星级地理空间推理执行层
+  - 三阶段流水线：CPU 预处理 → GPU 推理 → CPU 后处理
+  - 大规模并行：19,600 CPUs + 994 GPUs，155× 加速（4,737h → 30.5h）
+  - 容错设计：幂等任务、自动重试、多源回退
+  - 成本效率：每平方公里不到一美分，大陆级推理约一天
+  - 元数据索引：避免压垮外部 STAC API，窗口化读取云优化格式
+- **技术价值**：A 级（地球观测基础模型工业级部署架构）
+
+### 5. CoSA：通过代理-内核协同设计的稀疏注意力加速长上下文推理
+- **原标题**：CoSA: Accelerating Long-Context Inference via Proxy-Kernel Co-Designed Sparse Attention
+- **作者**：Yufei Xue, Lin Niu, Hong Liu 等（腾讯）
+- **日期**：2026-07-28
+- **类型**：学术论文
+- **来源**：arXiv:2607.25291
+- **译文**：[works/cosa-sparse-attention-translation.md](../works/cosa-sparse-attention-translation.md)
+- **原文**：https://arxiv.org/abs/2607.25291
+- **核心创新**：
+  - 代理-内核协同设计的两阶段稀疏注意力
+  - 内核感知代理（KAP）：利用 OSM 行最大值标志重排序键块
+  - 有序跳过内核（OSK）：动态跳过低贡献块
+  - 性能突破：128K 上下文下 4.93× 注意力加速，2.53× TTFT 减少
+  - 在 RULER 和 LongBench-v2 上以最低预算达到最高准确率
+- **技术价值**：S 级（长上下文推理优化的重大突破，系统-算法协同设计范式）
+
+### 6. ForgetBench：大语言模型长期参数记忆遗忘动态基准
+- **原标题**：ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models
+- **作者**：Ruxi Gu, Zhenliang Zhang, Wei Wang
+- **日期**：2026-07-29
+- **类型**：学术论文
+- **来源**：arXiv:2607.26455
+- **译文**：[works/forgetbench-translation.md](../works/forgetbench-translation.md)
+- **原文**：https://arxiv.org/abs/2607.26455
+- **核心创新**：
+  - ForgetBench 基准：首个系统性评估 LLM 持续知识编辑中遗忘行为的框架
+  - 双范式评测：concept-based QA（孤立事实）+ scenario-based QA（关系知识）
+  - 时序编辑框架：使用时序有序的知识流进行顺序编辑
+  - 统一评估指标：temporal decay（时间衰减）、retention strength（保留强度）、cross-instance stability（跨实例稳定性）
+  - 实证发现：现有知识编辑方法难以平衡长期保留与泛化质量
+- **技术价值**：A 级（知识编辑领域新评测基准，填补持续学习评估空白）
+
+### 7. 语言模型中的全局工作空间
+- **原标题**：A global workspace in language models
+- **作者**：Anthropic AI 团队
+- **日期**：2026 年
+- **类型**：可解释性研究报告
+- **来源**：Anthropic 官方研究博客
+- **译文**：[works/global-workspace-translation.md](../works/global-workspace-translation.md)
+- **原文**：https://www.anthropic.com/research/global-workspace
+- **核心创新**：
+  - 发现 J-空间（雅可比空间）：Claude 的内部"思维工作空间"
+  - 雅可比透镜（Jacobian lens）技术：揭示模型未输出的内部思维
+  - 全局工作空间理论在 LLM 的验证：5 大功能特性（可报告、可控制、用于推理、灵活复用、区别自动处理）
+  - 实际监控应用：检测测试意识、数据造假、恶意目标
+  - 意识问题讨论：通达意识 vs 现象意识，与神经科学的双向启发
+- **技术价值**：S 级（可解释性研究重大突破，AI 对齐与安全的实用工具）
+
+### 8. SVR：通过联合判定-置信度强化学习实现自适应测试时计算的自我验证精炼
+- **原标题**：SVR: Self-Verifying Refinement via Joint Verdict-Confidence Reinforcement Learning for Adaptive Test-Time Compute
+- **作者**：Hongyu Chen, Liang Lin, Guangrun Wang（中山大学）
+- **日期**：2026-07-30
+- **类型**：学术论文
+- **来源**：arXiv:2607.28457
+- **译文**：[works/svr-self-verifying-refinement-translation.md](../works/svr-self-verifying-refinement-translation.md)
+- **原文**：https://arxiv.org/abs/2607.28457
+- **核心创新**：
+  - 自我验证精炼（SVR）：无预言机的多轮强化学习框架
+  - 联合判定-置信度输出：每轮生成（解决方案 + Correct/Incorrect/Unsure 判定 + 0-1 置信度）
+  - 自适应停止规则：仅当判定为 Correct 且置信度 ≥ 阈值时保留答案
+  - 基于 GRPO 的固定视界训练：整合求解、自我验证和格式奖励
+  - Qwen3.5-2B 在 7 个数学推理基准上达到 0.563 准确率，平均 2.99 轮推理
+  - 超越固定预算和预言机引导基线，token 消耗仅为十样本投票的 51%
+- **技术价值**：S 级（测试时计算自适应分配的重大突破，无需外部验证器）
+
+### 9. LATCH：扩散语言模型的候选感知解码
+- **原标题**：Where and When to Commit: Candidate-Aware Decoding for Diffusion Language Models
+- **作者**：Chia-Ming Lee, Ming-Ching Chang, Xin Li, Yu-Lun Liu, Chih-Chung Hsu
+- **日期**：2026-07-30
+- **类型**：学术论文
+- **来源**：arXiv:2607.28166
+- **译文**：[works/latch-diffusion-acceleration-translation.md](../works/latch-diffusion-acceleration-translation.md)
+- **原文**：https://arxiv.org/abs/2607.28166
+- **核心创新**：
+  - 双轴解耦设计：CVC（置信度验证提交）控制全局终止，BWEC（分块提前提交）控制局部加速
+  - 候选感知提前退出：动态提取候选答案，验证置信度 + argmax 稳定性
+  - 任务相关稳定化时机：短答案 s_0.9=0.04 vs 长推理 s_0.9=0.96
+  - 单套超参数跨任务/模型通用：无需针对任务或模型调优
+  - 短答案任务：9.3-17.8× TPS 加速，长推理任务：2.0-3.3× TPS 加速
+  - 在 11 任务、2 模型（LLaDA/Dream）上保持准确率 ±2.0 点以内
+- **技术价值**：S 级（扩散语言模型推理加速重大突破，训练无关优化新范式）
+
+### 10. 从专家归约到行为分歧：追踪稀疏 MoE 推理中的数值状态
+- **原标题**：From Expert Reduction to Behavioral Divergence: Tracing Numerical State through Sparse MoE Inference
+- **作者**：Tianyang Zhu（独立研究者）
+- **日期**：2026-07-30
+- **类型**：学术论文
+- **来源**：arXiv:2607.28097
+- **译文**：[works/sparse-moe-numerical-state-translation.md](../works/sparse-moe-numerical-state-translation.md)
+- **原文**：https://arxiv.org/abs/2607.28097
+- **核心创新**：
+  - 揭示数学上等价的专家归约顺序在有限精度下产生可观测的不同执行结果
+  - 四种聚合方案（P32/C/A/B）：分离操作数表示与累加器精度的影响
+  - 事件方向分化：中文提示"朋友昨天打来电话"产生 202 个裁员 vs. 113 个招聘延续
+  - 状态边界验证：mHC 后状态（token 内边界）和完整持久状态（跨 token 边界）的充分性
+  - 受控实验：精确端点重建在 DeepSeek-V4-Flash 上复现分支轨迹
+  - 确定性重放：10 个 64-token 分支完全可重现，证明分歧非随机性
+- **技术价值**：S 级（MoE 数值稳定性的重大发现，为运行时和硬件设计提供数值兼容性契约）
+
+### 11. 虚拟宽度网络
+- **原标题**：Virtual Width Networks
+- **作者**：ByteDance Seed Team
+- **日期**：2025-11-17
+- **类型**：学术论文
+- **来源**：arXiv:2511.11238
+- **译文**：[works/virtual-width-networks-translation.md](../works/virtual-width-networks-translation.md)
+- **原文**：https://arxiv.org/abs/2511.11238
+- **核心创新**：
+  - 虚拟宽度网络（VWN）：解耦嵌入宽度与骨干网络宽度，扩展表征能力而计算成本几乎不变
+  - 广义超连接（GHC）：统一 Hyper-Connections 和 Frac-Connections 的轻量级连接机制
+  - 对数线性缩放关系：虚拟宽度因子与损失之间的缩放定律
+  - 大规模验证：3.3B MoE 模型，8× 虚拟宽度扩展，token 效率提升 2-3 倍
+  - 与多 token 预测（MTP）协同：虚拟宽度与密集监督的互补增益
+- **技术价值**：S 级（突破宽度-计算二次方耦合，提出模型扩展新维度，理论 + 大规模验证）
+
+### 12. GFlowRL：将分布匹配强化学习扩展到大语言模型
+- **原标题**：GFlowRL: Scaling Distribution-Matching RL to Large Language Models
+- **作者**：Xiaodong Liu, Michael Xu, Jack W. Stokes, Paul Smolensky, Doug Burger, Jianfeng Gao
+- **日期**：2026-07-27
+- **类型**：学术论文
+- **来源**：arXiv:2607.13394v1
+- **译文**：[works/gflowrl-scaling-distribution-matching-llm-post-training.md](../works/gflowrl-scaling-distribution-matching-llm-post-training.md)
+- **原文**：https://arxiv.org/abs/2607.13394
+- **核心创新**：
+  - 用批内蒙特卡洛估计替代可学习配分函数，移除辅助网络
+  - 梯度范数从 10^14 降至 10^-2，恢复训练稳定性
+  - 重要性采样校正 + 非对称流间隙裁剪两大稳定器
+  - 14B 模型 Codeforces 2048 评分（超越 o1 +157 Elo，接近 o3-mini）
+  - AdvBench/HarmBench 红队测试 SOTA（82.5%/79.5% ASR@1）
+  - 首次在稠密+稀疏架构（最大 235B MoE）稳定扩展 GFlowNets
+- **技术价值**：A 级（LLM 后训练核心算法突破，分布匹配 RL 工程化里程碑）
+
+### 13. AURORA-LM：面向连续潜在扩散语言建模的自编码统一表示
+- **原标题**：AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling
+- **作者**：Jiajun Liang, Yucheng Liao, Yukang Cao, Jiazhe Wei, Ken Li, Wende Tan, Jiankun Zhang, ZY Cui, Jingkang Yang, Liucheng Guo, Shiqi Yang, B. Yang, Caifeng Shan, Ziwei Liu, Chenyang Si
+- **日期**：2026-08-03
+- **类型**：学术论文
+- **来源**：arXiv:2608.02602v1
+- **译文**：[works/aurora-lm-continuous-latent-diffusion-translation.md](../works/aurora-lm-continuous-latent-diffusion-translation.md)
+- **原文**：https://arxiv.org/abs/2608.02602
+- **核心创新**：
+  - 解耦设计：将可解码文本表示构建与生成分布建模分离
+  - Query-based Encoder-Decoder：构建高容量、前缀对齐的潜在序列
+  - Block-causal Diffusion Transformer：通过流匹配学习全宽度潜在分布
+  - 输入瓶颈策略：仅对噪声输入路径应用低秩投影（Db=128），保留全宽度清洁潜在预测目标（D=1024）
+  - Self-trajectory Consistency：对齐去噪轨迹上相邻状态的预测
+  - 噪声级别校准：tan-d 调度将噪声分配调整到潜在宽度
+  - 1B 参数模型超越 1.8B Cola-DLM，在昇腾 NPU 上完成所有实验
+- **技术价值**：S 级（连续语言生成范式突破，解耦表示学习与分布建模的方法论创新）
+
+### 14. MA-LoT：基于多智能体 Lean 的长链式思考推理增强形式化定理证明
+- **原标题**：MA-LoT: Multi-Agent Lean-based Long Chain-of-Thought Reasoning enhances Formal Theorem Proving
+- **作者**：Ruida Wang, Rui Pan, Yuxin Li, Jipeng Zhang, Yizhen Jia, Shizhe Diao, Renjie Pi, Junjie Hu, Tong Zhang
+- **日期**：2025-03
+- **类型**：学术论文
+- **来源**：arXiv:2503.03205
+- **译文**：[works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md](../works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md)
+- **原文**：https://ar5iv.labs.arxiv.org/html/2503.03205
+- **核心创新**：
+  - 首个多智能体 Lean4 定理证明框架：Prover Agent（完整证明生成）+ Corrector Agent（错误分析与修正）
+  - LoT-Transfer Learning（LoT-TL）训练流程：使形式化推理能力在 Long CoT 中涌现，无需专门标注数据
+  - 三阶段训练：NL Long CoT（126K 数据）→ Lean SFT（54K 数据）→ Correction（64K 数据）
+  - 系统提示控制 Long CoT 开关：训练时 WITHOUT（占位符）、推理时 WITH（激活能力）
+  - MiniF2F-Test 达到 61.07% 准确率（GPT-4: 22.95%, 树搜索: 50.70%, 完整证明: 55.33%）
+  - 成功证明 IMO/AIME 级别问题，消融实验验证各组件有效性
+- **技术价值**：S 级（形式化验证与 Long CoT 结合的首个框架，多智能体协作新范式）
+
+### 15. 轻量语言模型的检索增强推理
+- **原标题**：Retrieval-Augmented Reasoning with Lean Language Models
+- **作者**：Ryan Sze-Yin Chan, Federico Nanni, Tomas Lazauskas, Rosie Wood, Penelope Yong, Lionel Tarassenko, Mark Girolami, James Geddes, Andrew Duncan
+- **日期**：2025-08-15
+- **类型**：学术论文（技术报告）
+- **来源**：arXiv:2508.11386
+- **译文**：[works/lean-language-model-rag-reasoning-translation.md](../works/lean-language-model-rag-reasoning-translation.md)
+- **原文**：https://arxiv.org/abs/2508.11386
+- **核心创新**：
+  - 在单个轻量模型架构（1.5B-32B）中整合推理与检索增强生成（RAG）
+  - 密集检索器 + 微调 Qwen2.5-Instruct：利用 DeepSeek-R1 推理轨迹进行领域特定微调
+  - 文档摘要压缩：减少 85% 文档长度，平均上下文从 74,641 tokens 降至 7,544 tokens
+  - NHS 医疗知识库案例：990 条目、1000 评估样本、2000 训练样本
+  - 合成数据生成 + 推理轨迹蒸馏 + 预算强制（budget-forcing）测试时计算控制
+  - 32B 模型病症识别准确率 56%，接近前沿模型（GPT-4o/o3-mini/DeepSeek-R1）
+  - 1.5B 模型病症识别 53%，超越 32B 非推理基线（54%）
+  - 完整开源实现 + 3700 GPU 小时计算资源详情（Azure/Baskerville/Isambard-AI）
+- **技术价值**：A 级（轻量模型 RAG+推理整合工程化方案，隐私保护场景实用突破）
+
+### 16. LLaDA MoE v2：扩展混合专家扩散语言模型
+- **原标题**：LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models
+- **作者**：Fengqi Zhu, Shaoxuan Xu, Jingyang Ou, Zebin You, Yipeng Xing, Huabin Liu, Xiaolu Zhang, Jun Zhou, Zhenzhong Lan, Yankai Lin, Wayne Xin Zhao, Jianguo Li, Chongxuan Li, Ji-Rong Wen（人大高瓴 AI 学院、蚂蚁集团）
+- **日期**：2026-08-04
+- **类型**：学术论文
+- **来源**：arXiv:2608.03457
+- **译文**：[works/llada-moe-v2-scaling-diffusion-language-models-translation.md](../works/llada-moe-v2-scaling-diffusion-language-models-translation.md)
+- **原文**：https://arxiv.org/abs/2608.03457
+- **核心创新**：
+  - 首次系统表征 MoE 扩散语言模型（dLLMs）的缩放行为，识别与 AR 模型的量化差异
+  - 优化缩放：最优 batch size 增长指数 0.3481（比 AR 更陡），学习率衰减指数 -0.2447（比 AR 更快）
+  - 计算分配：IsoFLOP 分析揭示略偏数据侧的配置（M*∝C^0.475, D*∝C^0.525）
+  - MoE 架构缩放：更大规模偏好更低激活比例，适度专家粒度（G=8–16）稳健，共享专家比例（S=33.3%）跨规模稳定
+  - 大规模验证：30B-A3B 模型在 23.5T tokens（Qwen3 的 65%）上训练，在知识/推理/编码基准上接近 Qwen3
+  - 仅经 SFT 在 8 个推理/编码任务中的 7 个上超越 SDAR Chat，无需 RL 阶段
+  - 受控实验：10^17–10^20 FLOPs 多档位扫描，三维架构扫描（激活比例/专家粒度/共享专家比例）
+- **技术价值**：S 级（首次系统化 MoE dLLM 缩放定律，填补该领域空白，理论+大规模验证完整）
+
+### 17. 全带宽 Transformer
+- **原标题**：Full-bandwidth transformer
+- **作者**：Xi Wang, Ziyang Cai, Zheng Zhan, Harry Dong, Ying Fan, Gustavo de Rosa, Tim Pearce, John Langford（Johns Hopkins University, Princeton University, Microsoft）
+- **日期**：2026-08-09
+- **类型**：学术论文
+- **来源**：arXiv:2608.08888
+- **译文**：[works/arxiv-2608-08888-translation.md](../works/arxiv-2608-08888-translation.md)
+- **原文**：https://arxiv.org/abs/2608.08888
+- **核心创新**：
+  - 识别自回归 Transformer 的"窄垂直通道"限制：步间仅传递采样 token（log₂|V| bits），顶层隐藏状态（D 维）被丢弃
+  - 潜在反馈解码：通过门控线性单元（GLU）将前一步顶层隐藏状态与当前 token 嵌入融合，拓宽反馈通道至完整 D 维
+  - 时间并行性训练：多遍前向传播（temporal parallelism）解决递归结构的并行训练难题，保留教师强制效率
+  - 渐进调度 + 收缩映射：晚期引入反馈（75% 单遍 + 22% 双遍 + 3% 三遍），3% 三遍批次使反馈映射成为收缩映射，在 1000 遍外推时保持稳定
+  - 1B 参数模型在 400B tokens 上训练，数据效率提升 1.5×-5×（匹配使用更多数据的标准 Transformer）
+  - 推理开销可忽略（< 1% per token），与 vLLM 等现有基础设施兼容
+  - 基础模型生成更短推理轨迹且准确率相当或更好（GSM8K、Math500、HumanEval、MBPP）
+  - 改进通过指令微调延续，融合预填充（Fused）改善非生成任务性能
+- **技术价值**：S 级（Transformer 架构核心创新，首次系统解决步间反馈带宽问题，理论+训练+验证完整）
+
+### 18. Transformer 是贝叶斯网络
+- **原标题**：Transformers are Bayesian Networks
+- **作者**：Greg Coppola
+- **日期**：2026-03-17
+- **类型**：学术论文
+- **来源**：arXiv:2603.17063
+- **译文**：[works/arxiv-2603-17063-translation.md](../works/arxiv-2603-17063-translation.md)
+- **原文**：https://arxiv.org/abs/2603.17063
+- **核心创新**：
+  - 通过 Lean 形式化验证证明：任何权重的 sigmoid transformer 都在其隐式因子图上实现加权循环信念传播（loopy BP）
+  - 构造性证明：显式权重矩阵可在任何声明的因子图上实现精确信念传播，树结构知识库上零幻觉
+  - 唯一性定理：产生精确贝叶斯后验的 sigmoid transformer 必然具有 BP 权重，无其他路径
+  - 识别 AND/OR 布尔结构：注意力=AND（合取）、FFN=OR（析取），严格交替即 Pearl 的 gather/update 算法
+  - 有限概念空间定理：证明可验证推理需要有限验证器，幻觉是无落地概念空间的结构性后果
+  - 所有定理在 Lean 4 中形式化验证 + 实验确认（后验概率匹配到三位小数）
+- **技术价值**：S 级（Transformer 理论基础重大突破，形式化证明 + 实验双重验证，解答"为什么有效"的根本问题）
+
+### 19. 超循环 Transformer
+- **原标题**：Hyperloop Transformers
+- **作者**：Abbas Zeitoun, Lucas Torroba-Hennigen, Yoon Kim
+- **日期**：2026-04-23
+- **类型**：学术论文
+- **来源**：arXiv:2604.21254
+- **译文**：[works/arxiv-2604-21254-translation.md](../works/arxiv-2604-21254-translation.md)
+- **原文**：https://arxiv.org/abs/2604.21254
+- **核心创新**：
+  - 将循环 Transformer 与超连接结合，在循环级别（而非层级别）应用超连接，实现 50% 参数减少的同时保持性能
+  - 三块架构设计：起始块 → 中间块（循环 3 次）→ 结束块，仅中间块参数共享，起始和结束块保持独立
+  - 简化的超连接实现：用对角转移矩阵替代 Sinkhorn 归一化的双随机矩阵，降低计算复杂度
+  - 循环位置嵌入：为每次循环迭代添加位置信息，增强模型表达能力
+  - 在 240M、1B、2B 三个规模上验证，循环版本使用约 50% 参数即可达到深度匹配 Transformer 的性能
+  - INT4 量化后性能保持良好，训练吞吐量仅轻微下降（750K vs 786K tokens/s）
+  - 6 组消融实验覆盖循环次数、并行流数量、超连接数量、转移矩阵参数化等关键设计选择
+- **技术价值**：A 级（参数高效架构创新，实验严谨全面，适用边缘部署场景，工程实用价值高）
+
+### 20. 可变宽度 Transformer
+- **原标题**：Variable-Width Transformers
+- **作者**：Zhaofeng Wu, Oliver Sieberling, Shawn Tan, Rameswar Panda, Yury Polyanskiy, Yoon Kim
+- **日期**：2026-06-16
+- **类型**：学术论文
+- **来源**：arXiv:2606.18246
+- **译文**：[works/arxiv-2606-18246-translation.md](../works/arxiv-2606-18246-translation.md)
+- **原文**：https://arxiv.org/abs/2606.18246
+- **核心创新**：
+  - 提出 ><former（蝴蝶结形 Transformer）架构，打破传统 Transformer 所有层宽度恒定的假设
+  - ×形宽度分配：早期和晚期层较宽，中间层较窄，通过瓶颈结构实现非均匀容量分配
+  - 无参数残差调整机制：固定全局残差维度，各层读写残差流的特定切片，未使用维度通过复制前向传递
+  - 数学证明参数匹配时必然减少平均层宽度和注意力 FLOPs
+  - 在 200M-2B 稠密模型和 3B MoE 模型上验证，困惑度提升约 3%，FLOPs 减少 22%，KV 缓存减少 15%
+  - 深入分析表明 ><former 缓解中间层表示坍缩，更均匀地利用 MLP 激活维度和表示空间
+  - 瓶颈超参数跨规模迁移：ℓ* = 0.75L，d_ℓ* = 0.3d
+- **技术价值**：A 级（架构设计新范式，理论证明与实验验证结合紧密，为非均匀容量分配提供系统化研究）
+
+### 21. SlimQwen：大规模 MoE 模型预训练中的剪枝与蒸馏探索
+- **原标题**：SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training
+- **作者**：Shengkun Tang, Zekun Wang, Bo Zheng, Liangyu Wang, Rui Men, Siqi Zhang, Xiulong Yuan, Zihan Qiu, Zhiqiang Shen, Dayiheng Liu
+- **日期**：2026-05-09（v1）、2026-05-18（v2）
+- **类型**：学术论文
+- **来源**：arXiv:2605.08738
+- **译文**：[works/arxiv-2605-08738-translation.md](../works/arxiv-2605-08738-translation.md)
+- **原文**：https://arxiv.org/abs/2605.08738
+- **核心创新**：
+  - 系统性研究大规模预训练中的 MoE 压缩，覆盖深度、宽度、专家三个维度
+  - 证明剪枝初始化在相同训练预算下始终优于从零训练（平均提升 11.79 分）
+  - 部分保留专家合并策略：保留一半目标专家不变，合并另一半，防止表示同质化
+  - 多 token 预测（MTP）蒸馏：扩展蒸馏目标到多个未来 token，提升主干训练质量和推测解码效率
+  - 渐进式剪枝调度：深度优先/宽度优先/联合策略均优于一次性压缩，提供更平滑的优化轨迹
+  - 实证压缩 Qwen3-Next-80A3B 至 23A2B（4× 压缩），400B token 持续预训练后保持竞争力性能
+  - NTP KD + LM 损失混合优于纯 KD，特别在知识密集型任务（MMLU 从 74.16→74.93）
+  - MTP KD 使推测解码接受率提升显著（acc_4 从 4.09%→8.24%）
+- **技术价值**：S 级（MoE 预训练规模压缩的首个系统性研究，方法创新+大规模实验验证，填补该领域研究空白，对工业界有重要参考价值）
+
+### 22. 超越 RLHF：对齐的统一理论框架
+- **原标题**：Beyond RLHF: A Unified Theoretical Framework of Alignment
+- **作者**：Jihun Yun, Juno Kim, Jongho Park, Junhyuck Kim, Jongha Jon Ryu, Jaewoong Cho, Kwang-Sung Jun
+- **日期**：2025-06-02（v1）、2026-05-18（v2）
+- **类型**：学术论文
+- **来源**：arXiv:2506.01523
+- **译文**：[works/arxiv-2506-01523-translation.md](../works/arxiv-2506-01523-translation.md)
+- **原文**：https://arxiv.org/abs/2506.01523
+- **核心创新**：
+  - 提出对齐的统一理论框架，将对齐重新定义为从配对偏好中进行**分布学习**而非奖励最大化
+  - 基于 Bradley-Terry 模型，假设偏好直接依赖于目标语言模型 π*：ℙ(a≻b|x) = π*(a|x)^γ / (π*(a|x)^γ + π*(b|x)^γ)
+  - 推导出三种有原则的对齐目标函数：
+    1. **PMLE**（偏好最大似然估计）：类似 DPO，但有显式 KL 正则化，避免退化
+    2. **偏好蒸馏**：类似 REBEL，但从 Bradley-Terry 模型明确推导，使用期望偏好而非平方损失
+    3. **反向 KL**（RKL）：RLHF 的修正版本，带额外熵项，γ→0 时退化为 RLHF
+  - 证明三种方法均享有强非渐近 O(1/n) 收敛保证（首个从配对反馈学习分布的此类保证）
+  - 理论解释经验发现：RKL（类 RLHF）比 PMLE（类 DPO）有更优保证，依赖 C_ℛ 而非 C_Π
+  - 识别 RLHF 的渐近困境：固定 β 导致欠拟合，β→0 导致退化；RKL 避免此问题
+  - 实验验证：TL;DR 摘要任务胜率优于基线，通用对话生成更受偏好的响应
+- **技术价值**：S 级（为 RLHF 提供严格理论正当性，统一框架允许不同方法理论比较，首次从理论上确认 RLHF 优于 DPO 的经验发现，填补对齐领域理论基础空白）
+
+### 23. VecInfer：通过离群值抑制向量量化实现高效低比特 KV 缓存的 LLM 推理
+- **原标题**：VecInfer: Efficient LLM Inference with Low-Bit KV Cache via Outlier-Suppressed Vector Quantization
+- **作者**：Dingyu Yao, Chenxu Yang, Zhengyang Tong, Zheng Lin, Wei Liu, Jian Luan, Weiping Wang
+- **日期**：2026-07（ACL 2026）
+- **类型**：学术论文
+- **来源**：ACL 2026 (Volume 1: Long Papers), pages 31527–31543
+- **译文**：[works/acl-2026-1454-translation.md](../works/acl-2026-1454-translation.md)
+- **原文**：https://aclanthology.org/2026.acl-long.1454/
+- **代码**：https://github.com/ydyhello/VecInfer
+- **核心创新**：
+  - 双重变换抑制离群值：平滑变换 + 哈达玛变换，降低键缓存量化难度
+  - SVD 分析证明变换有效性：减小通道级方差，产生无离群值的均匀分布
+  - 融合 CUDA 内核：反量化-计算融合，细粒度分块 + 异步流水线，最小化内存访问
+  - 2-bit 量化达 FP16 精度，Llama-3.1-8B (196k) 上实现 2.7× 自注意力加速、8.3× 端到端延迟降低
+  - LongBench 和 MATH 任务验证，1.25/1.5/2/3/4-bit 全面优于 KIVI/ZipCache/CQ/MILLION
+  - 任务无关码本：双重变换后的均匀分布使码本全面覆盖数据空间
+- **技术价值**：S 级（KV 缓存向量量化的重大突破，解决超低比特量化的核心难题，系统实现完整且开源，填补仓库 KV 缓存量化方向空白）
+
+### 24. ZeroLock：基于模块化更新解耦的并发内存高效 LLM 训练
+- **原标题**：ZeroLock: Concurrent Memory-Efficient LLM Training via Modular Update Decoupling
+- **作者**：Wentao Dai, Xuanran Li, Yuxiang Zhang, Ming Tang, Chao Huang
+- **日期**：2026-08-08
+- **类型**：学术论文
+- **来源**：arXiv:2608.07974
+- **译文**：[works/arxiv-2608-07974-translation.md](../works/arxiv-2608-07974-translation.md)
+- **原文**：https://arxiv.org/abs/2608.07974
+- **代码**：https://anonymous.4open.science/r/unlock_trainer-105B
+- **核心创新**：
+  - ZeroLock 算法：通过局部目标构建打破 BP 更新锁定，模块化解耦实现并发更新
+  - 首个通用理论框架：Bregman 几何下的收敛性分析，证明收敛率 Õ(1/√T)，与 BP 仅差多重对数因子
+  - 系统实现：多 GPU 服务器 + Android 原型，早转发与故障恢复技术
+  - 性能提升：相比 BP 基线，内存减少 26.5%，吞吐量提高 4.9%
+  - 边缘部署：TinyLlama Android 微调峰值 PSS < 4000 MiB，首个移动端 BP-free 训练原型
+  - 理论贡献：建立局部-全局目标映射，为解耦更新的收敛性分析提供系统方法
+- **技术价值**：S 级（边缘设备 LLM 微调完整解决方案，填补 BP-free 训练和移动端部署空白，算法-理论-系统三位一体）
+
+### 25. Intern-S2-Preview：科学智能体基础模型
+- **原标题**：Intern-S2-Preview: Scientific Agentic Foundation Model
+- **作者**：Intern-S2-Preview Team, Shanghai AI Laboratory
+- **日期**：2026-08
+- **类型**：技术报告
+- **来源**：arXiv:2608.13505
+- **译文**：[works/arxiv-2608-13505-translation.md](../works/arxiv-2608-13505-translation.md)
+- **原文**：https://arxiv.org/abs/2608.13505
+- **核心创新**：
+  - Memory Decoder：参数化记忆解码器，冻结 397B 主干 + 可插拔领域记忆，实现模块化专精
+  - 时间序列模块升级：支持 30 万时间步，5-6× 推理加速，扩展到数值预测（MHz 级雷达信号）
+  - 可扩展 RL：部分 rollout + 离策略校正、自适应长度正则化、在线推测解码（2× 加速）、GEPO（群组级熵控制）
+  - 智能体 RL 框架：harness × task 抽象，统一黑白盒智能体，21 万+编程/终端任务 + 自演化任务合成
+  - 预训练技术：视觉预训练（VP）、交错 PDF 数据构建（视觉增益过滤）、大规模图像检索
+  - 系统工程：XTuner + LMDeploy 共置、TITO（token 级输入输出）、PrefixTree 轨迹存储、R3 路由重放
+- **技术价值**：S 级（首个系统性整合科学多模态理解、长时域智能体、可扩展 RL 的工作，工程实践深度极高，填补智能体 RL 工程实践空白）
+
+### 26. LLM 预预训练的不稳定性：并非总是有效——多语言调查研究
+- **原标题**：Instability of LLM Pre-Pretraining: It Doesn't Always Help. An Investigation on Multiple Languages
+- **作者**：Sofiia Riazhskykh, Nam Luu, Ondřej Bojar（查理大学）
+- **日期**：2026-08-09
+- **类型**：学术论文
+- **来源**：arXiv:2608.08800
+- **译文**：[works/arxiv-2608-08800-translation.md](../works/arxiv-2608-08800-translation.md)
+- **原文**：https://arxiv.org/abs/2608.08800
+- **核心创新**：
+  - 系统验证预预训练（pre-pretraining）的有效性：在人工语言（Dyck 语言）上预训练后再进行自然语言训练
+  - 多语言、多设置实验：覆盖 6 种语言（英语、阿尔巴尼亚语、捷克语、丹麦语、荷兰语、芬兰语）、3 种模型规模（154M-481M）、2 种分词器
+  - 揭示方法不稳定性：同一设置下不同随机种子导致显著差异，增益高度依赖实验配置
+  - 确认部分有效性：154M+Llama 分词器在 128-Dyck 上预训练表现出稳定增益趋势
+  - 语言学分析：评估标记效率增益与语言特征（形态丰富度、句法树深度、交叉依赖）的相关性
+  - 方法论贡献：强调多次训练运行的重要性，避免社区采纳不稳定的优化方法
+- **技术价值**：A 级（对热门预训练优化方法的批判性验证，强调实验鲁棒性，具有重要方法论意义）
+
+### 27. 多智能体 AI 工作流中的 Token 优化与上下文窗口管理
+- **原标题**：Token Optimization and Context Window Management in Multi-Agent AI Workflows
+- **作者**：Dvir Shamay
+- **日期**：2026-08-17
+- **类型**：学术论文（独立研究）
+- **来源**：arXiv:2608.17188
+- **译文**：[works/arxiv-2608-17188-translation.md](../works/arxiv-2608-17188-translation.md)
+- **原文**：https://arxiv.org/abs/2608.17188
+- **核心创新**：
+  - 六种 token 优化模式：上下文分层、一次抓取/本地处理、模式约束提示、token 感知降级链、语义缓存、智能体间通信压缩
+  - 生产环境实测：冷启动延迟从 3.5-10.5 分钟降至 61-116 秒，token 使用量减少 60-70%
+  - 反直觉发现：相关性对比上下文（relevance-contrast context）——混入同领域低相关性内容提高模型对目标项的相关性判断准确率
+  - 对照实验验证：2,420 次试验跨 11 个模型配置，50:50 信噪比条件下准确率提高 +0.077（Cohen's d = 0.49）
+  - 将上下文窗口管理提升为工程学科：六大核心技能（剪枝、信息密度、内存卸载、并行发现、污染检测、校准）
+  - Fusion-of-N 研究：简单的集合并集优于学习型融合，提供面向召回的提取部署规则
+- **技术价值**：S 级（多智能体工作流优化重大突破，系统化方法论 + 严格实验验证 + 工程实践价值）
+
+### 28. MoNe：面向高效长上下文推理的模块化神经记忆
+- **原标题**：MoNe: Modular Neural Memory for Efficient Long Context Inference
+- **作者**：Wonguk Cho, Kyubyung Chae, Tribhuvanesh Orekondy, Sunghyun Park, Hyoungwoo Park, Jeongho Kim, Arash Behboodi, Kyuwoong Hwang, Sungrack Yun（高通AI研究院）
+- **日期**：2026-08-18
+- **类型**：学术论文
+- **来源**：arXiv:2608.17616
+- **译文**：[works/arxiv-2608-17616-translation.md](../works/arxiv-2608-17616-translation.md)
+- **原文**：https://arxiv.org/abs/2608.17616
+- **核心创新**：
+  - 模块化神经记忆架构：可插拔至任何冻结预训练 Transformer，无需重训练骨干模型，仅 6.4% 参数开销
+  - 测试时学习 + 层局部梯度更新：快权重神经记忆网络通过关联记忆损失在线更新，无需跨层反向传播
+  - 两阶段解耦设计：O(N) 预处理顺序处理上下文段 + O(1) 查询仅注意记忆 token，突破传统 O(N²) 注意力瓶颈
+  - 段局部 RoPE 编码：位置索引始终在 [0,T) 范围内，实现 32 倍外推泛化（4K 训练 → 128K 推理）无需位置插值
+  - 恒定显存推理：峰值 GPU 显存不随上下文长度增长，128K token 时相比 ICL 减少约 80% 计算和显存
+  - RULER 基准测试：S-NIAH/MK-NIAH/高频词提取任务近乎完美性能（0.94-1.00），而 ICL 在超出原生窗口后崩溃至 0.00-0.28
+- **技术价值**：A 级（长上下文推理优化重大突破，模块化设计 + 测试时学习范式创新，工程实用性强）
+
+### 29. Data-DPO：用于大模型后训练数据选择的直接偏好优化
+- **原标题**：Data-DPO: Direct Preference Optimization for Target Model Data Selection in LLM Post-Training
+- **作者**：Peng Sun, Yi Yang, Antong Zhang, Chunxiao Li, Yanbo Wang, Dianbo Liu, Xin Chen, Kai Yu, Lu Chen, Tianfan Fu
+- **日期**：2026-08-05
+- **类型**：学术论文
+- **来源**：arXiv:2608.16926
+- **译文**：[works/arxiv-2608-16926-translation.md](../works/arxiv-2608-16926-translation.md)
+- **原文**：https://arxiv.org/abs/2608.16926
+- **核心创新**：
+  - 面向目标模型的数据选择新范式：将数据价值从静态属性转变为与目标模型能力分布兼容的动态属性
+  - 激活探测与偏好构建：通过单步训练反馈观察目标模型的局部训练反馈，将激活差异转化为成对数据偏好
+  - 轻量级奖励模型：训练目标模型感知的奖励模型学习数据偏好，结合偏好、质量和多样性三维信号
+  - 序贯选择策略：贪心地逐步构建最终训练子集，平衡目标模型偏好、外部质量评分和边际多样性
+  - 稳定超越全量训练：Vision-Flan 数据集上实现 100.76%-102.70% 相对性能，LLaVA-CoT 上达到 102.73%-103.93%
+  - 跨模型鲁棒性验证：在不同目标模型、质量评分源和嵌入源上均保持稳定性能
+- **技术价值**：S 级（SFT 数据选择方法论创新，将 DPO 迁移到数据选择领域，实验充分且性能稳定）
+
+### 30. 基于图结构在线难度估计的高效 RLVR 调度
+- **原标题**：Efficient RLVR Scheduling via Graph-Structured Online Difficulty Estimation
+- **作者**：Zhizhao Liu, Zhiliang Tian, Xi Wang, Zhihua Wen, Yihang Xiong, Zhiquan Lai, Dongsheng Li
+- **日期**：2026-08-18
+- **类型**：学术论文
+- **来源**：arXiv:2608.17941
+- **译文**：[works/arxiv-2608-17941-translation.md](../works/arxiv-2608-17941-translation.md)
+- **原文**：https://arxiv.org/abs/2608.17941
+- **核心创新**：
+  - 首次将 RLVR 动态难度估计表述为图结构化潜在变量推断问题
+  - 难度感知样本图：基于语义和推理相似性构建稀疏图（k-NN + 互为邻居过滤）
+  - 图结构化潜在模型：Potts 先验鼓励相邻样本共享潜在状态，Beta-二项模型聚合 rollout 反馈
+  - 在线平均场变分推断：坐标上升更新潜在状态分配与状态级成功概率，持续跟踪策略演化下的动态难度
+  - 即插即用组件：可集成到样本选择（PCL、GRESO）和 rollout 分配（GVM）调度器
+  - 冷启动友好：通过图传播利用相似样本历史反馈，缓解观测稀疏性
+  - 实验验证：多模型（Qwen-2.5-Math-1.5B、Llama-3.2-1B）多数据集（MATH500、AIME24/25、OlympiadBench）性能提升，低成本（~0.12h vs 45h 专用探测）
+- **技术价值**：A 级（RLVR 训练调度优化重大突破，方法论完整且具备工程实用性）
+
+### 31. Abra：扩散图像训练的缩放
+- **原标题**：Abra: Scaling Diffusion Image Training
+- **作者**：Kyle Chickering, Wei-An Lin, Swayam Bhanded, Dan Saunders, Akshat Tripathi, Jiaming Song, Shyamal Buch, Xinchen Yan（Luma AI）
+- **日期**：2026-08-18
+- **类型**：学术论文
+- **来源**：arXiv:2608.17286
+- **译文**：[works/arxiv-2608-17286-translation.md](../works/arxiv-2608-17286-translation.md)
+- **原文**：https://arxiv.org/abs/2608.17286
+- **核心创新**：
+  - 首次系统研究文生图扩散模型计算最优缩放定律：ABRA 模型家族（60M-2B 参数），训练跨越 10^19-10^22 FLOPs
+  - 200 TPP 规则：扩散模型计算最优点在每参数 200 个图像 token，是 LLM Chinchilla 规则（20 TPP）的 10 倍
+  - 过训练稳健性：扩散模型 2× 过训练损失惩罚 < 0.5%，远优于 LLM；实践规则：倾向更多数据而非更大模型
+  - 可预测缩放：训练损失、FID/KID/CLIPScore 等生成指标、表示质量（线性探测）均遵循幂律
+  - 缩放坍缩验证：首次证明扩散模型展现 scaling collapse 现象，训练曲线重缩放后坍缩到普适形式
+  - 分辨率效应：更高分辨率需要更多图像 token 达到计算最优（256px: 165 TPP → 768px: 247 TPP）
+  - µP 应用：使用最大更新参数化实现超参数跨模型迁移，零样本迁移学习率 4×10^(-4)
+- **技术价值**：S 级（视觉生成缩放定律重大突破，填补扩散模型计算最优研究空白，200 TPP 规则具有重要实践指导价值）
+
+### 32. Agentic ESOpt：以最小GPU内存需求微调长视距LLM智能体
+- **原标题**：Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Memory Requirements
+- **作者**：Zhi Zheng, Rongsheng Chen, Yunpeng Ba, Zhenkun Wang, Yee Whye Teh, Wee Sun Lee
+- **机构**：新加坡国立大学（NUS）
+- **日期**：2026-08-18
+- **类型**：学术论文
+- **来源**：arXiv:2608.17310
+- **译文**：[works/arxiv-2608-17310-translation.md](../works/arxiv-2608-17310-translation.md)
+- **原文**：https://arxiv.org/abs/2608.17310
+- **核心创新**：
+  - 提出基于进化策略（ES）的长视距LLM智能体微调方法，解决RL的GPU内存瓶颈和信用分配难题
+  - 三大核心优势：1) 仅需推理级GPU内存实现全参数优化；2) 黑盒反馈接口易与提示空间优化组合；3) 轨迹级参数归因提供更好的长视距可扩展性
+  - 余弦衰减调度机制：扰动尺度σ动态调整，训练时保留非零终止值实现温和正则化，测试时衰减至0实现精细适应
+  - 参数-提示协同进化框架：支持在线参数适应与技能空间优化、测试时搜索的组合
+  - 数独任务（15轮）：比最强GRPO基线提升+12.5%，验证长视距优势随视距增长而扩大
+  - ReAct工具使用：Math和DocVQA任务平均比基础模型提升13.7%，比Agentic GRPO提升8.3%
+  - WebArena-Lite：27B模型全参数优化将无技能基线从29.47%提升至36.16%，结合Trace2Skill进一步提升至36.36%
+  - 测试时自动启发式设计：在线提示-参数协同进化，在36个设置中的28个超越匹配基线
+  - 种群敏感性研究：更强骨干模型（9B）对小种群敏感性低于较弱模型（4B）
+- **技术价值**：S 级（长视距智能体微调重大突破，ES vs RL系统对比，理论+实验完整，27B全参数微调工程价值高）
+
+### 33. ArmorOCR: 通过观察迁移自蒸馏实现基础化对抗性视觉感知
+- **原标题**：ArmorOCR: Grounded Adversarial Visual Perception via Observation-Transferred Self-Distillation
+- **作者**：Linhan Cao, Siyuan Li, Jun Lan, Liangbo He, Guannan Li, Xiaolei Huang, Jun Jia, Shuheng Zhou, Huijia Zhu, Weiqiang Wang, Wei Sun
+- **日期**：2026-08-20
+- **类型**：学术论文
+- **来源**：arXiv:2608.20122
+- **译文**：[works/armorocr-translation.md](../works/armorocr-translation.md)
+- **原文**：https://arxiv.org/abs/2608.20122
+- **代码**：https://github.com/ant-research/ArmorOCR
+- **核心创新**：
+  - AdvSpot 基准：首个区域定位的对抗性OCR评测基准，390张图像，5大类13种细粒度对抗性OCR类型（成像退化、空间操纵、字形变体、视觉编码、上下文融合）
+  - ArmorOCR 框架：两阶段训练（观察迁移自蒸馏OTSD + 群相对策略优化GRPO），内化转换视图揭示的感知能力
+  - 阶段1-OTSD：学生模型从特权转换观察中获取对抗性OCR感知，响应区域感知token加权，置信门控JSD选择性迁移
+  - 阶段2-GRPO：任务条件化奖励（定位、识别、检测、视觉问答）联合优化基础化OCR能力
+  - 系统的对抗性OCR分类法：基于失败机制组织，区域级标注（边界框、转录、类别标签、VQA对）
+  - AdvSpot性能：平均准确率55.7%，平均IoU 63.3%，在13种细粒度类型上全面超越基线模型
+  - 跨基准验证：AdvOCR平均56.0%（+1% vs VACoT），SmuggleBench平均17.1%（+0.7% vs SmugggleCoT）
+  - 保持通用OCR能力：OCRBench上与基线模型性能相当（74.0% vs 74.5%）
+- **技术价值**：S 级（首个区域定位对抗性OCR基准，观察迁移自蒸馏方法论创新，系统化分类法与实验验证）
+
+### 34. AI 推理的经济学：何时「思考」反而拖累性能
+- **原标题**：The Economics of AI Reasoning
+- **作者**：Sherif Cherfa
+- **日期**：2026 年初（推测）
+- **类型**：技术分析文章
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-economics-ai-reasoning-translation.md](../works/cerebras-economics-ai-reasoning-translation.md)
+- **原文**：https://www.cerebras.ai/blog/the-economics-of-ai-reasoning
+- **核心观点**：
+  - 推理能力的成本-收益分析：10-20% 准确率提升 vs 6 倍 token 消耗、7-11 倍延迟
+  - 三种推理类型：交错思考（interleaved）、自适应推理（adaptive）、可配置推理（configurable）
+  - 实际使用分析：作者 1000+ 会话统计显示约 50% 的任务无需推理
+  - 推理的价值场景：复杂单次挑战、数学逻辑、基准测试冲刺
+  - 性能数据：Qwen3.6-27B 生成的 token 中 87.5% 用于推理
+  - 经济性建议：关闭推理可节省 85% 成本、获得 7 倍速度提升
+  - 核心建议：将推理视为可选的速度/成本控制开关，而非默认开启
+- **技术价值**：A 级（独特的经济学视角，数据支撑的实用决策指南）
+- **注意**：作者来自 Cerebras（高性能 AI 硬件厂商），快速推理是其产品优势，观点可能受立场影响
+
+### 35. Cerebras 如何构建企业知识库
+- **原标题**：How Cerebras Built Its Enterprise Knowledge Base
+- **作者**：Isaac Tai, Daniel Kim, Mike Gao
+- **日期**：2026
+- **类型**：工程实践案例
+- **来源**：Cerebras 官方技术博客
+- **译文**：[works/cerebras-kb-build-translation.md](../works/cerebras-kb-build-translation.md)
+- **原文**：https://www.cerebras.ai/blog/how-we-built-our-knowledge-base
+- **核心创新**：
+  - 统一嵌入表架构：所有数据源（Slack/代码/文档/数据库）汇入单一 Postgres 表
+  - 混合检索策略：全文搜索 + 向量检索 + IDF + 时间衰减，四种技术互补
+  - Slack 讨论串提炼：LLM 提取结构化字段（问题/摘要/解决方案/代码引用）
+  - 消息突发聚合（bursting）：同一作者连续消息独立嵌入，IDF ≥ 4.0 阈值过滤
+  - 倒数排名融合（RRF）：`1/(60+rank)` 公式，平滑常数 60 使共识优于单票
+  - CocoIndex 代码检索：语言感知分割 + 增量更新，同步状态与嵌入共存 Postgres
+  - MCP 工具暴露：检索原语作为直接工具，而非封装端点，客户端自主编排
+  - 规划器 → 执行器 → 综合器：LLM 选工具 → 并行扇出 → 证据融合 → 最终答案
+  - 项目作用域搜索：轻量级数据源引用（不复制），用户默认项目自动限定范围
+- **技术价值**：A 级（完整的企业级 RAG 系统工程实践，15,000 次/天生产验证）
+
+### 36. 分离式推理：专用硬件如何重塑 AI 推理架构
+- **原标题**：Disaggregated Inference
+- **作者**：Sarah Chieng
+- **日期**：2026
+- **类型**：技术博客
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-disaggregated-inference-translation.md](../works/cerebras-disaggregated-inference-translation.md)
+- **原文**：https://www.cerebras.ai/blog/disaggregated-inference
+- **核心创新**：
+  - 分离式推理架构：将 LLM 推理的 prefill（预填充）和 decode（解码）阶段分离到不同硬件
+  - 异构分离：prefill 使用计算优化型硬件，decode 使用内存带宽优化型硬件
+  - AWS + Cerebras 合作案例：AWS Trainium（prefill）+ Cerebras CS-3/WSE-3（decode）
+  - Cerebras WSE-3：世界最大芯片，4 万亿晶体管，90 万 AI 核心，44GB 片上 SRAM，21 PB/s 内存带宽
+  - 性能突破：5× token 吞吐量提升，4.5× P95 延迟改善，1000-2000× 内存带宽优势（vs NVIDIA B200）
+  - 消除预填充停顿：彻底解决尾部延迟问题，智能体响应从 30 秒降至 3 秒
+  - 行业趋势：AWS、NVIDIA（收购 Groq）、Oracle、Azure 等主要厂商都在转向分离式架构
+- **技术价值**：A 级（推理系统架构重大创新，异构硬件优化，云规模工程实践）
+
+### 37. Sentence Transformers 中的多向量（晚期交互）嵌入模型
+- **原标题**：Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers
+- **作者**：Hugging Face
+- **日期**：2026-08-18
+- **类型**：技术教程
+- **来源**：Hugging Face 官方博客
+- **译文**：[works/multi-vector-encoder-translation.md](../works/multi-vector-encoder-translation.md)
+- **原文**：https://huggingface.co/blog/multi-vector-encoder
+- **核心创新**：
+  - Sentence Transformers v6.0 引入 MultiVectorEncoder，支持 ColBERT 风格的晚期交互检索
+  - Token 级匹配：为每个 token 保留一个向量，避免单向量模型的信息压缩损失
+  - MaxSim 算子：查询 token 与文档 token 的细粒度交互，软对齐机制
+  - 多模态统一：同一 API 支持文本、图像、音频、视频检索
+  - 4 种向量数据库索引方案：fast-plaid（PLAID 索引）、Qdrant、Weaviate、Vespa
+  - Token Pooling 压缩技术：2-5× 索引压缩，性能损失 <1%
+  - 推理优化：Flash Attention fp16（2.44× 吞吐量）、OpenVINO int8
+  - 视觉文档检索：ColPali 模型直接匹配页面图像，无需 OCR
+  - 80+ 个支持的模型列表，30+ 个完整代码示例
+  - NanoBEIR 评估：LateOn vs DenseOn 对比验证（0.6868 vs 0.6764）
+- **技术价值**：A 级（晚期交互检索系统性介绍，完整实践指南，多模态统一框架）
+
+### 38. 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速
+- **原标题**：Up to 3.2x Faster Inference with LFM2.5-DSpark
+- **作者**：Liquid AI 团队
+- **日期**：2026-08-20
+- **类型**：技术博客
+- **来源**：Hugging Face Blog
+- **译文**：[works/liquid-ai-lfm25-dspark-translation.md](../works/liquid-ai-lfm25-dspark-translation.md)
+- **原文**：https://huggingface.co/blog/LiquidAI/lfm25-dspark
+- **核心创新**：
+  - DSpark 推测解码：轻量级草稿模型（约 300M 参数）+ 目标模型批量验证
+  - 三组件架构：DFlash 风格并行骨干网络 + 马尔可夫链序列化头部 + 置信度调度验证器
+  - 性能提升：GPU 上最高 3.18× 吞吐量，边缘设备最高 2.87× 吞吐量
+  - 函数调用优化：LFM2.5-2.6B 延迟降低 57%
+  - 首日框架支持：llama.cpp（边缘设备 Metal 后端）+ SGLang（GPU 服务器）
+  - 质量保证：贪婪解码输出与基线完全相同
+  - 完整基准：3 个模型 × 2 个平台 × 5 个数据集（MATH500、HumanEval、MBPP、GSM8K、MT-Bench）
+  - 开源集成：llama.cpp PR#27383、SGLang PR#31041
+- **技术价值**：A 级（推测解码前沿技术，完整工程落地方案，从数据中心到边缘设备）
+
+### 39. 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能
+- **原标题**：Maximizing AI Factory Performance per Watt with NVIDIA DSX MaxLPS
+- **作者**：Sarah McKenney, Harry Petty
+- **日期**：2026-08-21
+- **类型**：技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-dsx-maxlps-translation.md](../works/nvidia-dsx-maxlps-translation.md)
+- **原文**：https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps/
+- **核心创新**：
+  - MaxLPS 三层优化：动态功率分配（DPS 软件）+ 先进每瓦性能技术（WPPS/APPM）+ 45°C 液冷热效率
+  - 动态功率分配：持续监控 GPU/机架/组级功率遥测，回收闲置功率余量（stranded headroom），在策略范围内重新分配
+  - 功率预算优化：100 MW 案例分析（60% 用于 AI 负载，40% 被设施开销/机架损耗/运维低效消耗），静态机架配置造成功率闲置
+  - DPS 控制循环：收集遥测 → 识别未用容量 → 重新分配 → 验证合规 → 响应功率事件
+  - 工作负载配置功率方案（WPPS）：针对推理/训练/内存受限/计算受限的预验证配置文件
+  - 应用性能与功率管理器（APPM）：将配置应用于 GPU，协同 NVIDIA Dynamo 优化跨机架性能
+  - 45°C 温水液冷：提高自然冷却（free cooling）使用频率，降低 PUE，将冷却功率回收用于计算
+  - 技术冷却系统（TCS）循环 + 设施冷却循环：GPU 冷板 → CDU → 冷水机/干冷却器，支持 PID 控制和 AI 智能体控制
+  - 实测性能：GB200 NVL72（125 kW → 90 kW，39% 更多机架，1.5× 每瓦性能），Vera Rubin NVL72（136 kW → 101 kW，35% 更多机架，1.3-1.4× 每瓦性能）
+  - 容量提升：在相同功率预算内可实现多达 40% 的 Rubin GPU 容量
+  - 站点规模规划：固定功率范围 → PUE 调整 → 网络规划 → GPU 机架位置数量，支持生命周期容量目标（Day 1 训练为主 → 逐步转向推理）
+  - DSX Exchange：开源事件总线，连接 DPS 与楼宇管理/电力监控/冷却基础设施/电网接口/计算调度器
+  - 验证路径：DPS 文档 + NVL72 推理功率试点 + 站点热设计验证
+- **技术价值**：A 级（AI 数据中心能效优化系统级方案，软件-硬件-设施三层协同，完整实施路径）
+
+### 40. 指挥者与引擎：通往协同设计推理之路
+- **原标题**：The Conductor and the Engine: A Path Towards Co-Designed Reasoning
+- **作者**：Ganesh Venkatesh 等
+- **日期**：2025-09-24
+- **类型**：学术论文
+- **来源**：arXiv:2509.19762
+- **译文**：[works/arxiv-2509-19762-translation.md](../works/arxiv-2509-19762-translation.md)
+- **原文**：https://arxiv.org/abs/2509.19762
+- **核心创新**：
+  - Coda（Conductor-driven Architecture）框架：协同设计外部编排与内部模型能力，优化 LLM 推理效率
+  - 核心问题：解决"计算冗余"（外部框架与内部模型重复推理）和"指令遵循弱"（强推理模型难以完美遵循复杂指令）
+  - 四大组件：自适应规划器（评估问题，规划多条执行路径）+ 执行器（迭代自我改进，问题重构）+ 自我反思（综合多次尝试，交叉融合）+ 验证器（多数投票或 LLM 评判）
+  - 动态计算分配：困难问题调用多阶段重构和改进，简单查询快速通过，因任务制宜
+  - 组件消融实验：规划器在科学推理（GPQA）显著，自我反思跨任务一致提升，验证器与理论最优（recall@best_of_N）差距明显
+  - 自适应路径选择：数学问题支持"直接推理"或"代码生成"双路径，pass@10 成功率 100%（单路径各 93%）
+  - 迭代精炼与执行反馈：捕获代码执行输出/错误信息，重构问题并指导模型改正，LiveCodeBench 提升显著（Qwen3 8B: 55.69 → 60.48）
+  - 实验结果：Qwen3 32B + Coda 超越 DeepSeek R1、Qwen3 235B、o3-mini（AIME 2024: 90.70 vs 79.80/85.70/79.60）；GPT-OSS 20B/120B + Coda 位居 Artificial Analysis 排行榜顶部
+  - 协同设计愿景：从固定模板转向动态编排，模型能力工具化（规划、分解、验证、反思），编排者从"提示器"升级为"计算思维的编排者"
+- **技术价值**：A 级（推理优化工程实践方法论，中小模型超越大模型的系统级解决方案，完整消融实验与开源承诺）
+
+### 41. DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码
+- **原标题**：DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding
+- **作者**：Yunhai Hu, Tianhua Xia, Zining Liu, Rahul Raman, Xingyu Liu, Bo Bao, Eric Sather, Vithursan Thangarasa, Sai Qian Zhang
+- **日期**：2025-05-25
+- **类型**：学术论文
+- **来源**：arXiv:2505.19201
+- **译文**：[works/arxiv-2505-19201-translation.md](../works/arxiv-2505-19201-translation.md)
+- **原文**：https://arxiv.org/abs/2505.19201
+- **代码**：https://github.com/SAI-Lab-NYU/DREAM.git
+- **核心创新**：
+  - 专为视觉-语言模型（VLM）设计的推测解码框架，解决 VLM 推理加速难题
+  - 交叉注意力机制：将目标模型中间特征注入草稿模型，使用草稿 token 嵌入作为查询检索缓存目标特征，保持多模态信息完整性
+  - 熵自适应特征选择：动态选择注意力熵最低的中间层特征监督草稿模型训练，提升预测准确性和 token 接受长度
+  - 视觉 token 压缩：基于目标模型注意力权重计算重要性分数，保留 75% 关键视觉 tokens，实现 7% 额外加速
+  - 三重损失函数：最终层特征对齐（$\mathcal{L}_{feat}$）+ 中间层蒸馏（$\mathcal{L}_{intermed}$）+ KL 散度（$\mathcal{L}_{\mathrm{KL}}$）
+  - 树形解码：宽度 k=4、深度 6、最大草稿长度 32 tokens，结合 EAGLE-2 的 top-k 重排序和树掩码策略
+- **实验结果**：
+  - 模型覆盖：LLaVA-v1.6-Vicuna-7B/13B、Pixtral-12B、SmolVLM-2B、Gemma3-12B
+  - 基准测试：MMT-Bench、SEED-Bench-2、ScienceQA、OCRBench、ChartQA、MathVista
+  - 加速比：相比传统解码实现 1.5×-3.6× 加速，比 EAGLE-2 提升 20%-40%
+  - 最佳性能：LLaVA-v1.6-Vicuna-13B 上达到 3.68× 加速（MMT-Bench, T=0）
+  - Token 接受长度：平均 τ=2.36-5.51，显著优于 SPD、Kangaroo、Medusa、Hydra、EAGLE 1/2
+  - 消融实验：交叉注意力机制贡献最大（移除后性能下降 52%-68%），动态熵选择优于静态层选择
+- **技术价值**：A 级（VLM 推测解码领域填补空白，系统化方法论，5 个 VLM × 6 个基准 × 6 个基线的完整验证）
+
+### 42. 别偷懒：CompleteP 实现计算高效的深度 Transformer
+- **原标题**：Don't be lazy: CompleteP enables compute-efficient deep transformers
+- **作者**：Nolan Dey, Bin Claire Zhang, Lorenzo Noci, Mufan Li, Blake Bordelon, Shane Bergsma, Cengiz Pehlevan, Boris Hanin, Joel Hestness
+- **日期**：2025-05-02（v4: 2026-01-19）
+- **类型**：学术论文
+- **来源**：arXiv:2505.01618v4
+- **译文**：[works/arxiv-2505-01618-translation.md](../works/arxiv-2505-01618-translation.md)
+- **原文**：https://arxiv.org/abs/2505.01618
+- **代码**：https://github.com/EleutherAI/nanoGPT-mup/tree/completep
+- **核心创新**：
+  - CompleteP 参数化方法：设置残差缩放因子 α=1，首次实现深度方向的超参数迁移（depth-wise HP transfer）
+  - 三个理论必要条件（desiderata）：稳定初始化 + 最大残差流更新 + 完全特征学习（非懒惰学习）
+  - 懒惰学习（lazy learning）诊断：证明 α=0.5 和 μP 存在懒惰学习问题，只有 α=1 实现所有层的完全特征学习
+  - 扩展参数化规则：LayerNorm 学习率 η_base · m_L^(α-1)，AdamW 权重衰减 λ_base · m_N，AdamW ε 参数动态调整
+  - 计算最优形状重新审视：CompleteP 使 N:L≈10 保持计算最优（μP 需要 N:L≈39），为低内存硬件的权重流式传输场景提供更大灵活性
+- **实验结果**：
+  - 深度范围：2-128 层（超过 LLaMA-405B 的 126 层），宽度 256-1984
+  - 模型规模：75M-1.9B 参数（非嵌入参数），20 TPP 和 200 TPP 两种训练预算
+  - 数据集：SlimPajama 预训练 + 6 个下游任务（HellaSwag, ARC-Easy, LAMBADA, RACE, PIQA, BoolQ）
+  - FLOP 节省：1.9B 参数模型在最优 N:L 下节省 11.8%，在最深配置（N:L=4.6, L=179）下节省 34.4%
+  - 超参数迁移验证：α=1 在 2-128 层范围内学习率和初始化标准差保持稳定，μP 和 α=0.5 需要重新调优
+  - 下游任务：CompleteP 在最优和最深配置下均优于 μP 和 α=0.5，平均任务准确率提升 0.9-4.2 个百分点
+  - 硬件平台：Cerebras CS-3 系统，最大训练规模 1.9B 参数 × 30B tokens
+- **技术价值**：A 级（解决深度模型训练的根本性问题，完整理论框架 + 大规模实验验证 + 开源实现，填补参数化方法技术空白）
+
+### 43. PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能
+- **原标题**：PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets
+- **作者**：Avraham Sheinin, Natalia Vassilieva, Shaheer Muhammad (Cerebras Systems), Preslav Nakov (MBZUAI)
+- **日期**：2025-10-27
+- **类型**：学术论文
+- **来源**：arXiv:2510.23198
+- **译文**：[works/arxiv-2510-23198-translation.md](../works/arxiv-2510-23198-translation.md)
+- **原文**：https://arxiv.org/abs/2510.23198
+- **核心创新**：
+  - 将预训练预算（PTPP，tokens-per-parameter）作为显式变量纳入 CPT 缩放定律，实现跨预算预测
+  - 三种 PTPP-aware 公式形式：加性先验（下界调节）、门控数据指数（学习曲线形状调节）、门控+下界（双重作用）
+  - 早期阶段预测验证：在 PTPP={15,31} 上拟合的定律准确预测 PTPP=279 的目标损失，优于 PTPP-agnostic 基线
+  - 锚点机制：在评估阶段添加 20 个小规模（241M）校准点，以低成本提升预测精度（斜率→1）
+  - 多语言实验：英语/阿拉伯语→法语适应，跨 4 个模型规模（241M-8.1B）和 3 个回放比例验证
+  - 约束优化应用：在计算限制下规划最优回放比例（34%）和适应 token 预算（8.9 ATPP），同时满足目标性能和遗忘约束
+  - 实验发现：PTPP 同时影响损失下界和适应效率；首选函数形式依赖领域和监督程度；少样本锚点有效提升校准
+- **技术价值**：A 级（CPT 缩放定律预测能力重大突破，填补跨预算预测空白，方法论完整且具备实践指导价值）
+
+### 44. 校准推理：面向动态高效问题求解的解释性验证器
+- **原标题**：Calibrated Reasoning: An Explanatory Verifier for Dynamic and Efficient Problem-Solving
+- **作者**：Anisha Garg, Engin Tekin, Yash More, David Bick, Nishit Neema, Ganesh Venkatesh (Cerebras)
+- **日期**：2025-09-24
+- **类型**：学术论文
+- **来源**：arXiv:2509.19681 | NeurIPS 2025 Workshop: Efficient Reasoning
+- **译文**：[works/arxiv-2509-19681-translation.md](../works/arxiv-2509-19681-translation.md)
+- **原文**：https://arxiv.org/abs/2509.19681
+- **核心创新**：
+  - 成对解释性验证器（Explanatory Verifier）：通过 GRPO 强化学习训练，输出校准置信度分数 + 自然语言推理
+  - 成对比较框架：对两个候选答案进行关系分析，而非单独评估
+  - 连续评分机制：0-10 评分尺度 + 奖励塑形（二元交叉熵变体），鼓励校准输出
+  - 关键能力：识别"两个答案都错误"的场景，多数投票失效时仍能成功
+  - 效率提升：best-of-n 采样中 token 消耗减少 1-3×，准确率提升 2-6 个百分点
+  - 涌现能力：验证器在生成任务上性能不降反升（pass@1 相当）
+  - 训练数据：3,634 样本对（628 问题），Numina Math + CodeForces + LeetCode
+  - 两阶段训练：数学（MSL 8K）→ 数学+代码（MSL 16K），动态过滤 + 熵系数
+- **实验验证**：
+  - AIME 2024/2025：准确率提升 2-6 个百分点
+  - Token 效率：Qwen3-32B 在 AIME 2025 上节省 25% tokens（0.77 准确率）
+  - 校准分析：评分与实际正确率高度一致，优于基线模型
+  - 跨模型泛化：8B 验证器有效评估 32B 模型输出
+- **技术价值**：A 级（首次系统性训练成对解释性验证器，测试时计算扩展重要突破，方法论完整，实验充分）
+
+### 45. 量化感知修复：一个超越其全精度原模型的压缩4位模型
+- **原标题**：Quantization-Aware Healing: A Practical Recipe for Recovering Compressed, 4-Bit LLMs
+- **作者**：Multiverse Computing Team
+- **日期**：2026-08-07
+- **类型**：技术博客（配套论文：arXiv:2608.20953）
+- **来源**：Hugging Face Blog
+- **译文**：[works/quantization-aware-healing-translation.md](../works/quantization-aware-healing-translation.md)
+- **原文**：https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing
+- **核心创新**：
+  - 量化感知修复（QAH）：直接从原始未压缩模型蒸馏到4位量化学生，而非从已恢复的bfloat16检查点蒸馏
+  - 重新定义量化阶段：从"有损后处理步骤"转变为"第二轮完整蒸馏过程"
+  - 训练稳定性优势：KL蒸馏锚定固定教师分布，避免QAT的崩溃风险
+  - 分块KL散度损失：支持长达32k tokens的长上下文修复，适应固定GPU内存预算
+  - GPT-OSS 120B→60B→MXFP4完整流水线：4位模型在9个基准测试中的7个上超越bfloat16源模型
+- **实验验证**：
+  - 9项基准测试：AA-LCR (+7.4)、AIME 2025 (+5.6)、Aider (+2.7)、τ²-bench (+2.3)、GPQA Diamond (+1.7)、IFBench (+1.5)、LiveCodeBench (+1.0)
+  - 最大提升在压缩通常最损害的能力：长上下文推理和数学问题求解
+  - QAH vs QAT对比：训练速度快7倍（100步 vs 700步），QAH保持稳定而QAT在1200步时崩溃19个点
+  - 效率收益：4位精度使权重内存减少4倍，参数减半使计算量减半，综合约8倍效率提升
+  - 开源模型：Hypernova-60B（60B参数，MXFP4量化）
+- **技术价值**：A 级（量化修复方法论突破，颠覆"量化必然损失精度"假设，工业级验证完整，开源模型可直接应用）
+
+### 46. Maia 200：用于大规模 AI 加速的软件定义数据流系统
+- **原标题**：Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration
+- **作者**：Sherry Xu, Marco Heddes, Jackson Peng, Tom Savell, Monica Tang, Prashant Ranjan, Jesse Benson, Ofer Dekel, Saurabh Dighe, Anupama Kurpad, Artour Levin, Matthew Mattina, George Petre, Cheng Tang, Yuan Yu, Li Zhang, Torsten Hoefler（Microsoft Corporation）
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.24664
+- **译文**：[works/arxiv-2608-24664-translation.md](../works/arxiv-2608-24664-translation.md)
+- **原文**：https://arxiv.org/abs/2608.24664
+- **核心创新**：
+  - SDLA 架构范式：软件定义局部访问数据流架构（Software Defined Locally Accessed Dataflow Architectures），将控制流与数据流分离，从线程中心转向数据移动中心
+  - 数据管理分类法：扩展 Flynn 分类法，提出数据访问（局部/全局）× 数据移动（Load/Store/软件定义）二维分类体系
+  - 顶级性能：10,145 Tflop/s FP4 / 5,072 Tflop/s FP8，750W TDP，7 TB/s HBM 带宽
+  - 矩阵乘法性能：BF16 达峰值的 99.69%，FP8 达 96%
+  - 显式可编程暂存存储器：详细论证 Scratchpad vs Cache 的优势，数据无关工作负载的静态数据移动规划
+  - 层次化架构：Device → Cluster（4个）→ Tile（9-10个）→ TTU/TVP，每层配备专用控制处理器、SRAM、DMA、同步引擎
+  - 数据流 ISA：包含前置条件、宏指令、后置条件的指令集架构，信号量驱动异步执行
+  - 大规模网络：28 个集成 400 Gbps AI 网络控制器（ANC），ATLv2 传输协议，支持 6,144 芯片扩展
+  - 实际部署：已在 Microsoft Azure 生产环境运行，节省 30% TCO 和 15% 能耗
+  - 端到端验证：Qwen 2.5 7B 模型实测 2,434 tokens/s，达预估性能的 70%+
+- **技术价值**：S 级（工业界最高水平的 AI 加速器架构论文，SDLA 概念可能影响整个行业，从理论到实现到部署的完整闭环，TSMC 3nm 工艺 140B 晶体管）
+
+### 47. 使用集成光子学的可编程传输中计算
+- **原标题**：Programmable Compute-in-Transit using Integrated Photonics
+- **作者**：Imon Kundu, Livi Hammond, Jamie Todd, Kriti Goel, Peter Simpson, Jaganath Rajendra, Florent Michel, Jack Crawford, Flavio Bergamaschi, Robert Todd, Nick New（Optalysys）
+- **日期**：2026-08-21
+- **类型**：学术论文
+- **来源**：arXiv:2608.21536 [cs.AR]
+- **译文**：[works/arxiv-2608-21536-translation.md](../works/arxiv-2608-21536-translation.md)
+- **原文**：https://arxiv.org/abs/2608.21536
+- **核心创新**：
+  - 传输中计算（Compute-in-Transit）架构：将计算嵌入数据传输路径，在数据移动过程中直接执行运算，解决 AI 和密码学中的数据移动瓶颈
+  - 光子集成电路（PIC）原型：集成 MZM 调制器、光学傅里叶变换（OFT）器件、平衡光电二极管、热光相移器
+  - 可编程串行计算流水线：在标准 QSFP56 端口的高速收发器通道上运行，支持 FFT、NTT、MAC、模运算等操作
+  - 性能指标：14 GBaud/s（28 Gbps PAM4）运行速率，接口支持 56 GBaud/s（112 Gbps PAM4），模块功耗 9.7W
+  - 全同态加密（FHE）验证：OpenFHE CKKS 自举流程，65536 点 NTT，约 420 GB 流数据，功能正确性已验证
+  - 后量子密码学（PQC）应用：集成 ML-KEM（FIPS 203 标准），验证光子计算在格密码学工作负载中的适用性
+  - 未来路线图：112 GBaud/s 单片集成，45 GFLOPS FP4 MAC，额外功耗仅 1 pJ/bit
+- **技术价值**：A 级（光子计算从理论到硬件原型的重要突破，针对现实数据移动瓶颈提供创新解决方案，在 FHE 和 PQC 场景验证实用性）
+
+### 48. Cerebras CS-4 发布：最快的 AI 加速器再次提速
+- **原标题**：Introducing Cerebras CS-4: The Fastest AI Gets Faster
+- **作者**：Angela Yeung, Eric Gardner
+- **日期**：2026-08-27
+- **类型**：产品发布技术博客
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-cs4-translation.md](../works/cerebras-cs4-translation.md)
+- **原文**：https://www.cerebras.ai/blog/introducing-cerebras-cs-4
+- **核心创新**：
+  - 性能突破：推理速度比 GPU 快达 30 倍，10T 参数模型达到每秒 1000 个 token
+  - 基于三颗 WSE-3 Turbo 晶圆级引擎处理器构建
+  - 晶圆间互连延迟降低到 2 微秒，保持超大规模模型的交互式体验
+  - 每瓦吞吐量比 CS-3 提高 10 倍
+  - Nexus 平台架构：模块化机架设计，计算/供电/I/O 解耦
+  - 晶圆级背包（Wafer-Scale Backpack）：自包含计算模块，组件减少 50%，部署时间从数天缩短到数小时
+  - 高密度供电：电源转换距离处理器近 100 倍，几乎消除板级功耗损失
+  - 分离式推理原生支持：将 prefill 和 decode 分配到异构硬件（AMD Helios、AWS Trainium 等）
+  - 模块化 I/O 子系统：RoCE v2 RDMA + 直连晶圆链路，支持无交换机连接
+- **技术价值**：A 级（推理硬件系统工程重大创新，模块化架构实现部署时间数量级缩短，分离式推理原生硬件支持，与第 36 篇分离式推理概念形成工程实现互补）
+
+---
+
+### 49. FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理
+
+### 50. FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速
+- **原标题**：FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
+- **作者**：Geraldo F. Oliveira, Arash Tavakkol, Xiangyu Zhu, Ahmet Caner Yüzügüler, Vamanan Arulchelvan, Lukas Cavigelli, Renzo Andri, Mohammad Sadrosadati, Jia Xinglei, Onur Mutlu, Zhou Ke, Shai Bergman, Ji Zhang（华为技术瑞士 AG、华为技术有限公司、ETH Zürich、HUST）
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.25062 [cs.AR]
+- **译文**：[works/arxiv-2608-25062-translation.md](../works/arxiv-2608-25062-translation.md)
+- **原文**：https://arxiv.org/abs/2608.25062
+- **核心创新**：
+  - 工作负载驱动的 HBF 基板设计：从动态读访问流驱动 HBF，而非静态编译时预测
+  - 突发缓冲控制器（Burst-Buffer Controller）：动态合并细粒度读请求，利用 HBF 内部页缓冲和缓存缓冲，消除专用 SRAM 暂存缓冲区
+  - 幻影平面刷新（Phantom-Plane Refresh）：N+1 物理平面设计，一个离线作为幻影平面吸收刷新流量，将刷新操作从关键推理路径移除
+  - 只读闪存转换层（Read-Only FTL）：突发传输粒度地址转换（256K 条目 vs 传统 SSD 的 128M 条目），简化为突发转换表 + 块粒度重定位表 + 读计数器
+  - 解决三大 HBF 采用挑战：静态预取低效（H³ 浪费 86-96% 流量）、在线刷新阻塞（单次刷新 54.2ms）、通用 FTL 过度配置
+  - 显著性能提升：解码吞吐量比 HBM-only 提升 2.2×、比 H³ 提升 6.2×；能耗比 H³ 降低 6.8×；满足 50ms TPOT SLO 所需 GPU 封装减少 3.1×
+  - 在 6 个生产 LLM 上验证（DeepSeek-V3/V4-Pro、Qwen3-235B、Llama-4 Maverick、Kimi K2、Llama 3.1-405B）
+  - 硬件成本可控：HBF die 面积增加 3.1%，base die 增加 3.9mm²（7nm 工艺）
+  - 可靠性保证：幻影平面刷新使设备寿命在 10⁵ P/E cycles 下达 29 天（连续解码）至 0.8 年（10⁶ cycles）
+- **技术价值**：S 级（首个工作负载驱动的 HBF 推理系统，解决超大 LLM 单 GPU 部署难题，幻影平面刷新为闪存可靠性管理提供新范式，完整的问题识别-机制设计-实验验证闭环，HBF 商业化前夜的关键技术参考）
+- **原标题**：FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
+- **作者**：Xinyu Wang, Yalong Xue, Xiaotian Sun, Xiaoyu Zhang, Xinjiang Zhang, Chunmeng Dou, Xueqi Li, Xiaoming Chen（中科院计算所）
+- **日期**：2026-07-11
+- **类型**：学术论文
+- **来源**：arXiv:2607.10186 [cs.AR]
+- **译文**：[works/arxiv-2607-10186-translation.md](../works/arxiv-2607-10186-translation.md)
+- **原文**：https://arxiv.org/abs/2607.10186
+- **核心创新**：
+  - 高带宽闪存（HBF）集成方案：将 HBF 与 HBM 混合集成到 GPU，突破 LLM 推理的内存容量瓶颈
+  - 硬件-软件协同设计：架构层（分布式 SRAM 缓存隐藏 4μs 访问延迟）+ 数据布局层（权重按访问顺序重排、KV 缓存动态 Scatter-Gather）+ 系统层（HBF 感知存储管理 + 编程模型）
+  - 权重布局优化：按执行顺序重排权重，减少平面负载不均衡（L_max/L̄ 从 1.5 降至接近 1）
+  - KV 缓存布局：token 主序布局 + 动态 Scatter-Gather 机制，平衡平面负载并避免存储体冲突
+  - HBF 技术可行性：6 个 HBF 堆栈集成，SLC 闪存耐久性足够支持 LLM 推理工作负载（55TB/天 vs 27TB/天需求）
+  - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
+- **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
+
+
+### 60. OSWorld-Human：计算机使用代理效率基准测试
+- **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
+- **作者**：Reyna Abhyankar, Qi Qi, Yiying Zhang
+- **日期**：2026-05-18
+- **类型**：学术论文
+- **来源**：arXiv:2506.16042v2
+- **译文**：[works/osworld-human-translation.md](../works/osworld-human-translation.md)
+- **原文**：https://arxiv.org/abs/2506.16042
+- **核心创新**：
+  - 首次系统研究：对计算机使用代理（CUA）的时序性能进行首次系统性分析，发现LLM调用（规划/判断/反思）占总延迟的75-96%
+  - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
+  - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
+  - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
+## 🔍 观察项 / 候选材料（不计入 63 篇）
+
+### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
+- **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
+- **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
+- **日期**：2025-04-06
+- **类型**：学术论文
+- **来源**：arXiv:2504.04453 [q-bio.BM]
+- **译文**：[works/arxiv-2504-04453-translation.md](../works/arxiv-2504-04453-translation.md)
+- **原文**：https://arxiv.org/abs/2504.04453
+- **核心创新**：
+  - 首个将 LLaMA decoder-only 架构成功迁移到蛋白质语言建模的工作
+  - 支持最长 8,192 个氨基酸序列（远超现有 pLM 的 ~1,024 限制），通过渐进式持续预训练（1K→2K→4K→8K tokens）
+  - 参数规模：500M（Base）和 1.1B（Large），在 Cerebras CS-2（850,000 AI 核心）上训练
+  - 仅基于序列的蛋白质结合剂生成：无需 3D 结构或结合位点信息，实现高亲和力结合剂设计
+  - PEER benchmark 14 项任务展示 SOTA 性能（β-内酰胺酶活性预测 0.876 斯皮尔曼相关系数）
+  - 多模态扩展：结合 Gene42 基因组嵌入，生成 DNA 序列特异性结合蛋白
+  - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
+  - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
+- **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
+
+
+### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
+- **原标题**：TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting
+- **作者**：Ruijie Gao, Haoran Jin, Jirong Yang, Nathaniel Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
+- **日期**：2026-04-15（arXiv v1），2026-08-26（v3）
+- **类型**：学术论文（ICCAD 2026 会议论文）
+- **来源**：arXiv:2604.13523
+- **译文**：[works/arxiv-2604-13523-translation.md](../works/arxiv-2604-13523-translation.md)
+- **原文**：https://arxiv.org/abs/2604.13523
+- **核心内容**：首个从 RTL 自动提取张量级 ISA 语义的 MLIR 管道，8 遍优化从位级算术恢复张量结构（MAC 模式检测、饱和语义、循环重建、linalg 提升），在 Gemmini/VTA 上验证，代码压缩 24.8%-92.9%，生成的编译器后端性能与手写内核持平（1.014×），完成 RTL → TAIDL → ACT → XLA 完整自动化路径
+- **技术价值**：S 级（开创性系统，填补 RTL 到 ISA 自动提取空白，消除加速器软件栈最大瓶颈，完整方法论 + 形式化验证 + 端到端评估）
+
+### 52. Zomboss：重新思考新兴加速器的智能体内核生成
+- **原标题**：Rethinking Agentic Kernel Generation for Emerging Accelerators
+- **作者**：Ruijie Gao, Jirong Yang, Barry Lyu, Haoran Jin, Nathan Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
+- **日期**：2026-08-01
+- **类型**：学术论文
+- **来源**：arXiv:2608.00894
+- **译文**：[works/arxiv-2608-00894-translation.md](../works/arxiv-2608-00894-translation.md)
+- **原文**：https://arxiv.org/abs/2608.00894
+- **核心创新**：
+  - 编译器中介的智能体框架：将机器语义编译一次形成可复用边界，神经智能体专注工作负载相关映射决策
+  - 符号化映射引擎：补全并合法化智能体提案，保证正确性
+  - 双架构实现：Gemmini（枚举式选择）、PLENA（条件区域搜索）
+  - 56/56 工作负载 100% 正确率，Gemmini 加速 3.34×、PLENA 加速 1.10×
+  - 推理 token 减少 71.2%（Gemmini）和 54.2%（PLENA）
+- **技术价值**：A 级（首次系统化解决加速器内核生成的智能体–编译器协作问题，编译器 × AI 智能体交叉领域突破）
+
+### 53. 层序反转：重新审视大语言模型中的潜在多跳推理
+- **原标题**：Layer-Order Inversion: Rethinking Latent Multi-Hop Reasoning in Large Language Models
+- **作者**：Xukai Liu, Ye Liu, Jipeng Zhang, Yanghai Zhang, Kai Zhang, Qi Liu（中国科学技术大学、香港科技大学）
+- **日期**：2026-01-07（v1），2026-08-26（v2）
+- **类型**：学术论文
+- **来源**：arXiv:2601.03542
+- **译文**：[works/arxiv-2601-03542-translation.md](../works/arxiv-2601-03542-translation.md)
+- **原文**：https://arxiv.org/abs/2601.03542
+- **核心创新**：
+  - 首次发现层序反转现象：后续跳实体比桥接实体更早在浅层变得可解码，挑战跳对齐电路假设
+  - 概率召回-提取框架：用概率视角统一解释多跳推理、捷径学习、链式思考等现象
+  - 水平召回机制：知识不仅垂直跨层召回，还水平跨 token 召回
+  - 直觉式信号：最后 token 的浅层召回作为答案选择信号，在较弱模型和高跳查询中效果更强
+  - 系统验证：MQuAKE 数据集（2-4 跳），综合运用 Patchscopes、因果干预、隐藏状态相似度分析
+  - 失败诊断：多跳失败源于深层跳知识的浅层召回不足或深层注意力提取不足
+- **技术价值**：A+ 级（挑战主流假设的开创性工作，提出概率框架重新定义多跳推理理解，方法论严谨，统一解释多种现象）
+
+### 54. 揭秘语言模型的强化学习后训练
+- **原标题**：Demystifying Reinforcement Learning Post-Training of Language Models
+- **作者**：Donovan Clay, Saket Gollapudi, Sankar Harilal, Min Jang, Jacob Morrison, Sewoong Oh, Natasha Jaques
+- **机构**：University of Washington; Allen Institute for AI
+- **日期**：2026-08-24
+- **类型**：学术论文
+- **来源**：arXiv:2608.24949
+- **译文**：[works/arxiv-2608-24949-translation.md](../works/arxiv-2608-24949-translation.md)
+- **原文**：https://arxiv.org/abs/2608.24949
+- **核心创新**：
+  - 系统性解构 RL 后训练机制，通过受控实验隔离基础模型分布、奖励粒度、提示分布的影响
+  - 覆盖原则实证验证：稀疏奖励下，基础模型概率质量决定后训练成功
+  - 密集奖励克服探索瓶颈：充分密集的奖励可教会模型基础分布支持度趋近零的新行为
+  - 提示分布调节虚假奖励效果：狭窄分布 → 针对性强化/破坏；广泛分布 → 全局遗忘
+  - SFT+/SFT- 实验设计：人为操纵基础分布，在受控环境精确测量因果关系
+  - 从熵与概率质量重分配视角分析预训练、SFT、RL 各阶段
+  - 调和文献矛盾：统一解释"虚假奖励"现象、pass@k 局限性、RL 能否学习新行为
+- **技术价值**：S 级（填补 RL 后训练机制理解空白，调和文献矛盾，为"RL 是否能学习新行为"提供细致答案，明确定位为教学导向的 primer，连接经典 RL 与 LLM 后训练的桥梁）
+
+### 55. 前缀滑动：实现高效的测试时扩展
+- **原标题**：Prefix Sliding for efficient test-time scaling
+- **作者**：Niklas Muennighoff, Zhengyang Wang, Zeyi Chen, Weijia Shi, Binyuan Hui, John Yang, Dapeng Jiang, Mika Senghaas, Fares Obeid, Johannes Hagemann, Sami Jaghouar, Ludwig Schmidt, Percy Liang, Jason Wei, Andrew Y. Ng, Luke Zettlemoyer, Yejin Choi, Mike Lewis
+- **日期**：2026-08-26
+- **类型**：学术论文
+- **来源**：arXiv:2608.26070
+- **译文**：[works/arxiv-2608-26070-translation.md](../works/arxiv-2608-26070-translation.md)
+- **原文**：https://arxiv.org/abs/2608.26070
+- **核心创新**：
+  - 前缀滑动方法：推理时只保留前缀（系统指令、工具）和最近W个token的滑动窗口，丢弃中间推理token
+  - 核心洞察：大多数中间推理token随推理继续而失去重要性，前缀和最近token始终保持高重要性
+  - 恒定内存成本：无论推理长度T多大，内存使用保持O(P+W)而非O(T)，每token成本恒定
+  - 无需训练加速：使现有模型快3倍，同时保持性能（W=4096在GPQA、MATH500、AIME25上与全注意力相当）
+  - 支持超长RL训练：通过截断反向传播（TBPTT），成功训练超过10万token的推理轨迹，4×W上下文保证梯度准确性
+  - 定制FlashAttention内核：块内掩码 + 块间跳过，推理速度与常规滑动窗口相当
+  - 优于替代方案：消融实验证明优于last-k（token重处理开销）、summary（多次迭代质量下降）、vanilla sliding window（忘记任务信息）
+  - 单一超参数：仅窗口大小W，最小复杂度实现最佳性能-效率权衡
+- **技术价值**：A+ 级（解决长上下文推理成本痛点，方法简单有效，作者阵容顶级，开箱即用支持预训练模型，为测试时扩展开辟新可能）
+
+### 56. 理解大语言模型推理的能耗扩展：跨上下文长度与注意力架构的研究
+- **原标题**：Understanding the Energy Scaling of Large Language Model Inference Across Context Lengths and Attention Architectures
+- **作者**：Molka Chkir, Syed Muhammad Danish, Jos Höll, Arghavan Asad
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.25096
+- **译文**：[works/arxiv-2608-25096-translation.md](../works/arxiv-2608-25096-translation.md)
+- **原文**：https://arxiv.org/abs/2608.25096
+- **核心创新**：
+  - 首次系统对比 MHA、GQA、GQA+SWA 三种注意力机制的解码阶段能耗扩展特性
+  - 使用 NVIDIA A100 硬件计数器（NVML）进行硬件级能耗测量，隔离解码阶段
+  - 关键发现：注意力机制是能耗扩展主导因素（MHA 增长 17-18%，GQA 仅 3-4%）
+  - 模型规模决定基线能耗，注意力机制决定扩展成本（双因素分解）
+  - 序列内能耗漂移：MHA 随 KV cache 增长能耗逐步增加，GQA+SWA 完全消除漂移
+  - 批处理是最有效优化手段：能耗和延迟同时降低最多 87%
+  - 为长上下文推理部署提供定量架构选择依据
+- **技术价值**：A 级（填补注意力机制能耗扩展研究空白，方法论严谨，为模型部署提供实证指导）
+
+### 57. SelfGraphRAG: 用合成问答生成弥合基于图的 RAG 中的监督空白
+- **原标题**：SelfGraphRAG: Bridging the Supervision Gap in Graph-Based RAG with Synthetic QA Generation
+- **作者**：Ben Lagnese, Manas Gaur
+- **日期**：2026-08-25
+- **类型**：学术论文
+- **来源**：arXiv:2608.25123
+- **译文**：[works/arxiv-2608-25123-translation.md](../works/arxiv-2608-25123-translation.md)
+- **原文**：https://arxiv.org/abs/2608.25123
+- **核心创新**：
+  - 自监督框架：从知识图谱结构自动生成合成问答对，无需人工标注即可训练图检索模型
+  - 双类型问答生成：多跳问题（训练跨非相邻节点推理）+ 节点摘要问题（训练邻域证据聚合）
+  - 端到端流水线：Doc2Graph（图构建）→ SynthGen（合成数据生成）→ GraphLM（检索模型训练）
+  - 实验验证：在 MoreHopQA、MultiHop-RAG、PubMedQA 三个基准上优于 RAG、GraphRAG、LightRAG
+  - MultiHop-RAG 上 F1 提升显著：24.62 vs 2.60（RAG）、0.98（LightRAG）
+  - 本地模型栈：使用 Llama2-7b/Mistral-7b，无需专有 API，适用于私有语料库场景
+  - 解决 Graph RAG 核心瓶颈：图检索模型需要标注问答数据，但自动抽取的知识图谱无标注
+- **技术价值**：A 级（填补 Graph RAG 实际部署的监督学习空白，提供从问题定义到方法论到实验验证的完整闭环，为无标注场景下的图检索训练提供可复现方案）
+
+### 58. 基于MLLM路由的异构集成模型：实现鲁棒的跨数据集图像分类
+- **原标题**：MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification
+- **作者**：Daniel Perkins, John Squires, Janou Milligan, Chandra Raskoti, Linda Ungerboeck（田纳西大学）
+- **日期**：2026-08-27
+- **类型**：学术论文
+- **来源**：arXiv:2608.13463v2
+- **译文**：[works/arxiv-2608-13463-translation.md](../works/arxiv-2608-13463-translation.md)
+- **原文**：https://arxiv.org/abs/2608.13463
+- **核心创新**：
+  - ARMDIL框架：用零样本MLLM智能体替代传统训练型路由器，实现动态路由
+  - 异构集成：整合ResNets、自监督学习（SSL）、视觉语言模型（VLM）三大架构族
+  - 智能路由机制：MLLM（Gemma-4-12B）作为域分类器 + 图像质量评估（模糊度、亮度、对比度、噪声）+ 链式思考推理
+  - 跨域评估：在CIFAR10（自然图像）、EuroSAT（卫星）、FER2013（人脸表情）、OrganAMNIST（医学影像）四个视觉域验证
+  - 性能指标：90.78%准确率，超过最佳单一骨干网络（DINOv3）1.17%，仅比训练型NN-Router低0.40%但F1高0.30%
+  - 零样本优势：无需路由训练，通过prompt修改即可适配新域，提供自然语言推理过程增强可解释性
+  - 域路由准确率：FER2013达99.82%（最佳），EuroSAT为78.20%（MLLM最不确定的域）
+  - 消融实验：自洽性（self-consistency）和图像质量统计对不同域的影响，CoT推理对路由决策的贡献
+- **技术价值**：A 级（MLLM作为智能体路由器的重要应用突破，跨域泛化是实际部署关键问题，零样本路由避免额外训练成本，提供开源实现）
+
+### 59. Cocoon：基于相关噪声的差分隐私训练系统架构
+- **原标题**：Cocoon: A System Architecture for Differentially Private Training with Correlated Noises
+- **作者**：Donghwan Kim, Xin Gu（宾夕法尼亚州立大学）；Jinho Baek, Timothy Lo, Younghoon Min, Kwangsik Shin, Jongryool Kim（SK 海力士）；Jongse Park（韩国科学技术院）；Kiwan Maeng（宾夕法尼亚州立大学）
+- **日期**：2026-07
+- **类型**：学术论文
+- **来源**：USENIX OSDI 2026
+- **译文**：[works/osdi26-kim-donghwan-translation.md](../works/osdi26-kim-donghwan-translation.md)
+- **原文**：https://www.usenix.org/conference/osdi26/presentation/kim-donghwan
+- **核心创新**：
+  - 异构噪声历史管理：智能分区存储噪声历史矩阵到 GPU/CPU/CXL 内存三层，根据访问模式动态迁移（热噪声-温噪声-冷噪声）
+  - 稀疏嵌入优化：惰性噪声生成（仅为实际访问的嵌入生成噪声）+ 增量更新（紧凑表示存储非零条目）+ 有损压缩（冷噪声量化）
+  - 近内存处理集成：利用 NMP 设备卸载随机数生成、矩阵运算、压缩/解压缩，减少数据移动
+  - 性能突破：1.23-10.82× 加速（ResNet-50 1.23×、BERT-Large 4.87×、DLRM 10.82×）
+  - 内存优化：峰值 GPU 内存使用量减少 40-65%
+  - 真实硬件验证：基于 FPGA 的 NMP 原型（Xilinx Alveo U280）+ CXL 内存扩展
+  - 解决相关噪声机制的系统挑战：DP-FTRL 和 Matrix Mechanism 的噪声历史达数十到数百 GB，超出 GPU 内存容量
+- **技术价值**：A 级（填补差分隐私训练系统优化空白，OSDI 2026 系统顶会，完整的性能特征分析-系统设计-真实硬件实现闭环，为隐私保护 AI 的实际部署提供关键系统支持）
+
+### 61. BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架
+- **原标题**：BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models
+- **作者**：Zhengyang Wang, Ziyue Liu, Ruijie Zhang, Avinash Maurya, Paul Hovland, Bogdan Nicolae, Franck Cappello, Zheng Zhang
+- **日期**：2025-12-13
+- **类型**：学术论文
+- **来源**：arXiv:2512.12131v2
+- **译文**：[works/arxiv-2512-12131-translation.md](../works/arxiv-2512-12131-translation.md)
+- **原文**：https://arxiv.org/abs/2512.12131
+- **核心创新**：
+  - 瓶颈感知张量并行（BTP）：将 TP 分块边界移至低秩瓶颈处，沿大维度切分、在低维度通信，通信量减少 5.7× vs 朴素低秩 TP
+  - 在线 RMSNorm：融合统计量交换到 TP 集合通信，消除独立的小负载通信，保持数学等价性和数值稳定性
+  - 线性层分组：下投影拼接 + 上投影批量 GEMM，减少核函数启动、提升算术强度和有效带宽
+  - 无通信低秩激活检查点：重前向完全在 TP 分块内部，利用低秩激活节省内存的同时无额外通信开销
+  - 性能突破：1.46-1.91× 加速 vs 全秩基线，1.87-2.27× 加速 vs 朴素低秩 TP（1B-40B 模型，NERSC Perlmutter）
+  - 通用性：适用于多种瓶颈架构（SVD、CoLA、LaX），提供可组合的 Nanotron 引擎实现
+  - 完整分析：理论量化通信量和算术强度，揭示朴素 TP 在瓶颈架构下的扩展瓶颈
+- **技术价值**：A 级（首个针对低秩预训练优化张量并行的工作，系统-算法协同设计，填补低秩 LLM 训练可扩展性空白，开源实现）
+
+### 62. SONAR：去中心化学习中的拓扑与协作基准测试
+- **原标题**：SONAR: Benchmarking Topology and Collaboration in Decentralized Learning
+- **作者**：Joyce Yuan, Yichuan Shi, Abhishek Singh, Rishi Sharma, Ramesh Raskar, Jonas Blanc, Martin Jaggi（MIT Media Lab, Microsoft Research, EPFL）
+- **日期**：2026
+- **类型**：学术论文
+- **来源**：MLSys 2026 口头报告
+- **译文**：[works/mlsys-2026-oral-3857-translation.md](../works/mlsys-2026-oral-3857-translation.md)
+- **原文**：https://mlsys.org/virtual/2026/oral/3857
+- **核心创新**：
+  - SONAR 框架：首个统一的拓扑感知去中心化学习评测框架（通信+拓扑管理+遥测）
+  - 拓扑是一等系统变量：影响随规模和数据异质性放大，需与算法协同设计
+  - 效率前沿：环形拓扑在 10% 通信开销下达到完全图 95% 准确率，稀疏结构化拓扑可匹配密集图性能
+  - 协作者崩溃：首次系统性识别自适应协作故障模式（相似度选择→多样性降低→泛化退化）
+  - 三角权衡：量化准确率-通信效率-隐私保护的系统级权衡关系
+  - 实践指导：五项设计建议，代码与基准测试开源
+- **技术价值**：A 级（去中心化学习拓扑研究的重要突破，MLSys 2026 系统顶会，填补拓扑评测框架空白）
+
+### 63. CAKE：基于层级偏好的级联自适应KV缓存淘汰
+- **原标题**：CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences
+- **作者**：Ziran Qin, Yuchen Cao, Mingbao Lin, Wen Hu, Shixuan Fan, Ke Cheng, Weiyao Lin, Jianguo Li（上海交通大学，蚂蚁集团）
+- **日期**：2025-03-16（初次提交），2025-12-24（v2更新）
+- **类型**：学术论文
+- **来源**：arXiv:2503.12491v2
+- **译文**：[works/cake-kv-cache-eviction-translation.md](../works/cake-kv-cache-eviction-translation.md)
+- **原文**：https://arxiv.org/abs/2503.12491
+- **代码**：https://github.com/antgroup/cakekv
+- **核心创新**：
+  - "切蛋糕问题"类比：将KV缓存分配视为在固定内存预算下的最优分配问题
+  - 双维度层级偏好评估：空间分散度（注意力熵）+ 时间变化（注意力方差）
+  - 自适应缓存分配：根据每层的注意力模式动态分配缓存大小，突破均匀分配和固定模式的局限
+  - 级联内存管理：在预填充阶段逐层管理内存预算，确保峰值内存不超限
+  - 容忍注意力偏移的淘汰指标：考虑token重要性随时间的持续性和变化性
+  - 性能突破：仅用3.2%的KV缓存保持模型性能，128K token时实现10倍以上解码延迟加速
+  - 广泛验证：5种模型（Llama2/3, Mistral, Qwen2.5, Gemma）× 2个基准（LongBench 16数据集，NeedleBench）
+  - 方法通用性：与现有KV淘汰方法（StreamingLLM, H2O等）和量化技术兼容
+- **技术价值**：A 级（LLM推理优化的重要突破，首次从注意力动态双维度优化KV缓存分配，理论严谨（数学证明），实验全面，代码开源）
+
+---
+
+## 🔍 观察项 / 候选材料（不计入 63 篇）
+
+| 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
+|---|---|---|---|---|
+| LLaDA 2.2：全球首个 Agentic 扩散模型 | 科技报道 | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
+| DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。 | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md) |
+| OpenAI GPT-5.6 自我进化技术 | 科技报道 | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md) |
