@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：64 篇文章**。最近一次同步：2026-08-30。
+> **当前规模：65 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -964,7 +964,9 @@
   - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
   - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-## 🔍 观察项 / 候选材料（不计入 64 篇）
+- **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
+
+## 🔍 观察项 / 候选材料（不计入 65 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1218,9 +1220,27 @@
   - 主流框架集成：已集成到 vLLM、SGLang、MLC-Engine 等生产级 LLM 服务系统
 - **技术价值**：A 级（MLSys 2025 论文，LLM 推理服务注意力优化的系统性解决方案，从 GPU 架构到系统集成的完整技术栈，已在工业界大规模部署）
 
+### 65. 支持 100 波长复用的并行光计算
+- **原标题**：Parallel optical computing capable of 100-wavelength multiplexing
+- **作者**：Xiao Yu, Ziqi Wei, Fangyuan Sha, Xinyu Wang, Yanqi Chu, Zhen Wang, Xilin Han, Hongwei Wang, Shulan Yi, Yuhu Cheng, Guangwei Hu, Peng Xie
+- **日期**：2025
+- **类型**：学术论文（Letter）
+- **来源**：eLight (2025) 5:10
+- **译文**：[works/parallel-optical-computing-100-wavelength-translation.md](../works/parallel-optical-computing-100-wavelength-translation.md)
+- **原文**：https://link.springer.com/content/pdf/10.1186/s43593-025-00088-8.pdf
+- **DOI**：https://doi.org/10.1186/s43593-025-00088-8
+- **核心创新**：
+  - 孤子微梳（soliton microcomb）多波长光源：50 GHz 重复率，>100 条梳齿线，单芯片可扩展多通道相干光源，兼容 ITU 50 GHz 网格
+  - 宽带 MZI 网格架构：三角形马赫-曾德尔干涉仪（MZI）网格 + 热光相移器，SOI 平台 90 nm CMOS 兼容工艺，宽带多模干涉仪（MMI）设计
+  - 波长自适应相位补偿框架：解决多波长 MZI 网格中的色散效应和制造误差，100 波长通道上矩阵一致性 >0.9
+  - 100 频率并行计算演示：5×5 MZI 网格，每周期最多 2500 次 MAC 运算，谱一致性 0.902，矩阵保真度 0.861-0.907
+  - 不增加芯片面积的算力提升：通过波长复用实现 100 倍（及以上）光计算能力提升，突破传统扩展瓶颈
+  - 向量-矩阵乘法与矩阵-矩阵乘法：支持波长编码输入矩阵，并行光电探测，适用于神经网络线性层
+- **技术价值**：A 级（光计算领域重要突破，首次实现 100 波长并行光信息处理，填补 AI 硬件基础设施技术空白，系统完整从光源到计算核心到误差校正）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 64 篇）
+## 🔍 观察项 / 候选材料（不计入 65 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（64 篇）
+### 翻译作品（65 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -115,6 +115,7 @@ ai_application_research/
 | SONAR：去中心化学习中的拓扑与协作基准测试 | 学术论文 | 2026 | [works/mlsys-2026-oral-3857-translation.md](works/mlsys-2026-oral-3857-translation.md) |
 | CAKE：基于层级偏好的级联自适应KV缓存淘汰 | 学术论文 | 2025-03-16 | [works/cake-kv-cache-eviction-translation.md](works/cake-kv-cache-eviction-translation.md) |
 | FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎 | 学术论文 | 2025-01-02 | [works/arxiv-2501-01005-translation.md](works/arxiv-2501-01005-translation.md) |
+| 支持 100 波长复用的并行光计算 | 学术论文 | 2025 | [works/parallel-optical-computing-100-wavelength-translation.md](works/parallel-optical-computing-100-wavelength-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
