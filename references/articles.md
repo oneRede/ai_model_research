@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：67 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：68 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 67 篇）
+## 🔍 观察项 / 候选材料（不计入 68 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1274,9 +1274,25 @@
   - 应用验证：MNIST 手写数字识别（>98% 准确率）、SAT-6 卫星图像分类（>97% 准确率，卷积架构）
 - **技术价值**：A 级（量子光学神经网络架构创新，填补原子-腔系统 + 神经网络交叉领域技术空白，已发表同行评审期刊）
 
+### 68. 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角
+- **原标题**：Beyond Peak TOPS/W: A System-Level Perspective on Hybrid Digital, Analogue and Neuromorphic Computing
+- **作者**：Eiman Kanjo, Varuna De Silva
+- **日期**：2026-08-04
+- **类型**：学术论文（综述）
+- **来源**：arXiv:2608.03514 [cs.AR]
+- **译文**：[works/hybrid-digital-analogue-neuromorphic-computing-translation.md](../works/hybrid-digital-analogue-neuromorphic-computing-translation.md)
+- **原文**：https://arxiv.org/abs/2608.03514 · [HTML](https://arxiv.org/html/2608.03514v1)
+- **核心创新**：
+  - 混合计算定位：模拟、光子、神经形态计算作为数字基础设施内的专用引擎，而非替代品
+  - 系统级评估框架：超越孤立的峰值 TOPS/W，建立多维度评估体系（任务能耗、延迟、精度、数据移动、校准开销、现场鲁棒性、可编程性、部署成本）
+  - 四大范式综述：数字计算（TinyML、边缘AI）、模拟存内计算（AIMC交叉阵列、PCM/RRAM）、光子计算（MZI干涉、波长复用）、神经形态计算（SNN、事件驱动）
+  - 物理非理想性建模：编程误差、电导漂移、热敏感性、转换开销、外围电路成本的系统级影响
+  - 混合计算准则：工作负载兼容性、足够复用、可接受精度、端到端系统优势
+- **技术价值**：S 级（硬件基础设施系统级评估框架，批判性分析评估方法论，填补仓库架构视角空白）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 67 篇）
+## 🔍 观察项 / 候选材料（不计入 68 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
