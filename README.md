@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（70 篇）
+### 翻译作品（71 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -121,6 +121,7 @@ ai_application_research/
 | 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角 | 学术论文 | 2026-08-04 | [works/hybrid-digital-analogue-neuromorphic-computing-translation.md](works/hybrid-digital-analogue-neuromorphic-computing-translation.md) |
 | 多 GPU LLM 推理中 CPU 引发的性能下降特性分析 | 学术论文 | 2026-08-27 | [works/arxiv-2603-22774-translation.md](works/arxiv-2603-22774-translation.md) |
 | Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量 | 学术论文 | 2026-06-10 | [works/arxiv-2606-12638-translation.md](works/arxiv-2606-12638-translation.md) |
+| OpenAI 让模型自我优化，GPT-5.6 价格降低 80% | 技术博客 | 2026-07-31 | [works/openai-gpt56-recursive-self-improvement-translation.md](works/openai-gpt56-recursive-self-improvement-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

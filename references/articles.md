@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：70 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：71 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 70 篇）
+## 🔍 观察项 / 候选材料（不计入 71 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1328,9 +1328,27 @@
   - 基于 AMD CDNA GPU（MI100/MI200/MI300）和 xGMI 互连建模
 - **技术价值**：A 级（填补多 GPU 周期级模拟工具空白，时间戳重放新范式，可扩展至数百 GPU，对分布式训练基础设施研究有重要价值）
 
+### 71. OpenAI 让模型自我优化，GPT-5.6 价格降低 80%
+- **原标题**：OpenAI Cut GPT-5.6 Prices 80% by Having the Model Optimize Itself
+- **作者**：Luis Chavez-Mattos（产品总监）
+- **日期**：2026-07-31
+- **类型**：技术博客
+- **来源**：MindStudio Blog
+- **译文**：[works/openai-gpt56-recursive-self-improvement-translation.md](../works/openai-gpt56-recursive-self-improvement-translation.md)
+- **原文**：https://www.mindstudio.ai/blog/gpt-5-6-price-cuts-recursive-self-improvement
+- **核心创新**：
+  - 递归自我改进实践：GPT-5.6 Soul 在 Codex 框架下优化自身推理基础设施
+  - GPU 内核重写：服务成本降低 20%，模型直接理解底层计算架构并改进执行效率
+  - 推测解码增强：token 生成效率提升 15%，优化小模型草稿-大模型验证流水线
+  - 路由启发式改进：优化请求分发与负载均衡策略
+  - 价格调整：Luna 降价 80%（$0.20/$1.20 per M tokens），Terra 降价 20%（$2/$12 per M tokens）
+  - 成本效益分析：每任务成本比每 token 价格更重要，Luna Max 约 6 美分/任务 vs 竞品 26 美分-1.80 美元
+  - 竞争格局影响：领先实验室可形成"训练旗舰模型 → 自优化压缩 → 产生收入 → 再投资"的正反馈循环
+- **技术价值**：A 级（AI 模型参与自身基础设施优化的实际案例，展示工作中的自我改进循环，对行业竞争格局有重要启示）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 70 篇）
+## 🔍 观察项 / 候选材料（不计入 71 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
