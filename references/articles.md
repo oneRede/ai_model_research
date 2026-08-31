@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：69 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：70 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 69 篇）
+## 🔍 观察项 / 候选材料（不计入 70 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1308,9 +1308,29 @@
   - 缓解策略：增加 CPU 配置、CUDA Graphs（内核启动开销从 50ms 降至 5ms）、进程级分离、分词卸载（Rust 分词器快 4 倍）
 - **技术价值**：A 级（IISWC 2026 会议录用，系统性能分析，填补多 GPU 推理中 CPU-GPU 协同优化空白，对智能体服务架构有直接指导价值）
 
+### 70. Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量
+- **原标题**：Eidola: Modeling Multi-GPU Network Communication Traffic in Distributed AI Workloads
+- **作者**：Ranganath Selagamsetty, Matthew Poremba, Bradford Beckmann, Joshua San Miguel, Mikko Lipasti（威斯康星大学麦迪逊分校、AMD 研究院）
+- **日期**：2026-06-10
+- **类型**：学术论文
+- **来源**：arXiv:2606.12638 [cs.DC]
+- **译文**：[works/arxiv-2606-12638-translation.md](../works/arxiv-2606-12638-translation.md)
+- **原文**：https://arxiv.org/abs/2606.12638
+- **核心创新**：
+  - Eidola：gem5 模拟器的可扩展扩展，支持多 GPU 系统的周期级通信流量建模
+  - Eidolon 抽象：轻量级 GPU 幻影模型，仅模拟流量生成所需的最小特征
+  - 时间戳标注重放：使用真实应用的性能剖析数据，以周期级精度模拟点对点 GPU 写操作
+  - 写跟踪表（WTT）：优先队列管理跨 GPU 写操作，支持任意时序注册
+  - Setup kernel 机制：通过 GPU 伪操作在主内核前注册通信事件
+  - SyncMon 案例研究：实现自旋让步同步，内存读取保持恒定（728-788 次），验证架构探索能力
+  - 次线性扩展：255 个幻影 GPU 的模拟开销仅 7.3-35.9×（远低于 256× 完全模拟）
+  - 融合内核支持：准确重现 GEMV+AllReduce 融合内核的性能变异性
+  - 基于 AMD CDNA GPU（MI100/MI200/MI300）和 xGMI 互连建模
+- **技术价值**：A 级（填补多 GPU 周期级模拟工具空白，时间戳重放新范式，可扩展至数百 GPU，对分布式训练基础设施研究有重要价值）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 69 篇）
+## 🔍 观察项 / 候选材料（不计入 70 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
