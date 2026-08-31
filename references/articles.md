@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：66 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：67 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 66 篇）
+## 🔍 观察项 / 候选材料（不计入 67 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1256,9 +1256,27 @@
   - 架构设计建议：从流量模式而非技术入手，UCIe 电光边界标准化，验证与热预算前置到架构阶段
 - **技术价值**：A 级（光子芯粒系统级分析，涵盖 TSMC、Intel、Cadence、Siemens、Arteris 等主流厂商，填补光子集成协同设计技术空白）
 
+### 67. 利用原子-腔相互作用提供全光学非线性的量子光学神经网络
+- **原标题**：Quantum optical neural networks using atom-cavity interactions to provide all-optical nonlinearity
+- **作者**：Chuanzhou Zhu, Tianyu Wang, Peter L. McMahon, Daniel Soh
+- **日期**：2026-07-30
+- **类型**：学术论文
+- **来源**：arXiv:2511.06167v2, Physica Scripta 101, 305106 (2026)
+- **译文**：[works/arxiv-2511-06167-translation.md](../works/arxiv-2511-06167-translation.md)（**部分内容翻译**：摘要 + 第II章 Setup）
+- **原文**：https://arxiv.org/abs/2511.06167 · [HTML](https://arxiv.org/html/2511.06167v2)
+- **DOI**：https://doi.org/10.1088/1402-4896/ae8edc
+- **核心创新**：
+  - 双腔量子神经元：低Q腔（弱耦合）+ 高Q腔（强耦合），通过相移器动态控制光子损耗
+  - 三步非线性激活机制：光子吸收（哈密顿量驱动拉比振荡）→ 激发转移（高Q腔保持）→ 自发辐射（相位锁定）
+  - 量子激活函数：$a_i^l(z_i^l) = \frac{g|z_i^l|}{\Omega_i^l(z_i^l)}|\sin[\pi t_l\Omega_i^l(z_i^l)]|$，通过调节光子吸收时长 $t_l$ 控制非线性程度
+  - 时分复用架构：矩阵-向量乘法分解为向量-向量点积序列，实现扇出机制（单光子到达多神经元）
+  - 超低功耗与高速潜力：光子能量范围（$10^{-19}J$），速度从传统原子-光子耦合的数十 MHz 到光子量子比特的 THz 级
+  - 应用验证：MNIST 手写数字识别（>98% 准确率）、SAT-6 卫星图像分类（>97% 准确率，卷积架构）
+- **技术价值**：A 级（量子光学神经网络架构创新，填补原子-腔系统 + 神经网络交叉领域技术空白，已发表同行评审期刊）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 66 篇）
+## 🔍 观察项 / 候选材料（不计入 67 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

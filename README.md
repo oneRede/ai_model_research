@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（66 篇）
+### 翻译作品（67 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -117,6 +117,7 @@ ai_application_research/
 | FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎 | 学术论文 | 2025-01-02 | [works/arxiv-2501-01005-translation.md](works/arxiv-2501-01005-translation.md) |
 | 支持 100 波长复用的并行光计算 | 学术论文 | 2025 | [works/parallel-optical-computing-100-wavelength-translation.md](works/parallel-optical-computing-100-wavelength-translation.md) |
 | 光子学迫使芯粒架构重新思考 | 技术报道 | 2026-08-31 | [works/photonics-forces-chiplet-rethink-translation.md](works/photonics-forces-chiplet-rethink-translation.md) |
+| 利用原子-腔相互作用提供全光学非线性的量子光学神经网络 | 学术论文 | 2026-07-30 | [works/arxiv-2511-06167-translation.md](works/arxiv-2511-06167-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
