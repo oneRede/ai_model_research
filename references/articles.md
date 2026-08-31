@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：65 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：66 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 65 篇）
+## 🔍 观察项 / 候选材料（不计入 66 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1238,9 +1238,27 @@
   - 向量-矩阵乘法与矩阵-矩阵乘法：支持波长编码输入矩阵，并行光电探测，适用于神经网络线性层
 - **技术价值**：A 级（光计算领域重要突破，首次实现 100 波长并行光信息处理，填补 AI 硬件基础设施技术空白，系统完整从光源到计算核心到误差校正）
 
+### 66. 光子学迫使芯粒架构重新思考
+- **原标题**：Photonics Forces A Chiplet Rethink
+- **作者**：Ann Mutschler
+- **日期**：2026-08-31
+- **类型**：技术深度报道
+- **来源**：Semiconductor Engineering
+- **译文**：[works/photonics-forces-chiplet-rethink-translation.md](../works/photonics-forces-chiplet-rethink-translation.md)
+- **原文**：https://semiengineering.com/photonics-forces-a-chiplet-rethink/
+- **核心创新**：
+  - 多物理场协同设计挑战：光子芯粒将芯片设计从放置问题转变为热、机械、电磁、光学效应双向交互的系统级问题
+  - TSMC COUPE 垂直堆叠架构：电子集成电路（EIC）与光子集成电路（PIC）混合键合，铜对铜连接，功耗降低高达 85%
+  - 热漂移与验证空白：硅微环 70-80 pm/°C 漂移，形式化验证电侧成熟但光侧规范缺失，假设-保证合约框架
+  - 2.5D vs 3D 架构权衡：2.5D（并排放置）成熟但寄生效应限制速度，3D（垂直键合）缩短电连接至微米级，推向更高波特率
+  - 协同封装光学（CPO）vs 近封装光学（NPO）：从可插拔模块演进到协同集成，封装边缘到芯片内部的渐进路径
+  - 产业实践：Ayar Labs TeraPHY（8 Tbps 光带宽 + UCIe 接口）、NVIDIA Rubin/Feynman 路线图、Intel/Broadcom CPO 方案
+  - 架构设计建议：从流量模式而非技术入手，UCIe 电光边界标准化，验证与热预算前置到架构阶段
+- **技术价值**：A 级（光子芯粒系统级分析，涵盖 TSMC、Intel、Cadence、Siemens、Arteris 等主流厂商，填补光子集成协同设计技术空白）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 65 篇）
+## 🔍 观察项 / 候选材料（不计入 66 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
