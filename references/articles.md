@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：71 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：72 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 71 篇）
+## 🔍 观察项 / 候选材料（不计入 72 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1346,9 +1346,27 @@
   - 竞争格局影响：领先实验室可形成"训练旗舰模型 → 自优化压缩 → 产生收入 → 再投资"的正反馈循环
 - **技术价值**：A 级（AI 模型参与自身基础设施优化的实际案例，展示工作中的自我改进循环，对行业竞争格局有重要启示）
 
+### 72. 利用封装内光学和高带宽内存扩展路由器
+- **原标题**：Scaling Routers with In-Package Optics and High-Bandwidth Memories
+- **作者**：Isaac Keslassy, Ilay Yavlovich, Jose Yallouz, Tzu-Chien Hsueh, Yeshaiahu Fainman, Bill Lin（Technion, UC Berkeley, UC San Diego）
+- **日期**：2026-02-11
+- **类型**：学术论文
+- **来源**：arXiv:2602.10505 [cs.NI]
+- **译文**：[works/arxiv-2602-10505-translation.md](../works/arxiv-2602-10505-translation.md)
+- **原文**：https://arxiv.org/abs/2602.10505 · [HTML](https://arxiv.org/html/2602.10505v1)
+- **核心创新**：
+  - 封装路由器（Router-in-a-Package）：利用 HBM、小芯片和封装内光学实现单封装 Petabit/s 级路由器
+  - 分裂并行交换（SPS）：被动空间分裂入光纤到多个独立交换机，避免多次光-电-光转换，单次 OEO 转换架构
+  - HBM 交换机：利用 HBM4 堆栈（64GB 容量、20.48 Tb/s 带宽）实现共享内存交换机
+  - 并行帧交织（PFI）：数据包聚合成帧 + 循环交织内存存储体访问 + 循环交叉开关，峰值 HBM 利用率
+  - 性能指标：1.31 Pb/s 总 I/O（16 光纤带 × 64 光纤 × 16 波长 × 40 Gb/s），每单位面积容量提升 1-2 个数量级
+  - AI 工作负载验证：跨数据中心 AI 训练流量评估，流水线并行（512 GPU/DC × 8 DC），数据包丢失率 < 0.35%
+  - CAIDA 骨干流量测试：真实 100 Gbps 骨干链路跟踪，丢失率 < 0.008%
+- **技术价值**：A 级（数据中心网络基础设施创新，针对 AI 训练工作负载优化，HBM + 光学封装的路由器架构新范式，对大规模分布式训练有重要价值）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 71 篇）
+## 🔍 观察项 / 候选材料（不计入 72 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
