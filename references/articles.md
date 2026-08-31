@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：68 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：69 篇文章**。最近一次同步：2026-08-31。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 68 篇）
+## 🔍 观察项 / 候选材料（不计入 69 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1290,9 +1290,27 @@
   - 混合计算准则：工作负载兼容性、足够复用、可接受精度、端到端系统优势
 - **技术价值**：S 级（硬件基础设施系统级评估框架，批判性分析评估方法论，填补仓库架构视角空白）
 
+### 69. 多 GPU LLM 推理中 CPU 引发的性能下降特性分析
+- **原标题**：Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference
+- **作者**：Euijun Chung, Yuxiao Jia, Aaron Jezghani, Hyesoon Kim
+- **日期**：2026-08-27（v3）
+- **类型**：学术论文
+- **来源**：arXiv:2603.22774v3 [cs.AR]
+- **会议**：IISWC 2026
+- **译文**：[works/arxiv-2603-22774-translation.md](../works/arxiv-2603-22774-translation.md)
+- **原文**：https://arxiv.org/abs/2603.22774
+- **核心创新**：
+  - CPU 瓶颈三大症状：延迟的 CUDA 内核启动（50-200ms）、阻塞的 GPU 间通信（NCCL all-reduce 延迟 10-15ms）、膨胀的分词开销（100K token 需 800ms）
+  - 智能体工作负载放大效应：前缀缓存降低 GPU 预填充工作，但 CPU 分词负载不变，导致第 2+ 轮 TTFT 是第 1 轮的 5-7 倍
+  - 反直觉发现：多 GPU 性能下降不是因为 GPU 饱和，而是 CPU 无法让 GPU 保持忙碌
+  - 成本效益分析：CPU 核心成本比 GPU 低 1000 倍，增加 CPU 配置从 4 核到 16-32 核，TTFT 改进 1.47-7.11×，无需增加 GPU
+  - 实验验证：8×A100, 128 核 EPYC, vLLM 0.4.2, Llama-3.1-70B/405B, TP=8/PP=8 配置
+  - 缓解策略：增加 CPU 配置、CUDA Graphs（内核启动开销从 50ms 降至 5ms）、进程级分离、分词卸载（Rust 分词器快 4 倍）
+- **技术价值**：A 级（IISWC 2026 会议录用，系统性能分析，填补多 GPU 推理中 CPU-GPU 协同优化空白，对智能体服务架构有直接指导价值）
+
 ---
 
-## 🔍 观察项 / 候选材料（不计入 68 篇）
+## 🔍 观察项 / 候选材料（不计入 69 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
