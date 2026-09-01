@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（74 篇）
+### 翻译作品（75 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 面向大语言模型的 AI 硬件加速器：架构与内存墙 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28048-translation.md](works/arxiv-2608-28048-translation.md) |
 | 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
 | 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
 | Kimi K3：开放前沿智能 | 技术报告 | 2026-07-27 | [works/kimi-k3-open-frontier-intelligence.md](works/kimi-k3-open-frontier-intelligence.md) |
