@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：76 篇文章**。最近一次同步：2026-09-01。
+> **当前规模：77 篇文章**。最近一次同步：2026-09-01。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 76 篇）
+## 🔍 观察项 / 候选材料（不计入 77 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1443,9 +1443,26 @@
   - RISC-V vs ARM 差距：Grace 绝对性能领先，但 X100/A100 效率具有竞争力，显示微架构优势与扩展潜力
 - **技术价值**：A 级（填补 RISC-V HPC 硬件评测空白，首次商用 RVV 1.0 芯片系统性能分析，揭示关键微架构瓶颈，为 RISC-V 生态发展提供基准数据）
 
+### 77. 为 AI 时代设计下一代异步分布式 GPU 架构
+- **原标题**：Architecting the Next Generation of Asynchronous, Distributed GPUs for the AI Era
+- **作者**：Junrui Pan, Weili An, Cesar Avalos Baddouh, Ni Kang, Christin David Bose, Aaron Barnes, Ahmad Alawneh, Fangjia Shen, Yechen Liu, Anusuya Nallathambi, Atthin Chandrashekar, Timothy G. Rogers（普渡大学）
+- **日期**：2026-08-23
+- **类型**：学术论文
+- **来源**：arXiv:2608.22602 [cs.AR]
+- **译文**：[works/arxiv-2608-22602-translation.md](../works/arxiv-2608-22602-translation.md)
+- **原文**：https://arxiv.org/abs/2608.22602
+- **核心创新**：
+  - Accel-Sim 2.0：首个支持 Hopper 和 Blackwell 架构的开源周期级 GPU 仿真框架，H100 上达到 99% Pearson 相关系数和 13.5% 平均绝对周期误差
+  - GPUVision 分析工具：基于 CUPTI 的微架构时间序列指标采集，实现周期级硬件与仿真对比
+  - L2 带宽扩展分析：单 CTA 簇最高获得 2.64× 加速，揭示 TMA 多播消除带宽瓶颈的机制
+  - 异步同步开销评估：mbarrier 轮询机制的性能权衡，证明当代 GPU 设计有效掩盖同步开销
+  - Chiplet NUMA 效应量化：图分析工作负载降级 23%（MST）、ResNet-50 降级 20.7%，但 LLM 预填充基本不受影响
+  - 多 GPU 扩展瓶颈：DLRM UVA 预取受占用率限制，揭示未来架构需解耦预取深度与核内资源
+  - 跨三代架构验证：34,000+ 内核实例在 Ampere/Hopper/Blackwell 上的严格验证
+- **技术价值**：S 级（首个支持当代 AI 工作负载的周期级 GPU 仿真器，系统性量化异步开销、chiplet NUMA 和多 GPU 瓶颈，为未来 GPU 架构设计提供不可替代的工具和洞察，填补仓库 GPU 微架构仿真空白）
 
 
-## 🔍 观察项 / 候选材料（不计入 76 篇）
+## 🔍 观察项 / 候选材料（不计入 77 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
