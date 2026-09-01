@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：73 篇文章**。最近一次同步：2026-08-31。
+> **当前规模：74 篇文章**。最近一次同步：2026-09-01。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 73 篇）
+## 🔍 观察项 / 候选材料（不计入 74 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1387,9 +1387,28 @@
   - 数据中心与移动设备场景对比：HBM 不适用移动端，LPDDR + UFS 组合
 - **技术价值**：S 级（图灵奖得主 David Patterson 领衔，LLM 推理硬件体系结构权威分析，为未来 5-10 年研究方向定调）
 
+### 74. 基于直接检测的短距离光互连性能优化
+- **原标题**：Performance Optimization of Short Reach Optical Interconnects based on Direct Detection
+- **作者**：Luca Potì, Stella Civelli, Marco Secondini, Li Zhang, Dario Cellini, Asfand Nizamani, Ramin Solaimani, Lorenzo De Marinis, Mareli Rodigheri, Pantea Nadimi Goki, Muhammad A. Naz, Giampiero Contestabile, Enrico Forestieri, Fabio Cavaliere
+- **日期**：2026-08-28
+- **类型**：学术论文
+- **来源**：arXiv:2608.28129 [physics.optics]
+- **译文**：[works/arxiv-2608-28129-translation.md](../works/arxiv-2608-28129-translation.md)
+- **原文**：https://arxiv.org/abs/2608.28129 · [HTML](https://arxiv.org/html/2608.28129v1)
+- **核心创新**：
+  - 提出短距离光互连的统一优化框架：数字代理建模 + 接收端 DSP 优化 + 端到端收发器学习
+  - 系统比较多种优化方法：线性均衡、查找表（LUT）、决策树、神经网络、Transformer
+  - 决策树方法：以极低硬件成本（<100 Mbit 内存）获得 0.5-1 dB 性能提升
+  - 端到端 Transformer：提供高达 6 dB 增益，展示联合收发器优化的巨大潜力
+  - 可微分物理建模：DAC/ADC、马赫-曾德尔调制器、光电探测器等器件的可微分模型
+  - 硬件复杂度分析：门等效（GE）计算、内存需求、计算开销的系统评估
+  - 完整实验验证：40 Gb/s 10 km 链路，仿真与实验室结果高度吻合（实现损失约 1 dB）
+  - 针对 AI 数据中心：支持每通道 400+ Gb/s 互连，满足大规模 AI 基础设施需求
+- **技术价值**：A 级（光互连优化统一框架，机器学习在硬件优化中的系统应用，理论+实验完整，工程实用性强）
 
 
-## 🔍 观察项 / 候选材料（不计入 73 篇）
+
+## 🔍 观察项 / 候选材料（不计入 74 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
