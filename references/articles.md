@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：75 篇文章**。最近一次同步：2026-09-01。
+> **当前规模：76 篇文章**。最近一次同步：2026-09-01。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 75 篇）
+## 🔍 观察项 / 候选材料（不计入 76 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1424,9 +1424,28 @@
   - 分布式 ODE 求解器视角：将神经形态系统重新定义为分布式微分方程求解器，超越传统脉冲计算范式
 - **技术价值**：A 级（神经形态计算新范式，系统性理论分析 + 硬件验证，填补连续模型加速空白，耶鲁大学等权威机构）
 
+### 76. 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试
+- **原标题**：Great Expectations: Benchmarking the Real-World Performance of RVV 1.0 in HPC
+- **作者**：Stepan Nassyr, Prateek Chawla, Daniel Seibel, Jayesh Badwaik, Kaveh Haghighi Mood, Andreas Herten（于利希超级计算中心）
+- **日期**：2026-08-28
+- **类型**：学术论文
+- **来源**：arXiv:2608.28097 [cs.DC]
+- **译文**：[works/arxiv-2608-28097-translation.md](../works/arxiv-2608-28097-translation.md)
+- **原文**：https://arxiv.org/abs/2608.28097 · [HTML](https://arxiv.org/html/2608.28097v1)
+- **核心创新**：
+  - 首次系统评测商用 RVV 1.0 硬件：SiFive X280（Tenstorrent Blackhole）、SpacemiT X60/X100/A100（K1/K3）、T-Head C920v2（Sophon SG2044）
+  - 向量长度无关（VLA）编程模型验证：RVV 与 ARM SVE2 的实际性能对比，NVIDIA Grace 作为参考基线
+  - 全面基准测试套件：FMA 吞吐量、STREAM 内存带宽、BLAS、FFTW、HPL、HPCG，覆盖计算与内存层次
+  - 端口竞争问题揭示：SpacemiT A100 在 1:1 FMA/load 比例下仅达 7% 峰值，VFPU 与 VLSU 资源冲突严重
+  - GEMM 性能亮点：SpacemiT X100 达 75.8% 峰值效率（FP64），A100 达 80%，展现 RISC-V 竞争力
+  - 内存带宽瓶颈：多数平台未达理论带宽，Sophon SG2044 某些消息大小下降 75%，Grace 持续 150+ GB/s
+  - 微架构差异分析：类 SIMD 设计（X60/X100/C920v2）vs 向量单元设计（X280/A100），VLEN/DLEN 配置对性能的影响
+  - RISC-V vs ARM 差距：Grace 绝对性能领先，但 X100/A100 效率具有竞争力，显示微架构优势与扩展潜力
+- **技术价值**：A 级（填补 RISC-V HPC 硬件评测空白，首次商用 RVV 1.0 芯片系统性能分析，揭示关键微架构瓶颈，为 RISC-V 生态发展提供基准数据）
 
 
-## 🔍 观察项 / 候选材料（不计入 75 篇）
+
+## 🔍 观察项 / 候选材料（不计入 76 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
