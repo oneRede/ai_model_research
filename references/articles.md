@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：74 篇文章**。最近一次同步：2026-09-01。
+> **当前规模：75 篇文章**。最近一次同步：2026-09-01。
 ---
 
 ## 📚 文章索引
@@ -966,7 +966,7 @@
   - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
-## 🔍 观察项 / 候选材料（不计入 74 篇）
+## 🔍 观察项 / 候选材料（不计入 75 篇）
 
 ### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
@@ -1406,9 +1406,27 @@
   - 针对 AI 数据中心：支持每通道 400+ Gb/s 互连，满足大规模 AI 基础设施需求
 - **技术价值**：A 级（光互连优化统一框架，机器学习在硬件优化中的系统应用，理论+实验完整，工程实用性强）
 
+### 75. 神经形态架构作为计算神经科学的数值求解器
+- **原标题**：Neuromorphic architectures as numerical solvers for computational neuroscience
+- **作者**：Jakob Jordan, Ole Richter, Congyang Li, Mihai A. Petrovici, Rajit Manohar
+- **日期**：2026-08-28
+- **类型**：学术论文
+- **来源**：arXiv:2608.28387 [cs.AR]
+- **译文**：[works/neuromorphic-architectures-numerical-solvers-translation.md](../works/neuromorphic-architectures-numerical-solvers-translation.md)
+- **原文**：https://arxiv.org/abs/2608.28387 · [HTML](https://arxiv.org/html/2608.28387v1)
+- **核心创新**：
+  - 无脉冲神经形态系统：将神经形态架构从脉冲神经网络扩展到连续耦合神经元模型，提出"无脉冲"计算范式
+  - 多比特数据包通信：证明在分组交换网络中，多比特数据包比脉冲编码（速率码/延迟码/相位码）更高效，每秒突触操作减少 5 倍
+  - 高阶 ODE 求解器优势：相比前向欧拉（一阶），三阶 Ralston 方法在固定误差下函数求值减少 100 倍以上，通信频率降低 60 倍（2 MHz → 30 kHz）
+  - 有限精度权衡分析：推导最优步长公式，证明高阶方法在算术精度限制下仍保持优势（$c < 0.135$ 时）
+  - NeuroScale 案例研究：混合精度定点运算（Q8.24 状态 + Q4.18 通信），后端标注仿真验证理论预测，能耗和延迟实际降低
+  - 龙格-库塔方法对比：RK1/RK2/RK3 在泄漏积分器递归网络上的精度-工作量分析，玩具模型精确解验证
+  - 分布式 ODE 求解器视角：将神经形态系统重新定义为分布式微分方程求解器，超越传统脉冲计算范式
+- **技术价值**：A 级（神经形态计算新范式，系统性理论分析 + 硬件验证，填补连续模型加速空白，耶鲁大学等权威机构）
 
 
-## 🔍 观察项 / 候选材料（不计入 74 篇）
+
+## 🔍 观察项 / 候选材料（不计入 75 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

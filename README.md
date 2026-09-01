@@ -126,6 +126,9 @@ ai_application_research/
 | Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量 | 学术论文 | 2026-06-10 | [works/arxiv-2606-12638-translation.md](works/arxiv-2606-12638-translation.md) |
 | OpenAI 让模型自我优化，GPT-5.6 价格降低 80% | 技术博客 | 2026-07-31 | [works/openai-gpt56-recursive-self-improvement-translation.md](works/openai-gpt56-recursive-self-improvement-translation.md) |
 | 利用封装内光学和高带宽内存扩展路由器 | 学术论文 | 2026-02-11 | [works/arxiv-2602-10505-translation.md](works/arxiv-2602-10505-translation.md) |
+| 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
+| 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
+| 神经形态架构作为计算神经科学的数值求解器 | 学术论文 | 2026-08-28 | [works/neuromorphic-architectures-numerical-solvers-translation.md](works/neuromorphic-architectures-numerical-solvers-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
