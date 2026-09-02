@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（82 篇）
+### 翻译作品（83 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| GRKV：面向长上下文大语言模型的无训练全局回归 KV 缓存压缩 | 学术论文 | 2026-05-29 | [works/arxiv-2605-31105-translation.md](works/arxiv-2605-31105-translation.md) |
 | 如何为 AI 推理精准规划 GPU 容量并优化 TCO | 技术博客 | 2026-09-01 | [works/nvidia-gpu-sizing-inference-tco-translation.md](works/nvidia-gpu-sizing-inference-tco-translation.md) |
 | Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30932-translation.md](works/arxiv-2608-30932-translation.md) |
 | 光子时域处理器中的人工智能 | 学术论文 | 2026-08-29 | [works/arxiv-2608-29469-translation.md](works/arxiv-2608-29469-translation.md) |
