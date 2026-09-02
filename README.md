@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（77 篇）
+### 翻译作品（80 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 光子时域处理器中的人工智能 | 学术论文 | 2026-08-29 | [works/arxiv-2608-29469-translation.md](works/arxiv-2608-29469-translation.md) |
 | 为 AI 时代设计下一代异步分布式 GPU 架构 | 学术论文 | 2026-08-23 | [works/arxiv-2608-22602-translation.md](works/arxiv-2608-22602-translation.md) |
 | 面向大语言模型的 AI 硬件加速器：架构与内存墙 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28048-translation.md](works/arxiv-2608-28048-translation.md) |
 | 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
