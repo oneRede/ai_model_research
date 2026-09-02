@@ -914,6 +914,22 @@
 ---
 
 ### 49. FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理
+- **原标题**：FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
+- **作者**：Xinyu Wang, Yalong Xue, Xiaotian Sun, Xiaoyu Zhang, Xinjiang Zhang, Chunmeng Dou, Xueqi Li, Xiaoming Chen（中科院计算所）
+- **日期**：2026-07-11
+- **类型**：学术论文
+- **来源**：arXiv:2607.10186 [cs.AR]
+- **译文**：[works/arxiv-2607-10186-translation.md](../works/arxiv-2607-10186-translation.md)
+- **原文**：https://arxiv.org/abs/2607.10186
+- **核心创新**：
+  - 高带宽闪存（HBF）集成方案：将 HBF 与 HBM 混合集成到 GPU，突破 LLM 推理的内存容量瓶颈
+  - 硬件-软件协同设计：架构层（分布式 SRAM 缓存隐藏 4μs 访问延迟）+ 数据布局层（权重按访问顺序重排、KV 缓存动态 Scatter-Gather）+ 系统层（HBF 感知存储管理 + 编程模型）
+  - 权重布局优化：按执行顺序重排权重，减少平面负载不均衡（L_max/L̄ 从 1.5 降至接近 1）
+  - KV 缓存布局：token 主序布局 + 动态 Scatter-Gather 机制，平衡平面负载并避免存储体冲突
+  - HBF 技术可行性：6 个 HBF 堆栈集成，SLC 闪存耐久性足够支持 LLM 推理工作负载（55TB/天 vs 27TB/天需求）
+  - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
+- **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
+
 
 ### 50. FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速
 - **原标题**：FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
@@ -934,21 +950,6 @@
   - 硬件成本可控：HBF die 面积增加 3.1%，base die 增加 3.9mm²（7nm 工艺）
   - 可靠性保证：幻影平面刷新使设备寿命在 10⁵ P/E cycles 下达 29 天（连续解码）至 0.8 年（10⁶ cycles）
 - **技术价值**：S 级（首个工作负载驱动的 HBF 推理系统，解决超大 LLM 单 GPU 部署难题，幻影平面刷新为闪存可靠性管理提供新范式，完整的问题识别-机制设计-实验验证闭环，HBF 商业化前夜的关键技术参考）
-- **原标题**：FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
-- **作者**：Xinyu Wang, Yalong Xue, Xiaotian Sun, Xiaoyu Zhang, Xinjiang Zhang, Chunmeng Dou, Xueqi Li, Xiaoming Chen（中科院计算所）
-- **日期**：2026-07-11
-- **类型**：学术论文
-- **来源**：arXiv:2607.10186 [cs.AR]
-- **译文**：[works/arxiv-2607-10186-translation.md](../works/arxiv-2607-10186-translation.md)
-- **原文**：https://arxiv.org/abs/2607.10186
-- **核心创新**：
-  - 高带宽闪存（HBF）集成方案：将 HBF 与 HBM 混合集成到 GPU，突破 LLM 推理的内存容量瓶颈
-  - 硬件-软件协同设计：架构层（分布式 SRAM 缓存隐藏 4μs 访问延迟）+ 数据布局层（权重按访问顺序重排、KV 缓存动态 Scatter-Gather）+ 系统层（HBF 感知存储管理 + 编程模型）
-  - 权重布局优化：按执行顺序重排权重，减少平面负载不均衡（L_max/L̄ 从 1.5 降至接近 1）
-  - KV 缓存布局：token 主序布局 + 动态 Scatter-Gather 机制，平衡平面负载并避免存储体冲突
-  - HBF 技术可行性：6 个 HBF 堆栈集成，SLC 闪存耐久性足够支持 LLM 推理工作负载（55TB/天 vs 27TB/天需求）
-  - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
-- **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
 
 ### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
