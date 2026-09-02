@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：81 篇文章**。最近一次同步：2026-09-02。
+> **当前规模：82 篇文章**。最近一次同步：2026-09-02。
 ---
 
 ## 📚 文章索引
@@ -1519,8 +1519,26 @@
   - 多 LLM 后端支持：DeepSeek-V4-Pro（最具成本效益）、Gemini-3.1-Pro（最佳搜索质量）、GPT-5.5、Claude-Opus-4.8
 - **技术价值**：A 级（将 LLM 多智能体应用于硬件设计空间探索，填补架构级组合优化空白，报告驱动方法相比黑盒优化有本质提升，实验充分，代码开源）
 
+### 82. 如何为 AI 推理精准规划 GPU 容量并优化 TCO
+- **原标题**：How to Size GPUs for AI Inference and TCO Without Overspending
+- **作者**：Elizabeth Goodman
+- **日期**：2026-09-01
+- **类型**：技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-gpu-sizing-inference-tco-translation.md](../works/nvidia-gpu-sizing-inference-tco-translation.md)
+- **原文**：https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending/
+- **核心创新**：
+  - 系统化容量规划框架：从用例分析到 GPU 选型的 8 个关键维度（模型选择、DAU、并发量、ISL/OSL、缓存命中率、延迟指标、请求量、合同期限）
+  - 核心与弹性（Core-and-Flex）模型：本地/预留容量作为基线 + 云端弹性处理激增，平衡资本支出（capex）和运营支出（opex）
+  - 4 个垂直行业场景案例：金融服务（客户经理 Copilot）、生命科学（药物发现 AI Agent）、媒体营销（实时内容生成）、技术咨询（大规模翻译平台），每个场景包含 TTFT、并发、精度、模型类型、显存配置的完整建议
+  - 模型优化技术实践：量化（PTQ 实现 43.5% 显存减少，FP16→FP8）、剪枝（深度 vs 宽度剪枝对比，30% 速度提升）、知识蒸馏（Qwen3-8B→6B）
+  - NVIDIA ModelOpt 和 NeMo 代码示例：可执行的 Python 量化代码和 Bash 剪枝蒸馏脚本
+  - Right-sizing 原则：容量过剩导致利用率下降和成本上升，容量不足限制吞吐量和延迟，精准匹配工作负载需求
+  - TCO 优化杠杆：量化（无需重训，快速见效）→ 剪枝（移除冗余组件）→ 蒸馏（大模型能力迁移到小模型）
+- **技术价值**：A 级（系统化的 GPU 推理容量规划与 TCO 优化方法论，填补推理基础设施规划实践指南空白，结合完整决策框架、垂直场景案例和可执行代码，补充仓库在成本优化和容量规划视角的认知空白）
 
-## 🔍 观察项 / 候选材料（不计入 81 篇）
+
+## 🔍 观察项 / 候选材料（不计入 82 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

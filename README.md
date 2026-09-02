@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（81 篇）
+### 翻译作品（82 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 如何为 AI 推理精准规划 GPU 容量并优化 TCO | 技术博客 | 2026-09-01 | [works/nvidia-gpu-sizing-inference-tco-translation.md](works/nvidia-gpu-sizing-inference-tco-translation.md) |
 | Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30932-translation.md](works/arxiv-2608-30932-translation.md) |
 | 光子时域处理器中的人工智能 | 学术论文 | 2026-08-29 | [works/arxiv-2608-29469-translation.md](works/arxiv-2608-29469-translation.md) |
 | 为 AI 时代设计下一代异步分布式 GPU 架构 | 学术论文 | 2026-08-23 | [works/arxiv-2608-22602-translation.md](works/arxiv-2608-22602-translation.md) |
@@ -130,10 +131,8 @@ ai_application_research/
 | OpenAI 让模型自我优化，GPT-5.6 价格降低 80% | 技术博客 | 2026-07-31 | [works/openai-gpt56-recursive-self-improvement-translation.md](works/openai-gpt56-recursive-self-improvement-translation.md) |
 | 利用封装内光学和高带宽内存扩展路由器 | 学术论文 | 2026-02-11 | [works/arxiv-2602-10505-translation.md](works/arxiv-2602-10505-translation.md) |
 | 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
-| 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
 | 神经形态架构作为计算神经科学的数值求解器 | 学术论文 | 2026-08-28 | [works/neuromorphic-architectures-numerical-solvers-translation.md](works/neuromorphic-architectures-numerical-solvers-translation.md) |
 | 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28097-translation.md](works/arxiv-2608-28097-translation.md) |
-| Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30932-translation.md](works/arxiv-2608-30932-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
