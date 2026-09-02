@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：77 篇文章**。最近一次同步：2026-09-01。
+> **当前规模：78 篇文章**。最近一次同步：2026-09-02。
 ---
 
 ## 📚 文章索引
@@ -951,43 +951,6 @@
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
 
-### 60. OSWorld-Human：计算机使用代理效率基准测试
-- **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
-- **作者**：Reyna Abhyankar, Qi Qi, Yiying Zhang
-- **日期**：2026-05-18
-- **类型**：学术论文
-- **来源**：arXiv:2506.16042v2
-- **译文**：[works/osworld-human-translation.md](../works/osworld-human-translation.md)
-- **原文**：https://arxiv.org/abs/2506.16042
-- **核心创新**：
-  - 首次系统研究：对计算机使用代理（CUA）的时序性能进行首次系统性分析，发现LLM调用（规划/判断/反思）占总延迟的75-96%
-  - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
-  - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
-  - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
-- **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
-
-## 🔍 观察项 / 候选材料（不计入 77 篇）
-
-### Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
-- **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
-- **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
-- **日期**：2025-04-06
-- **类型**：学术论文
-- **来源**：arXiv:2504.04453 [q-bio.BM]
-- **译文**：[works/arxiv-2504-04453-translation.md](../works/arxiv-2504-04453-translation.md)
-- **原文**：https://arxiv.org/abs/2504.04453
-- **核心创新**：
-  - 首个将 LLaMA decoder-only 架构成功迁移到蛋白质语言建模的工作
-  - 支持最长 8,192 个氨基酸序列（远超现有 pLM 的 ~1,024 限制），通过渐进式持续预训练（1K→2K→4K→8K tokens）
-  - 参数规模：500M（Base）和 1.1B（Large），在 Cerebras CS-2（850,000 AI 核心）上训练
-  - 仅基于序列的蛋白质结合剂生成：无需 3D 结构或结合位点信息，实现高亲和力结合剂设计
-  - PEER benchmark 14 项任务展示 SOTA 性能（β-内酰胺酶活性预测 0.876 斯皮尔曼相关系数）
-  - 多模态扩展：结合 Gene42 基因组嵌入，生成 DNA 序列特异性结合蛋白
-  - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
-  - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
-- **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
-
-
 ### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
 - **原标题**：TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting
 - **作者**：Ruijie Gao, Haoran Jin, Jirong Yang, Nathaniel Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
@@ -1143,7 +1106,42 @@
   - 解决相关噪声机制的系统挑战：DP-FTRL 和 Matrix Mechanism 的噪声历史达数十到数百 GB，超出 GPU 内存容量
 - **技术价值**：A 级（填补差分隐私训练系统优化空白，OSDI 2026 系统顶会，完整的性能特征分析-系统设计-真实硬件实现闭环，为隐私保护 AI 的实际部署提供关键系统支持）
 
-### 61. BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架
+### 60. Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
+- **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
+- **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
+- **日期**：2025-04-06
+- **类型**：学术论文
+- **来源**：arXiv:2504.04453 [q-bio.BM]
+- **译文**：[works/arxiv-2504-04453-translation.md](../works/arxiv-2504-04453-translation.md)
+- **原文**：https://arxiv.org/abs/2504.04453
+- **核心创新**：
+  - 首个将 LLaMA decoder-only 架构成功迁移到蛋白质语言建模的工作
+  - 支持最长 8,192 个氨基酸序列（远超现有 pLM 的 ~1,024 限制），通过渐进式持续预训练（1K→2K→4K→8K tokens）
+  - 参数规模：500M（Base）和 1.1B（Large），在 Cerebras CS-2（850,000 AI 核心）上训练
+  - 仅基于序列的蛋白质结合剂生成：无需 3D 结构或结合位点信息，实现高亲和力结合剂设计
+  - PEER benchmark 14 项任务展示 SOTA 性能（β-内酰胺酶活性预测 0.876 斯皮尔曼相关系数）
+  - 多模态扩展：结合 Gene42 基因组嵌入，生成 DNA 序列特异性结合蛋白
+  - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
+  - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
+- **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
+
+
+### 61. OSWorld-Human：计算机使用代理效率基准测试
+- **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
+- **作者**：Reyna Abhyankar, Qi Qi, Yiying Zhang
+- **日期**：2026-05-18
+- **类型**：学术论文
+- **来源**：arXiv:2506.16042v2
+- **译文**：[works/osworld-human-translation.md](../works/osworld-human-translation.md)
+- **原文**：https://arxiv.org/abs/2506.16042
+- **核心创新**：
+  - 首次系统研究：对计算机使用代理（CUA）的时序性能进行首次系统性分析，发现LLM调用（规划/判断/反思）占总延迟的75-96%
+  - OSWorld-Human基准：手工标注369个任务的最优人类轨迹，提供动作分组策略（单步vs分组）
+  - WES评估指标：加权效率分数，综合考虑成功率与步数效率，惩罚低效的失败轨迹
+  - 关键发现：最佳代理（Agent S2 w/ Gemini 2.5）仍需2.7-4.3倍于人类的步数，23%失败源于视觉定位错误
+- **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
+
+### 62. BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架
 - **原标题**：BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models
 - **作者**：Zhengyang Wang, Ziyue Liu, Ruijie Zhang, Avinash Maurya, Paul Hovland, Bogdan Nicolae, Franck Cappello, Zheng Zhang
 - **日期**：2025-12-13
@@ -1161,7 +1159,7 @@
   - 完整分析：理论量化通信量和算术强度，揭示朴素 TP 在瓶颈架构下的扩展瓶颈
 - **技术价值**：A 级（首个针对低秩预训练优化张量并行的工作，系统-算法协同设计，填补低秩 LLM 训练可扩展性空白，开源实现）
 
-### 62. SONAR：去中心化学习中的拓扑与协作基准测试
+### 63. SONAR：去中心化学习中的拓扑与协作基准测试
 - **原标题**：SONAR: Benchmarking Topology and Collaboration in Decentralized Learning
 - **作者**：Joyce Yuan, Yichuan Shi, Abhishek Singh, Rishi Sharma, Ramesh Raskar, Jonas Blanc, Martin Jaggi（MIT Media Lab, Microsoft Research, EPFL）
 - **日期**：2026
@@ -1178,7 +1176,7 @@
   - 实践指导：五项设计建议，代码与基准测试开源
 - **技术价值**：A 级（去中心化学习拓扑研究的重要突破，MLSys 2026 系统顶会，填补拓扑评测框架空白）
 
-### 63. CAKE：基于层级偏好的级联自适应KV缓存淘汰
+### 64. CAKE：基于层级偏好的级联自适应KV缓存淘汰
 - **原标题**：CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences
 - **作者**：Ziran Qin, Yuchen Cao, Mingbao Lin, Wen Hu, Shixuan Fan, Ke Cheng, Weiyao Lin, Jianguo Li（上海交通大学，蚂蚁集团）
 - **日期**：2025-03-16（初次提交），2025-12-24（v2更新）
@@ -1198,7 +1196,7 @@
   - 方法通用性：与现有KV淘汰方法（StreamingLLM, H2O等）和量化技术兼容
 - **技术价值**：A 级（LLM推理优化的重要突破，首次从注意力动态双维度优化KV缓存分配，理论严谨（数学证明），实验全面，代码开源）
 
-### 64. FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎
+### 65. FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎
 - **原标题**：FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving
 - **作者**：Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, Stephanie Wang, Tianqi Chen, Baris Kasikci, Vinod Grover, Arvind Krishnamurthy, Luis Ceze
 - **日期**：2025-01-02（初次提交），2025-04-21（v2更新）
@@ -1220,7 +1218,7 @@
   - 主流框架集成：已集成到 vLLM、SGLang、MLC-Engine 等生产级 LLM 服务系统
 - **技术价值**：A 级（MLSys 2025 论文，LLM 推理服务注意力优化的系统性解决方案，从 GPU 架构到系统集成的完整技术栈，已在工业界大规模部署）
 
-### 65. 支持 100 波长复用的并行光计算
+### 66. 支持 100 波长复用的并行光计算
 - **原标题**：Parallel optical computing capable of 100-wavelength multiplexing
 - **作者**：Xiao Yu, Ziqi Wei, Fangyuan Sha, Xinyu Wang, Yanqi Chu, Zhen Wang, Xilin Han, Hongwei Wang, Shulan Yi, Yuhu Cheng, Guangwei Hu, Peng Xie
 - **日期**：2025
@@ -1238,7 +1236,7 @@
   - 向量-矩阵乘法与矩阵-矩阵乘法：支持波长编码输入矩阵，并行光电探测，适用于神经网络线性层
 - **技术价值**：A 级（光计算领域重要突破，首次实现 100 波长并行光信息处理，填补 AI 硬件基础设施技术空白，系统完整从光源到计算核心到误差校正）
 
-### 66. 光子学迫使芯粒架构重新思考
+### 67. 光子学迫使芯粒架构重新思考
 - **原标题**：Photonics Forces A Chiplet Rethink
 - **作者**：Ann Mutschler
 - **日期**：2026-08-31
@@ -1256,7 +1254,7 @@
   - 架构设计建议：从流量模式而非技术入手，UCIe 电光边界标准化，验证与热预算前置到架构阶段
 - **技术价值**：A 级（光子芯粒系统级分析，涵盖 TSMC、Intel、Cadence、Siemens、Arteris 等主流厂商，填补光子集成协同设计技术空白）
 
-### 67. 利用原子-腔相互作用提供全光学非线性的量子光学神经网络
+### 68. 利用原子-腔相互作用提供全光学非线性的量子光学神经网络
 - **原标题**：Quantum optical neural networks using atom-cavity interactions to provide all-optical nonlinearity
 - **作者**：Chuanzhou Zhu, Tianyu Wang, Peter L. McMahon, Daniel Soh
 - **日期**：2026-07-30
@@ -1274,7 +1272,7 @@
   - 应用验证：MNIST 手写数字识别（>98% 准确率）、SAT-6 卫星图像分类（>97% 准确率，卷积架构）
 - **技术价值**：A 级（量子光学神经网络架构创新，填补原子-腔系统 + 神经网络交叉领域技术空白，已发表同行评审期刊）
 
-### 68. 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角
+### 69. 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角
 - **原标题**：Beyond Peak TOPS/W: A System-Level Perspective on Hybrid Digital, Analogue and Neuromorphic Computing
 - **作者**：Eiman Kanjo, Varuna De Silva
 - **日期**：2026-08-04
@@ -1290,7 +1288,7 @@
   - 混合计算准则：工作负载兼容性、足够复用、可接受精度、端到端系统优势
 - **技术价值**：S 级（硬件基础设施系统级评估框架，批判性分析评估方法论，填补仓库架构视角空白）
 
-### 69. 多 GPU LLM 推理中 CPU 引发的性能下降特性分析
+### 70. 多 GPU LLM 推理中 CPU 引发的性能下降特性分析
 - **原标题**：Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference
 - **作者**：Euijun Chung, Yuxiao Jia, Aaron Jezghani, Hyesoon Kim
 - **日期**：2026-08-27（v3）
@@ -1308,7 +1306,7 @@
   - 缓解策略：增加 CPU 配置、CUDA Graphs（内核启动开销从 50ms 降至 5ms）、进程级分离、分词卸载（Rust 分词器快 4 倍）
 - **技术价值**：A 级（IISWC 2026 会议录用，系统性能分析，填补多 GPU 推理中 CPU-GPU 协同优化空白，对智能体服务架构有直接指导价值）
 
-### 70. Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量
+### 71. Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量
 - **原标题**：Eidola: Modeling Multi-GPU Network Communication Traffic in Distributed AI Workloads
 - **作者**：Ranganath Selagamsetty, Matthew Poremba, Bradford Beckmann, Joshua San Miguel, Mikko Lipasti（威斯康星大学麦迪逊分校、AMD 研究院）
 - **日期**：2026-06-10
@@ -1328,7 +1326,7 @@
   - 基于 AMD CDNA GPU（MI100/MI200/MI300）和 xGMI 互连建模
 - **技术价值**：A 级（填补多 GPU 周期级模拟工具空白，时间戳重放新范式，可扩展至数百 GPU，对分布式训练基础设施研究有重要价值）
 
-### 71. OpenAI 让模型自我优化，GPT-5.6 价格降低 80%
+### 72. OpenAI 让模型自我优化，GPT-5.6 价格降低 80%
 - **原标题**：OpenAI Cut GPT-5.6 Prices 80% by Having the Model Optimize Itself
 - **作者**：Luis Chavez-Mattos（产品总监）
 - **日期**：2026-07-31
@@ -1346,7 +1344,7 @@
   - 竞争格局影响：领先实验室可形成"训练旗舰模型 → 自优化压缩 → 产生收入 → 再投资"的正反馈循环
 - **技术价值**：A 级（AI 模型参与自身基础设施优化的实际案例，展示工作中的自我改进循环，对行业竞争格局有重要启示）
 
-### 72. 利用封装内光学和高带宽内存扩展路由器
+### 73. 利用封装内光学和高带宽内存扩展路由器
 - **原标题**：Scaling Routers with In-Package Optics and High-Bandwidth Memories
 - **作者**：Isaac Keslassy, Ilay Yavlovich, Jose Yallouz, Tzu-Chien Hsueh, Yeshaiahu Fainman, Bill Lin（Technion, UC Berkeley, UC San Diego）
 - **日期**：2026-02-11
@@ -1366,7 +1364,7 @@
 
 ---
 
-### 73. 大语言模型推理硬件的挑战与研究方向
+### 74. 大语言模型推理硬件的挑战与研究方向
 - **原标题**：Challenges and Research Directions for Large Language Model Inference Hardware
 - **作者**：Xiaoyu Ma, David Patterson（Google）
 - **日期**：2026-01-08
@@ -1387,7 +1385,7 @@
   - 数据中心与移动设备场景对比：HBM 不适用移动端，LPDDR + UFS 组合
 - **技术价值**：S 级（图灵奖得主 David Patterson 领衔，LLM 推理硬件体系结构权威分析，为未来 5-10 年研究方向定调）
 
-### 74. 基于直接检测的短距离光互连性能优化
+### 75. 基于直接检测的短距离光互连性能优化
 - **原标题**：Performance Optimization of Short Reach Optical Interconnects based on Direct Detection
 - **作者**：Luca Potì, Stella Civelli, Marco Secondini, Li Zhang, Dario Cellini, Asfand Nizamani, Ramin Solaimani, Lorenzo De Marinis, Mareli Rodigheri, Pantea Nadimi Goki, Muhammad A. Naz, Giampiero Contestabile, Enrico Forestieri, Fabio Cavaliere
 - **日期**：2026-08-28
@@ -1406,7 +1404,7 @@
   - 针对 AI 数据中心：支持每通道 400+ Gb/s 互连，满足大规模 AI 基础设施需求
 - **技术价值**：A 级（光互连优化统一框架，机器学习在硬件优化中的系统应用，理论+实验完整，工程实用性强）
 
-### 75. 神经形态架构作为计算神经科学的数值求解器
+### 76. 神经形态架构作为计算神经科学的数值求解器
 - **原标题**：Neuromorphic architectures as numerical solvers for computational neuroscience
 - **作者**：Jakob Jordan, Ole Richter, Congyang Li, Mihai A. Petrovici, Rajit Manohar
 - **日期**：2026-08-28
@@ -1424,7 +1422,7 @@
   - 分布式 ODE 求解器视角：将神经形态系统重新定义为分布式微分方程求解器，超越传统脉冲计算范式
 - **技术价值**：A 级（神经形态计算新范式，系统性理论分析 + 硬件验证，填补连续模型加速空白，耶鲁大学等权威机构）
 
-### 76. 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试
+### 77. 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试
 - **原标题**：Great Expectations: Benchmarking the Real-World Performance of RVV 1.0 in HPC
 - **作者**：Stepan Nassyr, Prateek Chawla, Daniel Seibel, Jayesh Badwaik, Kaveh Haghighi Mood, Andreas Herten（于利希超级计算中心）
 - **日期**：2026-08-28
@@ -1443,7 +1441,7 @@
   - RISC-V vs ARM 差距：Grace 绝对性能领先，但 X100/A100 效率具有竞争力，显示微架构优势与扩展潜力
 - **技术价值**：A 级（填补 RISC-V HPC 硬件评测空白，首次商用 RVV 1.0 芯片系统性能分析，揭示关键微架构瓶颈，为 RISC-V 生态发展提供基准数据）
 
-### 77. 为 AI 时代设计下一代异步分布式 GPU 架构
+### 78. 为 AI 时代设计下一代异步分布式 GPU 架构
 - **原标题**：Architecting the Next Generation of Asynchronous, Distributed GPUs for the AI Era
 - **作者**：Junrui Pan, Weili An, Cesar Avalos Baddouh, Ni Kang, Christin David Bose, Aaron Barnes, Ahmad Alawneh, Fangjia Shen, Yechen Liu, Anusuya Nallathambi, Atthin Chandrashekar, Timothy G. Rogers（普渡大学）
 - **日期**：2026-08-23
@@ -1462,7 +1460,7 @@
 - **技术价值**：S 级（首个支持当代 AI 工作负载的周期级 GPU 仿真器，系统性量化异步开销、chiplet NUMA 和多 GPU 瓶颈，为未来 GPU 架构设计提供不可替代的工具和洞察，填补仓库 GPU 微架构仿真空白）
 
 
-## 🔍 观察项 / 候选材料（不计入 77 篇）
+## 🔍 观察项 / 候选材料（不计入 78 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
