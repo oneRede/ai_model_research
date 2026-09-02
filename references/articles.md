@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：80 篇文章**。最近一次同步：2026-09-02。
+> **当前规模：81 篇文章**。最近一次同步：2026-09-02。
 ---
 
 ## 📚 文章索引
@@ -1497,8 +1497,29 @@
   - 空时对偶性应用：时域掩模、色散传播、薄膜铌酸锂（TFLN）调制器
 - **技术价值**：A 级（光子计算架构重要创新，首次系统性实现时域光学神经网络，展示从张量处理到生成任务的完整能力，为光子 AI 加速器提供新范式）
 
+### 81. Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索
+- **原标题**：Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators
+- **作者**：Boyu Li, Zongwei Zhu, Qianyue Cao, Xi Li, Xuehai Zhou
+- **日期**：2026-08-31
+- **类型**：学术论文
+- **来源**：arXiv:2608.30932 [cs.AR]
+- **译文**：[works/arxiv-2608-30932-translation.md](../works/arxiv-2608-30932-translation.md)
+- **原文**：https://arxiv.org/abs/2608.30932
+- **代码**：https://anonymous.4open.science/r/Beacon-42BC/
+- **核心创新**：
+  - 报告驱动的 LLM 智能体范式：利用模拟器生成的详细报告（执行时间线、资源利用率、内存访问、通信行为）显式识别瓶颈和根因，而非仅依赖最终标量指标
+  - 层次化智能体协作：模型级瓶颈定位（Localization Agent）→ 层级根因诊断（Diagnosis Agent）→ 架构级候选生成（Generation Agent）
+  - 分析工具箱（Analysis Toolbox）：四类工具（搜索上下文、全局分析、层级分析、硬件分析）提供结构化证据访问，避免直接解析原始报告
+  - RAG 记忆：瓶颈状态描述（BSD）+ 硬件状态双通道检索，积累历史搜索经验指导解决方案生成
+  - ReAct 风格交互：智能体在推理与工具调用间交替，每步决策可追溯到显式硬件证据
+  - 评估器适配器：统一抽象层隔离底层评估器，支持硬件候选归一化和报告标准化
+  - 性能突破：在相同有限迭代预算下（100 次评估），相比随机搜索、贝叶斯优化和强化学习，将复合延迟-能耗-成本目标降低 25.1%–93.5%
+  - 三个计算规模验证：64 TOPS（GPT3-7B）、512 TOPS（GPT3-13B）、2048 TOPS（LLaMA3-70B）
+  - 多 LLM 后端支持：DeepSeek-V4-Pro（最具成本效益）、Gemini-3.1-Pro（最佳搜索质量）、GPT-5.5、Claude-Opus-4.8
+- **技术价值**：A 级（将 LLM 多智能体应用于硬件设计空间探索，填补架构级组合优化空白，报告驱动方法相比黑盒优化有本质提升，实验充分，代码开源）
 
-## 🔍 观察项 / 候选材料（不计入 80 篇）
+
+## 🔍 观察项 / 候选材料（不计入 81 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
