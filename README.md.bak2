@@ -1,0 +1,172 @@
+# AI 大模型进展追踪
+
+> 追踪和收录全球 AI 大模型的最新技术进展，聚焦模型、算法、数据、硬件层面的创新与突破。
+
+## 前言
+
+这是一个不断生长的学习项目。利用智能体（agent）实现 AI 大模型领域技术进展的自动化收录与整理。
+
+## 收录范围
+
+**聚焦 AI 大模型的技术进展与能力边界**，包括但不限于：
+
+- **新模型发布**：GPT、Claude、Gemini、LLaMA 等主流模型的版本更新与能力演进
+- **架构创新**：Transformer 变体、MoE（混合专家）、状态空间模型、新注意力机制
+- **训练技术**：预训练方法、持续学习、长上下文扩展、多模态融合训练
+- **对齐与安全**：RLHF、Constitutional AI、Red Teaming、数据合成、安全护栏
+- **评测基准**：新的评测方法、基准数据集、能力测试框架（推理、规划、工具使用等）
+- **模型能力研究**：涌现能力、泛化性、鲁棒性、可解释性、上下文学习
+- **推理优化**：量化、剪枝、蒸馏、KV-cache 优化、投机解码
+- **硬件与基础设施**：训练集群架构、GPU/TPU 优化、分布式训练、推理加速
+- **数据工程**：高质量数据集构建、数据清洗、合成数据生成、数据配比策略
+
+**不收录**：纯应用案例（除非展示模型新能力）、开发工具与框架（LangChain、LlamaIndex 等）、商业分析与市场报告。
+
+## 核心概念
+
+1. 基于 agent 的搜索、爬取网页能力以及搜索 API，从给定的信源获取 AI 应用相关的信息
+2. agent 对获取的文章进行翻译
+3. agent 判断文章价值并判断处理方式
+4. agent 确保整个项目的健康长久运行
+
+## 📂 仓库结构
+
+```
+ai_application_research/
+├── README.md              ← 你在这里
+├── AGENTS.md              ← 仓库导航入口（给智能体看的）
+├── thinking/              # Phase 2：独立思考与质疑
+├── feedback/              # Phase 4：踩坑与迭代心得
+├── works/                 # Phase 5：可展示的作品
+├── prompts/               # 验证有效的提示词积累
+└── references/            # 外部资源索引
+```
+
+每个子目录都有自己的 `AGENTS.md`，说明该目录的用途和写作约定。这本身就是原文「渐进式披露」的实践。
+
+## 📚 收录内容
+
+### 翻译作品（82 篇）
+
+| 标题 | 类型 | 发布日期 | 译文 |
+|------|------|---------|------|
+| 如何为 AI 推理精准规划 GPU 容量并优化 TCO | 技术博客 | 2026-09-01 | [works/nvidia-gpu-sizing-inference-tco-translation.md](works/nvidia-gpu-sizing-inference-tco-translation.md) |
+| Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30932-translation.md](works/arxiv-2608-30932-translation.md) |
+| 光子时域处理器中的人工智能 | 学术论文 | 2026-08-29 | [works/arxiv-2608-29469-translation.md](works/arxiv-2608-29469-translation.md) |
+| 为 AI 时代设计下一代异步分布式 GPU 架构 | 学术论文 | 2026-08-23 | [works/arxiv-2608-22602-translation.md](works/arxiv-2608-22602-translation.md) |
+| 面向大语言模型的 AI 硬件加速器：架构与内存墙 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28048-translation.md](works/arxiv-2608-28048-translation.md) |
+| 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
+| 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
+| Kimi K3：开放前沿智能 | 技术报告 | 2026-07-27 | [works/kimi-k3-open-frontier-intelligence.md](works/kimi-k3-open-frontier-intelligence.md) |
+| 在 NVIDIA GB300 NVL72 上创造 MoE 预训练世界记录 | 技术博客 | 2026-07-21 | [works/nvidia-gb300-moe-training-world-record.md](works/nvidia-gb300-moe-training-world-record.md) |
+| OlmoEarth 平台：行星级地理空间推理 | 技术博客 | 2026-07-28 | [works/olmoearth-infrastructure-translation.md](works/olmoearth-infrastructure-translation.md) |
+| CoSA：通过代理-内核协同设计的稀疏注意力加速长上下文推理 | 学术论文 | 2026-07-28 | [works/cosa-sparse-attention-translation.md](works/cosa-sparse-attention-translation.md) |
+| ForgetBench: 大语言模型长期参数记忆遗忘动态基准 | 学术论文 | 2026-07-29 | [works/forgetbench-translation.md](works/forgetbench-translation.md) |
+| 语言模型中的全局工作空间 | 研究报告 | 2026 年 | [works/global-workspace-translation.md](works/global-workspace-translation.md) |
+| SVR：通过联合判定-置信度强化学习实现自适应测试时计算的自我验证精炼 | 学术论文 | 2026-07-30 | [works/svr-self-verifying-refinement-translation.md](works/svr-self-verifying-refinement-translation.md) |
+| LATCH：扩散语言模型的候选感知解码 | 学术论文 | 2026-07-30 | [works/latch-diffusion-acceleration-translation.md](works/latch-diffusion-acceleration-translation.md) |
+| 从专家归约到行为分歧：追踪稀疏 MoE 推理中的数值状态 | 学术论文 | 2026-07-30 | [works/sparse-moe-numerical-state-translation.md](works/sparse-moe-numerical-state-translation.md) |
+| 虚拟宽度网络 | 学术论文 | 2025-11-17 | [works/virtual-width-networks-translation.md](works/virtual-width-networks-translation.md) |
+| GFlowRL：将分布匹配强化学习扩展到大语言模型 | 学术论文 | 2026-07-27 | [works/gflowrl-scaling-distribution-matching-llm-post-training.md](works/gflowrl-scaling-distribution-matching-llm-post-training.md) |
+| AURORA-LM：面向连续潜在扩散语言建模的自编码统一表示 | 学术论文 | 2026-08-03 | [works/aurora-lm-continuous-latent-diffusion-translation.md](works/aurora-lm-continuous-latent-diffusion-translation.md) |
+| MA-LoT：基于多智能体 Lean 的长链式思考推理增强形式化定理证明 | 学术论文 | 2025-03 | [works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md](works/ma-lot-multi-agent-lean-long-cot-theorem-proving-translation.md) |
+| Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族 | 学术论文 | 2025-04-06 | [works/arxiv-2504-04453-translation.md](works/arxiv-2504-04453-translation.md) |
+| 轻量语言模型的检索增强推理 | 学术论文 | 2025-08-15 | [works/lean-language-model-rag-reasoning-translation.md](works/lean-language-model-rag-reasoning-translation.md) |
+| LLaDA MoE v2：扩展混合专家扩散语言模型 | 学术论文 | 2026-08-04 | [works/llada-moe-v2-scaling-diffusion-language-models-translation.md](works/llada-moe-v2-scaling-diffusion-language-models-translation.md) |
+| 全带宽 Transformer | 学术论文 | 2026-08-09 | [works/arxiv-2608-08888-translation.md](works/arxiv-2608-08888-translation.md) |
+| Transformer 是贝叶斯网络 | 学术论文 | 2026-03-17 | [works/arxiv-2603-17063-translation.md](works/arxiv-2603-17063-translation.md) |
+| 超循环 Transformer | 学术论文 | 2026-04-23 | [works/arxiv-2604-21254-translation.md](works/arxiv-2604-21254-translation.md) |
+| 可变宽度 Transformer | 学术论文 | 2026-06-16 | [works/arxiv-2606-18246-translation.md](works/arxiv-2606-18246-translation.md) |
+| SlimQwen：大规模 MoE 模型预训练中的剪枝与蒸馏探索 | 学术论文 | 2026-05-18 | [works/arxiv-2605-08738-translation.md](works/arxiv-2605-08738-translation.md) |
+| 超越 RLHF：对齐的统一理论框架 | 学术论文 | 2026-05-18 | [works/arxiv-2506-01523-translation.md](works/arxiv-2506-01523-translation.md) |
+| VecInfer：通过离群值抑制向量量化实现高效低比特 KV 缓存的 LLM 推理 | 学术论文 | 2026-07 | [works/acl-2026-1454-translation.md](works/acl-2026-1454-translation.md) |
+| ZeroLock：基于模块化更新解耦的并发内存高效 LLM 训练 | 学术论文 | 2026-08-08 | [works/arxiv-2608-07974-translation.md](works/arxiv-2608-07974-translation.md) |
+| Intern-S2-Preview：科学智能体基础模型 | 技术报告 | 2026-08 | [works/arxiv-2608-13505-translation.md](works/arxiv-2608-13505-translation.md) |
+| LLM 预预训练的不稳定性：并非总是有效——多语言调查研究 | 学术论文 | 2026-08-09 | [works/arxiv-2608-08800-translation.md](works/arxiv-2608-08800-translation.md) |
+| 大规模隐藏解码：大语言模型的潜在计算扩展 | 学术论文 | 2026-07-09 | [works/hidden-decoding-at-scale.md](works/hidden-decoding-at-scale.md) |
+| MoNe：面向高效长上下文推理的模块化神经记忆 | 学术论文 | 2026-08-18 | [works/arxiv-2608-17616-translation.md](works/arxiv-2608-17616-translation.md) |
+| 多智能体 AI 工作流中的 Token 优化与上下文窗口管理 | 学术论文 | 2026-08-17 | [works/arxiv-2608-17188-translation.md](works/arxiv-2608-17188-translation.md) |
+| Data-DPO：用于大模型后训练数据选择的直接偏好优化 | 学术论文 | 2026-08-05 | [works/arxiv-2608-16926-translation.md](works/arxiv-2608-16926-translation.md) |
+| 基于图结构在线难度估计的高效 RLVR 调度 | 学术论文 | 2026-08-18 | [works/arxiv-2608-17941-translation.md](works/arxiv-2608-17941-translation.md) |
+| Abra：扩散图像训练的缩放 | 学术论文 | 2026-08-18 | [works/arxiv-2608-17286-translation.md](works/arxiv-2608-17286-translation.md) |
+| Agentic ESOpt：以最小GPU内存需求微调长视距LLM智能体 | 学术论文 | 2026-08-18 | [works/arxiv-2608-17310-translation.md](works/arxiv-2608-17310-translation.md) |
+| ArmorOCR: 通过观察迁移自蒸馏实现基础化对抗性视觉感知 | 学术论文 | 2026-08-20 | [works/armorocr-translation.md](works/armorocr-translation.md) |
+| AI 推理的经济学：何时「思考」反而拖累性能 | 技术分析 | 2026 年初 | [works/cerebras-economics-ai-reasoning-translation.md](works/cerebras-economics-ai-reasoning-translation.md) |
+| Cerebras 如何构建企业知识库 | 工程实践 | 2026 | [works/cerebras-kb-build-translation.md](works/cerebras-kb-build-translation.md) |
+| 分离式推理：专用硬件如何重塑 AI 推理架构 | 技术博客 | 2026 | [works/cerebras-disaggregated-inference-translation.md](works/cerebras-disaggregated-inference-translation.md) |
+| Sentence Transformers 中的多向量（晚期交互）嵌入模型 | 技术教程 | 2026-08-18 | [works/multi-vector-encoder-translation.md](works/multi-vector-encoder-translation.md) |
+| 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速 | 技术博客 | 2026-08-20 | [works/liquid-ai-lfm25-dspark-translation.md](works/liquid-ai-lfm25-dspark-translation.md) |
+| 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能 | 技术博客 | 2026-08-21 | [works/nvidia-dsx-maxlps-translation.md](works/nvidia-dsx-maxlps-translation.md) |
+| 指挥者与引擎：通往协同设计推理之路 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19762-translation.md](works/arxiv-2509-19762-translation.md) |
+| DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码 | 学术论文 | 2025-05-25 | [works/arxiv-2505-19201-translation.md](works/arxiv-2505-19201-translation.md) |
+| 别偷懒：CompleteP 实现计算高效的深度 Transformer | 学术论文 | 2025-05-02 | [works/arxiv-2505-01618-translation.md](works/arxiv-2505-01618-translation.md) |
+| PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能 | 学术论文 | 2025-10-27 | [works/arxiv-2510-23198-translation.md](works/arxiv-2510-23198-translation.md) |
+| 校准推理：面向动态高效问题求解的解释性验证器 | 学术论文 | 2025-09-24 | [works/arxiv-2509-19681-translation.md](works/arxiv-2509-19681-translation.md) |
+| 量化感知修复：一个超越其全精度原模型的压缩4位模型 | 技术博客 | 2026-08-07 | [works/quantization-aware-healing-translation.md](works/quantization-aware-healing-translation.md) |
+| Maia 200：用于大规模 AI 加速的软件定义数据流系统 | 学术论文 | 2026-08-25 | [works/arxiv-2608-24664-translation.md](works/arxiv-2608-24664-translation.md) |
+| 使用集成光子学的可编程传输中计算 | 学术论文 | 2026-08-21 | [works/arxiv-2608-21536-translation.md](works/arxiv-2608-21536-translation.md) |
+| FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理 | 学术论文 | 2026-07-11 | [works/arxiv-2607-10186-translation.md](works/arxiv-2607-10186-translation.md) |
+| Cerebras CS-4 发布：最快的 AI 加速器再次提速 | 产品发布技术博客 | 2026-08-27 | [works/cerebras-cs4-translation.md](works/cerebras-cs4-translation.md) |
+| FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25062-translation.md](works/arxiv-2608-25062-translation.md) |
+| TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义 | 学术论文 | 2026-04-15 | [works/arxiv-2604-13523-translation.md](works/arxiv-2604-13523-translation.md) |
+| Zomboss：重新思考新兴加速器的智能体内核生成 | 学术论文 | 2026-08-01 | [works/arxiv-2608-00894-translation.md](works/arxiv-2608-00894-translation.md) |
+| 层序反转：重新审视大语言模型中的潜在多跳推理 | 学术论文 | 2026-01-07 | [works/arxiv-2601-03542-translation.md](works/arxiv-2601-03542-translation.md) |
+| 揭秘语言模型的强化学习后训练 | 学术论文 | 2026-08-24 | [works/arxiv-2608-24949-translation.md](works/arxiv-2608-24949-translation.md) |
+| 前缀滑动：实现高效的测试时扩展 | 学术论文 | 2026-08-26 | [works/arxiv-2608-26070-translation.md](works/arxiv-2608-26070-translation.md) |
+| 理解大语言模型推理的能耗扩展：跨上下文长度与注意力架构的研究 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25096-translation.md](works/arxiv-2608-25096-translation.md) |
+| SelfGraphRAG: 用合成问答生成弥合基于图的 RAG 中的监督空白 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25123-translation.md](works/arxiv-2608-25123-translation.md) |
+| 基于MLLM路由的异构集成模型：实现鲁棒的跨数据集图像分类 | 学术论文 | 2026-08-27 | [works/arxiv-2608-13463-translation.md](works/arxiv-2608-13463-translation.md) |
+| Cocoon：基于相关噪声的差分隐私训练系统架构 | 学术论文 | 2026-07 | [works/osdi26-kim-donghwan-translation.md](works/osdi26-kim-donghwan-translation.md) |
+| OSWorld-Human：计算机使用代理效率基准测试 | 学术论文 | 2026-05-18 | [works/osworld-human-translation.md](works/osworld-human-translation.md) |
+| BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架 | 学术论文 | 2025-12-13 | [works/arxiv-2512-12131-translation.md](works/arxiv-2512-12131-translation.md) |
+| SONAR：去中心化学习中的拓扑与协作基准测试 | 学术论文 | 2026 | [works/mlsys-2026-oral-3857-translation.md](works/mlsys-2026-oral-3857-translation.md) |
+| CAKE：基于层级偏好的级联自适应KV缓存淘汰 | 学术论文 | 2025-03-16 | [works/cake-kv-cache-eviction-translation.md](works/cake-kv-cache-eviction-translation.md) |
+| FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎 | 学术论文 | 2025-01-02 | [works/arxiv-2501-01005-translation.md](works/arxiv-2501-01005-translation.md) |
+| 支持 100 波长复用的并行光计算 | 学术论文 | 2025 | [works/parallel-optical-computing-100-wavelength-translation.md](works/parallel-optical-computing-100-wavelength-translation.md) |
+| 光子学迫使芯粒架构重新思考 | 技术报道 | 2026-08-31 | [works/photonics-forces-chiplet-rethink-translation.md](works/photonics-forces-chiplet-rethink-translation.md) |
+| 利用原子-腔相互作用提供全光学非线性的量子光学神经网络 | 学术论文 | 2026-07-30 | [works/arxiv-2511-06167-translation.md](works/arxiv-2511-06167-translation.md) |
+| 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角 | 学术论文 | 2026-08-04 | [works/hybrid-digital-analogue-neuromorphic-computing-translation.md](works/hybrid-digital-analogue-neuromorphic-computing-translation.md) |
+| 多 GPU LLM 推理中 CPU 引发的性能下降特性分析 | 学术论文 | 2026-08-27 | [works/arxiv-2603-22774-translation.md](works/arxiv-2603-22774-translation.md) |
+| Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量 | 学术论文 | 2026-06-10 | [works/arxiv-2606-12638-translation.md](works/arxiv-2606-12638-translation.md) |
+| OpenAI 让模型自我优化，GPT-5.6 价格降低 80% | 技术博客 | 2026-07-31 | [works/openai-gpt56-recursive-self-improvement-translation.md](works/openai-gpt56-recursive-self-improvement-translation.md) |
+| 利用封装内光学和高带宽内存扩展路由器 | 学术论文 | 2026-02-11 | [works/arxiv-2602-10505-translation.md](works/arxiv-2602-10505-translation.md) |
+| 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
+| 基于直接检测的短距离光互连性能优化 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28129-translation.md](works/arxiv-2608-28129-translation.md) |
+| 神经形态架构作为计算神经科学的数值求解器 | 学术论文 | 2026-08-28 | [works/neuromorphic-architectures-numerical-solvers-translation.md](works/neuromorphic-architectures-numerical-solvers-translation.md) |
+| 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28097-translation.md](works/arxiv-2608-28097-translation.md) |
+| Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30932-translation.md](works/arxiv-2608-30932-translation.md) |
+
+完整索引见 [references/articles.md](references/articles.md)
+
+## 🛠️ 开发须知
+
+仓库自带一致性检查脚本 `scripts/check-consistency.sh`，守护数量类漂移，覆盖八层校验：
+
+- **C1** — `references/articles.md` 编号 1..N 连续
+- **C2** — N 与下游 3 处声明同步（README、`prompts/deep-research-tracker.md` 头部、`references/AGENTS.md` 概览）。文件含独立行 `<!-- check-consistency: skip-count -->` 时豁免
+- **C3** — `thinking/`、`feedback/` 的 `*.md` 实际数与 README 中"X 篇"声明一致
+- **C4** — `works/*-translation.md` 文件数 ≡ 翻译计数所有声明（badges、`<details>` 摘要、Phase 5 注释、本文件 Phase 5 快照、READMEs 表格行数）
+- **C5** — `references/articles.md` 末尾"不计入 N 篇"中的 N ≡ C1 权威值
+- **C6** — 翻译流水线本地守卫：`translate/<...>/sources/<slug>/source-full.md` 存在时，对应 `01-analysis.md` 不得再声称"仅摘要页 / 建议补抓全文"。`translate/` 已 gitignore，CI 与干净 clone 自动 SKIP，仅本地有过程稿时触发
+- **C7** — / `thinking/` / `feedback/` 正文不得裸写文库计数（"N 篇文章 / N 篇翻译 / N 大概念"）；历史性提法须带"写作时点 / 当时 / 此前 / 首批 / 首轮 / 截至 / 快照"限定词，否则去数字改链 `references/articles.md`
+- **C8** — `works/*-translation.md` 必须在 frontmatter 声明 `pipelineRunId` 与 `pipelineSource`，防止绕过 `translate/<batch>/works-ready/` 直接写入正式档案
+
+**首次 clone 后启用 pre-commit hook：**
+
+```bash
+git config core.hooksPath .githooks
+```
+
+启用后，每次 commit 涉及 README、`AGENTS.md`、`references/articles.md`、`references/AGENTS.md`、`prompts/deep-research-tracker.md`、或 `thinking/` / `feedback/` / `works/` 中的 `*.md` 时会自动跑检查；不涉及则不打扰。
+
+**手动跑：** `bash scripts/check-consistency.sh`
+
+**CI 兜底：** 即使本地未启用 hook，GitHub Actions（`.github/workflows/consistency.yml`）会在每次 push / PR 时跑同一脚本（不做路径过滤，保证分支保护的必需检查总能得到上报）。本地 hook 是开发期反馈，CI 才是真正的合并门。
+
+详情见根 `AGENTS.md` 的"机械化检查"段。
+
+## 🤖 自动化策展
+
+> 这个仓库通过智能体实现大模型技术进展的自动化收录。
+>
+> 收录流程固化为 skill 流水线 [`curate-research`](.claude/skills/curate-research/SKILL.md)：评审由并行 agent 自动完成，`scripts/check-consistency.sh` 守护计数一致性，而"是否收录"的决策权始终由人类掌握。
