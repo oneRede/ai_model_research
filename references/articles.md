@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：78 篇文章**。最近一次同步：2026-09-02。
+> **当前规模：79 篇文章**。最近一次同步：2026-09-02。
 ---
 
 ## 📚 文章索引
@@ -1460,7 +1460,26 @@
 - **技术价值**：S 级（首个支持当代 AI 工作负载的周期级 GPU 仿真器，系统性量化异步开销、chiplet NUMA 和多 GPU 瓶颈，为未来 GPU 架构设计提供不可替代的工具和洞察，填补仓库 GPU 微架构仿真空白）
 
 
-## 🔍 观察项 / 候选材料（不计入 78 篇）
+### 79. 超快前沿推理：Cerebras 在 Hot Chips 2026 的深度技术解析
+- **原标题**：Ultrafast Frontier Inference: Cerebras Deep Dive at Hot Chips 2026
+- **作者**：Jessica Liu
+- **日期**：2026-08-27
+- **类型**：技术博客
+- **来源**：Cerebras 官方博客
+- **译文**：[works/cerebras-hotchips-2026-ultrafast-inference-translation.md](../works/cerebras-hotchips-2026-ultrafast-inference-translation.md)
+- **原文**：https://www.cerebras.ai/blog/ultrafast-frontier-inference-cerebras-deep-dive-at-hot-chips-2026
+- **核心创新**：
+  - CS-4 系统架构深度披露：供电系统（AC/DC 转换器距晶圆 0.5mm vs GPU 的 50mm，100倍距离优势）、模块化计算背包、散热系统集成
+  - Nexus 机架级平台：支持三个 WSE 的可复用平台，模块化供电/散热/I/O 架构实现独立演进
+  - 电源工程细节：277V AC 输入、54.5V DC 输出、30 个电源模块、支持 5+1/4+1/3+1/4+2 馈电冗余配置
+  - 架构对比优势：单个 WSE-3T 提供 53.5 PB/s 晶圆互连带宽 vs NVIDIA Rubin NVL72 机架 260 TB/s（200倍优势），无需 5,000 根线缆
+  - CS-5 技术路线图（2027）：每用户每秒 10,000 输出 token（中小模型）、5,000 tokens/s（前沿模型）、每兆瓦 300万 tokens/s
+  - CS-6 愿景（3D 集成）：晶圆级 SRAM + 3D 堆叠 DRAM，支持 50 万亿参数模型，在小一个数量级的系统占地中实现超快推理
+  - 核心间通信在晶圆内完成，减少延迟、功耗、硬件成本和潜在故障点
+- **技术价值**：A+ 级（Hot Chips 2026 会议配套深度技术解读，首次公开 CS-4 系统级工程实现细节和多代产品路线图，代表 wafer-scale 计算架构的最新进展，填补仓库非传统 AI 硬件架构视角）
+
+
+## 🔍 观察项 / 候选材料（不计入 79 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
