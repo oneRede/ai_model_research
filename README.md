@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（87 篇）
+### 翻译作品（88 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| Hot Chips 2026：SN50 RDU 大规模数据流架构 | 技术博客 | 2026-09-02 | [works/sambanova-hot-chips-2026-dataflow-translation.md](works/sambanova-hot-chips-2026-dataflow-translation.md) |
 | Transformer 在 FPGA 平台推理部署的最新进展：综述 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01212-translation.md](works/arxiv-2609-01212-translation.md) |
 | DynaNDE: 面向批处理 MoE 推理的动态近数据专家调度 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00407-translation.md](works/arxiv-2609-00407-translation.md) |
 | 比 Flash 更快：利用注意力稀疏性实现高效长上下文解码 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00097-translation.md](works/arxiv-2609-00097-translation.md) |

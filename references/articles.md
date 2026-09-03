@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：87 篇文章**。最近一次同步：2026-09-03。
+> **当前规模：88 篇文章**。最近一次同步：2026-09-03。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 87 篇）
+## 🔍 观察项 / 候选材料（不计入 88 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1641,3 +1641,21 @@
   - 性能指标分析：吞吐量、能效（GOPS/W）的帕累托前沿分析（图 9），ViT vs LLM 的不同瓶颈
   - ViT vs LLM 差异化：ViT 受注意力计算复杂度限制（二次复杂度），LLM 受内存容量和带宽主导（KV 缓存开销）
 - **技术价值**：S 级（填补仓库 FPGA 硬件加速专题空白，系统化方法论 + 完整技术分类 + 性能数据汇总，为 Transformer 硬件部署提供权威参考）
+
+### 88. Hot Chips 2026：SN50 RDU 大规模数据流架构
+- **原标题**：Hot Chips 2026: SN50 RDU Dataflow at Scale
+- **作者**：Raghu Prabhakar（SambaNova 首席架构师）
+- **日期**：2026-09-02
+- **类型**：技术博客 / 会议演讲总结
+- **来源**：SambaNova 官方博客
+- **译文**：[works/sambanova-hot-chips-2026-dataflow-translation.md](../works/sambanova-hot-chips-2026-dataflow-translation.md)
+- **原文**：https://sambanova.ai/blog/hot-chips-2026-dataflow-at-scale
+- **核心创新**：
+  - MBU 指标体系：模型带宽利用率（Model Bandwidth Utilization）作为推理速度的系统级度量，连接峰值带宽与实际 token 生成速度
+  - 智能体推理瓶颈：分析六种前沿模型，解码占推理时间 75%-97%，DeepSeek-V3 高达 97%
+  - 数据流执行模型：432 MB 片上 SRAM + 瓦片网格（tiled mesh）+ 持久解码器执行 + 算子融合，保持数据流动避免 HBM 往返
+  - 三层网络拓扑：节点内全连接（7×800G）+ 节点间纵向扩展（2×800G）+ 跨域横向扩展（1×400G RoCEv2），总带宽 2 TB/s 每 RDU
+  - 张量并行 vs 专家并行：片上实测张量并行 GEMM 在 32 路达 70% TFLOPs 利用率并完全重叠通信，专家并行 64 路配置 70% 带宽用于加载 expert
+  - 扩展性验证：DeepSeek-R1 建模显示 64→256 RDU 时单用户速度 200→500 TPS，MBU 保持 44%-51%
+  - 混合架构实证：RAISE Summit 2026 实测 4×H200 GPU（prefill）+ 16×SN50 RDU（decode）在 MiniMax M2.7 达 763 输出 TPS
+- **技术价值**：A 级（填补 SambaNova/数据流架构盲区，系统级 MBU 指标 + 完整架构方案 + 扩展性数据，Hot Chips 2026 一手材料）
