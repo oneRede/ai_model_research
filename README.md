@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（84 篇）
+### 翻译作品（85 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 比 Flash 更快：利用注意力稀疏性实现高效长上下文解码 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00097-translation.md](works/arxiv-2609-00097-translation.md) |
 | OmniTable：面向 PB 级 LLM 数据策展与探索的统一宽表系统 | 学术论文 | 2026 | [works/vldb-vol19-p4276-fu-translation.md](works/vldb-vol19-p4276-fu-translation.md) |
 | GRKV：面向长上下文大语言模型的无训练全局回归 KV 缓存压缩 | 学术论文 | 2026-05-29 | [works/arxiv-2605-31105-translation.md](works/arxiv-2605-31105-translation.md) |
 | 如何为 AI 推理精准规划 GPU 容量并优化 TCO | 技术博客 | 2026-09-01 | [works/nvidia-gpu-sizing-inference-tco-translation.md](works/nvidia-gpu-sizing-inference-tco-translation.md) |
