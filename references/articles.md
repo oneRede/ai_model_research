@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：86 篇文章**。最近一次同步：2026-09-03。
+> **当前规模：87 篇文章**。最近一次同步：2026-09-03。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 86 篇）
+## 🔍 观察项 / 候选材料（不计入 87 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1622,3 +1622,22 @@
   - 显著性能提升：相比 MoNDE（最先进的 NPU-NDP MoE 框架），在 Switch-Base、FLAME-MoE、DeepSeek 三个模型上实现 prefill 平均 2.6× 和 decoding 平均 2.2× 加速比
   - 系统鲁棒性：在不同批大小（16-64）、缓存配置（5%-15%）和替换策略（LFU/LRU/ARC）下均优于基线
 - **技术价值**：A 级（MoE 推理系统优化，异构调度新方法）
+
+### 87. Transformer 在 FPGA 平台推理部署的最新进展：综述
+- **原标题**：Recent Developments in Transformer Inference Deployment on FPGA Platforms: A Survey
+- **作者**：Arjan Blankestijn, Uraz Odyurt, Amirreza Yousefzadeh
+- **日期**：2026-09-01
+- **类型**：学术综述论文
+- **来源**：arXiv:2609.01212 [cs.LG]
+- **译文**：[works/arxiv-2609-01212-translation.md](../works/arxiv-2609-01212-translation.md)
+- **原文**：https://arxiv.org/abs/2609.01212 · [HTML](https://arxiv.org/html/2609.01212v1)
+- **核心创新**：
+  - 系统性文献综述：系统化方法收集并筛选 2024-2025 年间的 411 篇文献，最终分析 57 篇高相关度研究
+  - 技术分类体系：提取实现（Implementation）与优化（Optimisation）两大维度的完整分类树（图 4），涵盖存储策略、工具链、模型压缩、IP 设计
+  - 存储策略分析：片上 vs 片外存储的资源消耗与性能对比（表 3），权重缓冲与动态加载的实现细节
+  - 工具链对比：RTL vs HLS 设计层次的性能与开发效率权衡（表 4-5），框架生态系统分析
+  - 模型压缩技术：8 种量化方法（8-bit、混合精度、二值、AWQ、Hessian 驱动等）详解，剪枝策略（动态稀疏、N:M 稀疏性）
+  - IP 设计优化：处理单元架构、SoftMax 优化、流水线设计、指令集架构（表 6-8）
+  - 性能指标分析：吞吐量、能效（GOPS/W）的帕累托前沿分析（图 9），ViT vs LLM 的不同瓶颈
+  - ViT vs LLM 差异化：ViT 受注意力计算复杂度限制（二次复杂度），LLM 受内存容量和带宽主导（KV 缓存开销）
+- **技术价值**：S 级（填补仓库 FPGA 硬件加速专题空白，系统化方法论 + 完整技术分类 + 性能数据汇总，为 Transformer 硬件部署提供权威参考）
