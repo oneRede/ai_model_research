@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：83 篇文章**。最近一次同步：2026-09-02。
+> **当前规模：84 篇文章**。最近一次同步：2026-09-03。
 ---
 
 ## 📚 文章索引
@@ -1555,8 +1555,26 @@
   - 实验充分：29 个任务（16 LongBench + 13 RULER），6 个基线对比，唯一改善整体性能的合并方法
 - **技术价值**：A 级（针对长上下文 LLM 内存瓶颈的创新解决方案，理论基础扎实，首次系统分析 span-based retention 与合并方法的匹配问题，填补仓库 KV 缓存合并方法空白）
 
+### 84. OmniTable：面向 PB 级 LLM 数据策展与探索的统一宽表系统
+- **原标题**：OmniTable: A Unified Wide-Table System for Petabyte-Scale LLM Data Curation and Exploration
+- **作者**：Yuzhuo Fu, Xiangchun Wang, Chao Huang, Liyi Wang, Binwei Zeng, Yuhan Wang, Taotao Nie, Dongke Hu, Wang Hong, Jiayi Wang, Wenwen Cui, Zhuyan Zhou, Yushun Guo, Yuhan Xing, Jiaxin Lian, Peng Lin, Qing Cui, Wenhui Shi（AntGroup 蚂蚁集团）
+- **日期**：2026
+- **类型**：学术论文
+- **来源**：PVLDB 19(12): 4276-4289, 2026
+- **译文**：[works/vldb-vol19-p4276-fu-translation.md](../works/vldb-vol19-p4276-fu-translation.md)
+- **原文**：https://www.vldb.org/pvldb/vol19/p4276-fu.pdf
+- **DOI**：10.14778/3827998.3828032
+- **核心创新**：
+  - 逻辑统一、物理分离架构：单一逻辑宽表视图下整合多源异构数据和数千个派生特征，通过目录服务实现逻辑-物理映射，支持自治的行拆分、列拆分、物化视图优化
+  - 声明式特征生命周期管理：用户声明 UDF 计算逻辑，系统自动依赖解析、执行计划生成、算子融合、血缘追踪，以"声明-执行"范式取代手动流水线编排
+  - 自适应执行引擎 + 自治治理：异构计算路由（CPU/GPU）、自适应调优、UDF 级容错、后台存储布局优化（小文件压实、行/列动态拆分）
+  - 混合加速探索：全局 ID 索引（秒级点查）+ 透明 OLAP 下推（聚合查询）+ 后台物化视图（JOIN 消除，20+ TB/小时过滤导出）
+  - 生产级验证：管理 35+ PB 训练数据（web、code、PDF、SFT），策展周期从约 14 天降至约 2.5 天（5.6 倍提升），手动步骤减少 73%
+  - 完整系统设计：5 层服务架构（目录、摄取、特征引擎、探索、自治治理）+ 算法伪代码 + 消融实验
+- **技术价值**：A 级（首个面向 PB 级 LLM 数据策展的统一宽表系统，VLDB 2026 顶会论文，填补仓库 LLM 数据工程基础设施空白，工业实践标杆）
 
-## 🔍 观察项 / 候选材料（不计入 83 篇）
+
+## 🔍 观察项 / 候选材料（不计入 84 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
