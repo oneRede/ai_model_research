@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：85 篇文章**。最近一次同步：2026-09-03。
+> **当前规模：86 篇文章**。最近一次同步：2026-09-03。
 ---
 
 ## 📚 文章索引
@@ -1598,10 +1598,27 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 85 篇）
+## 🔍 观察项 / 候选材料（不计入 86 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
 | LLaDA 2.2：全球首个 Agentic 扩散模型 | 科技报道 | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
 | DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。 | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md) |
 | OpenAI GPT-5.6 自我进化技术 | 科技报道 | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md) |
+
+### 86. DynaNDE: 面向批处理 MoE 推理的动态近数据专家调度
+- **原标题**：DynaNDE: Dynamic Near-Data Expert Scheduling for Batched MoE Inference
+- **作者**：Xiaoyang Lu, Belthangady Akash Vi Narayana Pai, Xian-He Sun
+- **日期**：2026-08-31
+- **类型**：学术论文
+- **来源**：arXiv:2609.00407 [cs.AR]
+- **译文**：[works/arxiv-2609-00407-translation.md](../works/arxiv-2609-00407-translation.md)
+- **原文**：https://arxiv.org/abs/2609.00407
+- **核心创新**：
+  - 动态近数据专家调度框架：针对 NPU-NDP 异构系统的 MoE 推理优化，通过分析性能模型指导运行时调度决策
+  - 统一分析性能模型：量化捕获硬件异构性、数据移动成本（PMove vs AMove）、通信-计算重叠，建模三阶段协同执行流程
+  - 复用感知调度算法：基于性能模型的 per-layer 专家分配，考虑专家级并发（prefill 数百请求 vs decoding 几个请求）和时序复用（NPU 内存缓存）
+  - 前缀扫描优化：复用感知评分 + 候选配置迭代评估，线性时间复杂度实现低开销在线调度
+  - 显著性能提升：相比 MoNDE（最先进的 NPU-NDP MoE 框架），在 Switch-Base、FLAME-MoE、DeepSeek 三个模型上实现 prefill 平均 2.6× 和 decoding 平均 2.2× 加速比
+  - 系统鲁棒性：在不同批大小（16-64）、缓存配置（5%-15%）和替换策略（LFU/LRU/ARC）下均优于基线
+- **技术价值**：A 级（MoE 推理系统优化，异构调度新方法）
