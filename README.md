@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（89 篇）
+### 翻译作品（90 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 基于新型非易失性存储器的片上训练架构：通过双极权重分布缓解非理想特性 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01948-translation.md](works/arxiv-2609-01948-translation.md) |
 | 通过高基数光子互联扩展推理 Prefill 阶段 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01821-translation.md](works/arxiv-2609-01821-translation.md) |
 | Hot Chips 2026：SN50 RDU 大规模数据流架构 | 技术博客 | 2026-09-02 | [works/sambanova-hot-chips-2026-dataflow-translation.md](works/sambanova-hot-chips-2026-dataflow-translation.md) |
 | Transformer 在 FPGA 平台推理部署的最新进展：综述 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01212-translation.md](works/arxiv-2609-01212-translation.md) |
