@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：91 篇文章**。最近一次同步：2026-09-04。
+> **当前规模：92 篇文章**。最近一次同步：2026-09-04。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 91 篇）
+## 🔍 观察项 / 候选材料（不计入 92 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1718,3 +1718,20 @@
   - 端到端性能：GPT-2 124M 训练达到 441K tokens/秒（平均），优于 eager 执行 8.5%，优于 torch.compile 8.8%
   - 内存优化：对比 eager 减少 14.7%，对比 torch.compile 减少 22.6%，严格保持数值一致性
 - **技术价值**：S 级（首个 MLIR 端到端训练编译器，填补深度编译器技术空白，连接 MLIR 社区与 AI 训练，完整的系统实现从 IR 设计到性能评估）
+
+### 92. Sim-FA：面向细粒度异步流水线分析的 GPGPU 模拟器框架
+- **原标题**：Sim-FA: A GPGPU Simulator Framework for Fine-Grained Asynchronous Pipeline Analysis
+- **作者**：Zhongchun Zhou, Yuhang Gu, Chengtao Lai, Ya Wang, Zeyu Han, Wei Zhang, Jun Liu
+- **日期**：2026-05-01（初版），2026-09-02（v4）
+- **类型**：学术论文
+- **来源**：arXiv:2605.00555v4 [cs.AR]
+- **译文**：[works/arxiv-2605-00555-translation.md](../works/arxiv-2605-00555-translation.md)
+- **原文**：https://arxiv.org/abs/2605.00555 · [HTML](https://arxiv.org/html/2605.00555v4)
+- **核心创新**：
+  - WarpGroup 导向周期精确仿真抽象：首个针对 Hopper 异步 ML 核函数的 WarpGroup 级模拟器，显式保留 TMA 传输、WGMMA 执行、屏障同步、生产者-消费者调度与存储层次结构的时序可见交互
+  - 算子无关 TTGIR 前端：在 Triton GPU IR 层级插桩，无需算子特定代码，23 种 GEMM 形状验证达到 5.49% MAPE
+  - FlashAttention-3 专用前端：针对非对称流水线、softmax、乒乓同步的复杂性，达到 5.7% MAPE（H800）和 3.28% MAPE（H20）
+  - 容量感知流量模型（SimFA-python）：修正了现有解析模型对长序列 DRAM 流量的低估，通过并发感知波因子捕获 L2 容量限制导致的 K/V 重复获取
+  - 7.4× 仿真加速：相比 Accel-Sim 2.0 的几何平均加速比，主机内存占用降低 5-23×
+  - 详细硬件建模：TMA 引擎（设置延迟分解、分区 L2、RemoteCopy 代理、MSHR 限流）、事件驱动执行、气泡校准
+- **技术价值**：A 级（填补学术界对 Hopper 异步特性模拟器支持的空白，为 LLM 性能分析和硬件-软件协同设计提供周期精确工具）

@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（91 篇）
+### 翻译作品（92 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| Sim-FA：面向细粒度异步流水线分析的 GPGPU 模拟器框架 | 学术论文 | 2026-05-01 | [works/arxiv-2605-00555-translation.md](works/arxiv-2605-00555-translation.md) |
 | Nova：面向深度学习的端到端 MLIR 编译器 | 学术论文 | 2026-07-15 | [works/arxiv-2608-00029-translation.md](works/arxiv-2608-00029-translation.md) |
 | 基于新型非易失性存储器的片上训练架构：通过双极权重分布缓解非理想特性 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01948-translation.md](works/arxiv-2609-01948-translation.md) |
 | 通过高基数光子互联扩展推理 Prefill 阶段 | 学术论文 | 2026-09-01 | [works/arxiv-2609-01821-translation.md](works/arxiv-2609-01821-translation.md) |
