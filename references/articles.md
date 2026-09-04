@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：90 篇文章**。最近一次同步：2026-09-04。
+> **当前规模：91 篇文章**。最近一次同步：2026-09-04。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 90 篇）
+## 🔍 观察项 / 候选材料（不计入 91 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1696,3 +1696,25 @@
   - 能效优势：NOVA 相比 GPU 峰值能效实现 33.58× 平均能效提升（51.08 TOPS/W）
   - 完整仿真框架：权重映射→电导调谐→模拟计算三阶段流程，基于 NeuroSim/MNSim 的硬件评估
 - **技术价值**：S 级（片上训练算法-器件协同设计首创，填补仓库 eNVM 片上训练方向空白，NAT 方法可推广到其他新兴存储器技术，完整器件-算法-架构-系统研究范式）
+
+### 91. Nova：面向深度学习的端到端 MLIR 编译器
+- **原标题**：Nova: An End-to-End MLIR Compiler for Deep Learning
+- **作者**：Adwaid Suresh, Aparna A, Harshini V M, Jona Delcy C A, Killi Uma Maheswara Rao, Ram Charan Golla, Surendra Vendra
+- **机构**：Blubridge AI
+- **日期**：2026-07-15（初版），2026-09-02（第三版）
+- **类型**：学术论文（技术报告）
+- **来源**：arXiv:2608.00029v3 [cs.AI]
+- **译文**：[works/arxiv-2608-00029-translation.md](../works/arxiv-2608-00029-translation.md)
+- **原文**：https://arxiv.org/abs/2608.00029 · [HTML](https://arxiv.org/html/2608.00029v3)
+- **核心创新**：
+  - 统一可微分 IR（nova 方言）：首个将前向传播和反向传播原生统一到单个 MLIR 函数的编译器，解锁全图优化能力
+  - 编译时梯度同步：将分布式训练的梯度同步（DDP）直接嵌入 IR，通过静态注入 llvm.call 回调实现网络-计算重叠，突破 eager 框架运行时 hook 限制
+  - 解析式配置器（Analytic Configurator）：从硬件约束直接推导 tile size、warp 映射和内存计划，将编译时间控制在微秒级（JIT 可承受），取代分钟级自动调优搜索
+  - 激进的跨算子融合：将复杂因果注意力子图、逐元素操作、内存受限归一化直接折叠为单一融合内核，大幅减少全局内存往返
+  - 原生 Transformer 支持：FlashAttention 风格的融合注意力作为编译器一等公民降级路径，在线 softmax、因果掩码、base-2 指数计算
+  - 硬件感知优化：自动 ldmatrix 映射、共享内存 swizzling、软件流水线、多缓冲、寄存器级优化，维持高 Tensor Core 利用率
+  - 结构化哈希 JIT 缓存：地址无关的缓存机制，保证编译成本仅支付一次
+  - 跨硬件可移植性：从消费级 RTX 3060 到企业级 Ada 6000 无缝扩展，编译器自动适配 SM 数量和共享内存限制
+  - 端到端性能：GPT-2 124M 训练达到 441K tokens/秒（平均），优于 eager 执行 8.5%，优于 torch.compile 8.8%
+  - 内存优化：对比 eager 减少 14.7%，对比 torch.compile 减少 22.6%，严格保持数值一致性
+- **技术价值**：S 级（首个 MLIR 端到端训练编译器，填补深度编译器技术空白，连接 MLIR 社区与 AI 训练，完整的系统实现从 IR 设计到性能评估）
