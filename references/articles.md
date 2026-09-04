@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：88 篇文章**。最近一次同步：2026-09-03。
+> **当前规模：89 篇文章**。最近一次同步：2026-09-04。
 ---
 
 ## 📚 文章索引
@@ -1659,3 +1659,21 @@
   - 扩展性验证：DeepSeek-R1 建模显示 64→256 RDU 时单用户速度 200→500 TPS，MBU 保持 44%-51%
   - 混合架构实证：RAISE Summit 2026 实测 4×H200 GPU（prefill）+ 16×SN50 RDU（decode）在 MiniMax M2.7 达 763 输出 TPS
 - **技术价值**：A 级（填补 SambaNova/数据流架构盲区，系统级 MBU 指标 + 完整架构方案 + 扩展性数据，Hot Chips 2026 一手材料）
+
+### 89. 通过高基数光子互联扩展推理 Prefill 阶段
+- **原标题**：Scaling Inference Prefill with High-Radix Photonic Interconnects
+- **作者**：Arulselvan Madhavan, Peter Carson, Taylor Groves, Thomas Graham
+- **日期**：2026-09-01
+- **类型**：学术论文
+- **来源**：arXiv:2609.01821 [cs.DC]
+- **译文**：[works/arxiv-2609-01821-translation.md](../works/arxiv-2609-01821-translation.md)
+- **原文**：https://arxiv.org/abs/2609.01821 · [HTML](https://arxiv.org/html/2609.01821v1)
+- **核心创新**：
+  - 3D 光子互联量化分析：针对 AI 推理 prefill 阶段，系统量化 3D 集成光子互联相比铜基互联的性能优势
+  - 多场景实验验证：三种 MoE 模型（21B/42B/201B 激活参数）× 四种硬件平台（B200/B300/Rubin/R4）× 四种上下文长度（1K-1M tokens）
+  - 显著延迟改进：在高负载大批量场景下实现 2.1-3.2× 延迟改进，通信受限配置下达 2.8-5.8× 改进
+  - 物理约束分析：深入剖析铜基互联的芯片边缘约束（Shoreline Constraint）和距离-能量权衡（Reach-Energy Tradeoff）
+  - Scale-up 扩展能力：3D 光子互联支持 1152 GPU 的 scale-up 集群（vs 电气系统的 72 GPU 限制），4× 单 GPU 带宽（>64 Tb/s vs 14.4 Tb/s）
+  - 通信/计算平衡：揭示不同场景下的性能瓶颈转换点，计算受限 vs 通信受限配置的差异化收益
+  - 路线图级硬件建模：基于 MLIR/XLA 建模 NVIDIA Rubin、R4 等路线图级硬件，前瞻性分析
+- **技术价值**：A 级（光子互联系统级量化分析标杆，填补仓库光子互联方向空白，AI 推理基础设施演进重要参考）
