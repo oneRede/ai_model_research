@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（96 篇）
+### 翻译作品（97 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| SGD-KV：总结引导的键值缓存压缩 | 学术论文 | 2026-09-03 | [works/arxiv-2609-03235-translation.md](works/arxiv-2609-03235-translation.md) |
 | MemoryLACE：记忆生命周期感知的整合与证据检索 | 学术论文 | 2026-09-02 | [works/arxiv-2609-03201-translation.md](works/arxiv-2609-03201-translation.md) |
 | Random Attention：重新审视 KV Cache 驱逐以实现高效推理 | 学术论文 | 2026-09-03 | [works/arxiv-2609-03430-translation.md](works/arxiv-2609-03430-translation.md) |
 | DRET：通过优先级嵌入迁移实现参数高效的生物医学领域适应 | 学术论文 | 2026-07-04 | [works/arxiv-2609-02898-translation.md](works/arxiv-2609-02898-translation.md) |

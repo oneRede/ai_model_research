@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：96 篇文章**。最近一次同步：2026-09-05。
+> **当前规模：97 篇文章**。最近一次同步：2026-09-05。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 96 篇）
+## 🔍 观察项 / 候选材料（不计入 97 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1817,3 +1817,24 @@
   - StructMemEval：100% 状态跟踪和树形推理准确率，整体 52.08%（超越 Mem-Agent 17+ 个百分点）
   - 消融实验：生命周期扩展（-5.16）和时序感知（-4.97）为主要贡献因素
 - **技术价值**：A 级（长期记忆系统创新，显式生命周期建模在轻量级和结构化之间的有效平衡，性能与效率兼具）
+
+### 97. SGD-KV：总结引导的键值缓存压缩
+
+- **原标题**：SGD-KV: Summarization Guided KV Cache Compression
+- **作者**：Zeyu Liu, Woomin Song, Xuandi Fu, Sai Muralidhar Jayanthi, Vivek Govindan, Aram Galstyan, Sravan Babu Bodapati, Srikanth Ronanki
+- **机构**：USC, USA; KAIST, Korea; Amazon AGI, USA
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2609.03235 [cs.CL]
+- **译文**：[works/arxiv-2609-03235-translation.md](../works/arxiv-2609-03235-translation.md)
+- **原文**：https://arxiv.org/abs/2609.03235 · [HTML](https://arxiv.org/html/2609.03235v1)
+- **核心创新**：
+  - 提出"总结头"（summarization heads）新概念：识别专门负责层次化信息聚合的注意力头
+  - 分块总结诊断任务：通过分块识别 + 关键词提取任务系统评估注意力头的总结能力
+  - 头感知缓存预算分配：基于总结得分 + 注水算法改进，智能分配每个注意力头的缓存预算
+  - SOTA 性能：在 100 万 token 上下文下实现 75% KV 缓存压缩率，同时保持模型精度
+  - 实验验证：Qwen2.5-7B-1M 和 Qwen3-32B 在 MRCR、ETHIC、BABILong 等长文本基准测试上的系统评估
+  - 消融研究：证明总结提示可作为高效代理查询，在查询不可用时缓解性能下降
+  - 跨数据集泛化：在 6 个总结数据集（DialogSum、SAMSum、CNN/Dailymail、XSum、Dolly、WikiLingua）上验证总结头的稳定性
+  - 与其他头类型对比：总结头捕获超越检索头和 R2 头的独特注意力模式
+- **技术价值**：A+ 级（长文本推理优化领域的重要创新，NeurIPS 2026 Workshop 录用，"总结头"概念为注意力机制功能特化研究开辟新方向，百万 token 场景的工程实用价值显著）
