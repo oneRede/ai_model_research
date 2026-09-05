@@ -46,11 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（94 篇）
+### 翻译作品（95 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | Random Attention：重新审视 KV Cache 驱逐以实现高效推理 | 学术论文 | 2026-09-03 | [works/arxiv-2609-03430-translation.md](works/arxiv-2609-03430-translation.md) |
+| DRET：通过优先级嵌入迁移实现参数高效的生物医学领域适应 | 学术论文 | 2026-07-04 | [works/arxiv-2609-02898-translation.md](works/arxiv-2609-02898-translation.md) |
 | KernelFoundry：硬件感知的进化式 GPU 内核优化 | 学术论文 | 2026-03-12 | [works/arxiv-2603-12440-translation.md](works/arxiv-2603-12440-translation.md) |
 | Sim-FA：面向细粒度异步流水线分析的 GPGPU 模拟器框架 | 学术论文 | 2026-05-01 | [works/arxiv-2605-00555-translation.md](works/arxiv-2605-00555-translation.md) |
 | Nova：面向深度学习的端到端 MLIR 编译器 | 学术论文 | 2026-07-15 | [works/arxiv-2608-00029-translation.md](works/arxiv-2608-00029-translation.md) |

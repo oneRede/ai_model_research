@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：94 篇文章**。最近一次同步：2026-09-05。
+> **当前规模：95 篇文章**。最近一次同步：2026-09-05。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 94 篇）
+## 🔍 观察项 / 候选材料（不计入 95 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1776,3 +1776,23 @@
   - 植入事实探测实验：证明跨注意力头副本汇聚的超可加性
   - 代码开源：https://github.com/SalesforceAIResearch/Random-Attention
 - **技术价值**：S 级（挑战领域核心假设，简洁方法击败复杂信号，部署即用，推理优化重大突破）
+
+### 95. DRET：通过优先级嵌入迁移实现参数高效的生物医学领域适应
+
+- **原标题**：Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer
+- **作者**：Girish Sundaram, Daniel Berleant
+- **机构**：University of Arkansas at Little Rock
+- **日期**：2026-07-04
+- **类型**：学术论文
+- **来源**：arXiv:2609.02898v1
+- **译文**：[works/arxiv-2609-02898-translation.md](../works/arxiv-2609-02898-translation.md)
+- **原文**：https://arxiv.org/abs/2609.02898
+- **核心创新**：
+  - DRET 优先级嵌入迁移：分层选择最权威源模型嵌入注入小模型
+  - 无需原始语料：从 BioBERT/ClinicalBERT 等迁移知识，数据隐私友好
+  - 方法演进：统一分词器合并（1.x）→ 混合平均（2.0）→ 优先级迁移（3.x）→ 不平衡感知损失（4.x）
+  - 66M 参数 DistilBERT 达到数倍规模模型性能（平衡准确率、召回率、ROC-AUC）
+  - PICO 分类：词元级序列标注，12 项评估指标，3 折交叉验证
+  - 嵌入空间验证：余弦相似度 0.137、语义偏移 1.674、t-SNE 可视化证明迁移发生
+  - 类别不平衡处理：加权交叉熵 + 焦点损失，提升少数类召回率
+- **技术价值**：A 级（参数高效领域适应实用方法，资源受限场景的可行路径，系统综述自动化与临床决策支持应用）
