@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：93 篇文章**。最近一次同步：2026-09-04。
+> **当前规模：94 篇文章**。最近一次同步：2026-09-05。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 93 篇）
+## 🔍 观察项 / 候选材料（不计入 94 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1756,3 +1756,23 @@
   - 分布式框架：支持远程硬件访问，灵活用户输入层（任意指令、自定义测试框架）
   - 性能表现：KernelBench 上 SYCL 平均 2.3× 加速，CUDA 与先前工作持平或更优
 - **技术价值**：A+ 级（LLM 驱动的 GPU 内核优化重要突破，首次系统性解决模式坍塌和上下文退化问题，跨平台 SYCL 填补生态空白，完整的进化算法-LLM 融合范式）
+
+### 94. Random Attention：重新审视 KV Cache 驱逐以实现高效推理
+
+- **原标题**：Random Attention: Rethinking KV Cache Eviction for Efficient Reasoning
+- **作者**：Heng Wang, Jielin Qiu, Wenting Zhao, Cheng Qian, Liangwei Yang, Jiawei Han, Heng Ji, Silvio Savarese, Shelby Heinecke, Huan Wang
+- **机构**：Salesforce AI Research, University of Illinois Urbana-Champaign
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2609.03430v1
+- **译文**：[works/arxiv-2609-03430-translation.md](../works/arxiv-2609-03430-translation.md)
+- **原文**：https://arxiv.org/abs/2609.03430
+- **核心创新**：
+  - 颠覆性发现：证明复杂选择信号在 KV cache 驱逐中几乎无价值
+  - Random Attention：保护 prompt + 每头内均匀随机驱逐（零打分）
+  - 实验覆盖：4 模型（Qwen3-4B/14B/32B, Phi-4-reasoning）× 6 推理任务
+  - 性能：匹配最强基线准确率，vLLM 吞吐量提升 32–43%
+  - 机制解释：prompt 脆弱性 + 推理轨迹双层冗余（文本重述 + 跨头副本汇聚）
+  - 植入事实探测实验：证明跨注意力头副本汇聚的超可加性
+  - 代码开源：https://github.com/SalesforceAIResearch/Random-Attention
+- **技术价值**：S 级（挑战领域核心假设，简洁方法击败复杂信号，部署即用，推理优化重大突破）

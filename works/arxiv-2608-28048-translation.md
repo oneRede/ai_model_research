@@ -13,6 +13,8 @@ arxivId: "2608.28048"
 subjects: "Hardware Architecture (cs.AR); Distributed, Parallel, and Cluster Computing (cs.DC)"
 totalPages: 40
 language: zh-CN
+pipelineRunId: legacy-pre-pipeline
+pipelineSource: legacy-import
 ---
 
 # 面向大语言模型的 AI 硬件加速器：架构与内存墙
