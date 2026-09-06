@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（98 篇）
+### 翻译作品（99 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| Latent Recurrent Thoughts: 利用冻结LLM进行推理的潜在表示循环精化 | 学术论文 | 2026-09-01 | [works/2609-01117-translation.md](works/2609-01117-translation.md) |
 | 学习保留什么：多智能体LLM系统中高效协作的门控记忆路由 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00237-translation.md](works/arxiv-2609-00237-translation.md) |
 | 推翻字节级语言建模中的层次结构 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00463-translation.md](works/arxiv-2609-00463-translation.md) |
 | SGD-KV：总结引导的键值缓存压缩 | 学术论文 | 2026-09-03 | [works/arxiv-2609-03235-translation.md](works/arxiv-2609-03235-translation.md) |
