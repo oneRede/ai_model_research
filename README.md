@@ -50,6 +50,7 @@ ai_application_research/
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 学习保留什么：多智能体LLM系统中高效协作的门控记忆路由 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00237-translation.md](works/arxiv-2609-00237-translation.md) |
 | 推翻字节级语言建模中的层次结构 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00463-translation.md](works/arxiv-2609-00463-translation.md) |
 | SGD-KV：总结引导的键值缓存压缩 | 学术论文 | 2026-09-03 | [works/arxiv-2609-03235-translation.md](works/arxiv-2609-03235-translation.md) |
 | MemoryLACE：记忆生命周期感知的整合与证据检索 | 学术论文 | 2026-09-02 | [works/arxiv-2609-03201-translation.md](works/arxiv-2609-03201-translation.md) |

@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：97 篇文章**。最近一次同步：2026-09-05。
+> **当前规模：98 篇文章**。最近一次同步：2026-09-06。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 97 篇）
+## 🔍 观察项 / 候选材料（不计入 98 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1838,3 +1838,27 @@
   - 跨数据集泛化：在 6 个总结数据集（DialogSum、SAMSum、CNN/Dailymail、XSum、Dolly、WikiLingua）上验证总结头的稳定性
   - 与其他头类型对比：总结头捕获超越检索头和 R2 头的独特注意力模式
 - **技术价值**：A+ 级（长文本推理优化领域的重要创新，NeurIPS 2026 Workshop 录用，"总结头"概念为注意力机制功能特化研究开辟新方向，百万 token 场景的工程实用价值显著）
+
+### 98. 学习保留什么：多智能体LLM系统中高效协作的门控记忆路由
+
+- **原标题**：Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems
+- **作者**：Rakibul Hasan Rajib, Mengxing Zheng, Qian Lou
+- **机构**：University of Central Florida
+- **日期**：2026-08-31
+- **类型**：学术论文
+- **来源**：arXiv:2609.00237 [cs.AI]
+- **译文**：[works/arxiv-2609-00237-translation.md](../works/arxiv-2609-00237-translation.md)
+- **原文**：https://arxiv.org/abs/2609.00237 · [HTML](https://arxiv.org/html/2609.00237v1)
+- **代码**：https://github.com/rajibrhasan/gated-memory-routing
+- **核心创新**：
+  - 门控记忆路由（Gated-Memory Routing）：基于学习的选择性执行记忆进行多智能体编排，解决"执行历史过载"问题
+  - 记忆写入门（Memory Write Gate）：仅提交非冗余推理步骤，采用学习的最大边际相关性（MMR）准则平衡相关性与新颖性
+  - 检索门（Retrieval Gate）：为每个智能体提供步骤自适应的紧凑记忆子集，独立决策每条记录是否呈现
+  - 历史感知角色分配器：基于当前状态（query + 门控记忆）选择智能体专业化角色，通过VAE编码角色描述支持迁移
+  - LLM路由器：角色条件策略动态选择骨干模型（3B-32B异构池），匹配当前推理需求与模型能力成本
+  - 自适应停止控制器：基于门控记忆状态决定执行深度，采用GRU递归状态捕获证据积累趋势
+  - 组相对策略优化（GRPO）：端到端训练路由、门控和停止策略，使用每查询基线消除难度差异
+  - 实验验证：5个基准（MATH、GSM-Hard、MBPP、HumanEval、MMLU-Pro）平均准确率超最强基线2.44个百分点，HumanEval推理成本降低31.9%
+  - 消融研究：LLM路由器对准确率影响最大（-14.0%），停止控制器成本节省>40%，两个门联合提升2.56-6.25个百分点
+  - 路由范式对比：门控记忆路由在准确率与完整历史路由相当（70.55 vs 70.27）的同时成本降低40%（GSM-Hard）
+- **技术价值**：A 级（多智能体系统编排的方法论突破，门控记忆机制创新性强，在保持准确率的同时显著降低推理成本，完整的数学形式化和端到端优化框架）
