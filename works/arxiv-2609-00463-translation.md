@@ -6,6 +6,8 @@ adapter: "generic"
 capturedAt: "2026-09-06T12:00:00.000Z"
 kind: "generic/article"
 language: "zh-CN"
+pipelineRunId: "batch-20260906-120000"
+pipelineSource: "translate/batch-20260906-120000/works-ready/arxiv-2609-00463-translation.md"
 ---
 
 # 推翻字节级语言建模中的层次结构
