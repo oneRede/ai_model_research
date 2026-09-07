@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（101 篇）
+### 翻译作品（102 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 深度思维对齐：用于视频推理的轨迹级潜在蒸馏 | 学术论文 | 2026-08-17 | [works/arxiv-2608-16316-translation.md](works/arxiv-2608-16316-translation.md) |
 | 异质智能 | 技术博客 | 2026-09-06 | [works/openai-alien-mind-translation.md](works/openai-alien-mind-translation.md) |
 | BOW：训练语言模型对可能的下一词进行推理 | 学术论文 | 2025-06-16 | [works/arxiv-2506-13502-translation.md](works/arxiv-2506-13502-translation.md) |
 | Latent Recurrent Thoughts: 利用冻结LLM进行推理的潜在表示循环精化 | 学术论文 | 2026-09-01 | [works/2609-01117-translation.md](works/2609-01117-translation.md) |
