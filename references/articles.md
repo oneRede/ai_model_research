@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：103 篇文章**。最近一次同步：2026-09-07。
+> **当前规模：104 篇文章**。最近一次同步：2026-09-07。
 ---
 
 ## 📚 文章索引
@@ -1598,7 +1598,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 103 篇）
+## 🔍 观察项 / 候选材料（不计入 104 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
@@ -1971,3 +1971,27 @@
   - 包含 GB300 实测数据、GEMM 维度分析、tile 量化效应、DeepSeek-R1 量化对比等 9 个图表
   - 提供完整工具链：NVIDIA Model Optimizer（NVFP4 量化）、TensorRT-LLM（并行策略配置）
 - **技术价值**：A+ 级（模型-硬件协同设计的系统性方法论，从算术强度、tile 对齐到并行策略的完整决策框架，填补架构设计与硬件效率之间的桥梁）
+
+### 104. AI 模型协同设计：利用推测解码加速 LLM 推理
+
+- **原标题**：Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference
+- **作者**：Tanya Lenz
+- **机构**：NVIDIA
+- **日期**：2026-09-02
+- **类型**：技术博客
+- **来源**：NVIDIA Developer Blog
+- **译文**：[works/nvidia-speculative-decoding-codesign-translation.md](../works/nvidia-speculative-decoding-codesign-translation.md)
+- **原文**：https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference/
+- **核心创新**：
+  - 推测解码工程化框架：提供草稿长度（D）与草稿机制的定量选择指南，填补推理优化从理论到实践的空白
+  - **5 条量化指南**：涵盖 GEMM 优化（增加 D 推入计算受限区域）、注意力优化（D ≈ 128/(B×G) - 1）、tile 对齐（G×(1+D) 为 128 倍数）、低延迟场景（AL 增益抵消草稿成本）、草稿机制选择（平衡 AL 与草稿开销）
+  - **草稿机制对比表**：7 维度系统对比外部草稿模型、MTP、EAGLE-3、DFlash、DSpark、n-gram（架构、输入、训练成本、内存开销、推理延迟、适用场景）
+  - **GEMM 性能分析**：D=8 时只需 1/8 批量大小即可达计算受限，MoE 稀疏化和长上下文场景下更大草稿长度更具吸引力
+  - **注意力性能分析**：推测将计算强度从 G×d_head 增至 G×d_head×(1+D)，G=32 在更小 D 时达饱和，超过饱和点继续增加 D 会减慢注意力密集型负载
+  - **tile 对齐优化**：G×(1+D) 跨越 128 倍数时运行时间阶梯式增长，未对齐会导致最后 tile 部分利用但全额成本
+  - **低延迟加速公式**：加速 ≈ (L_target + L_draft) / (L_target + AL × L_draft)，草稿开销 = r_d / (1 + r_d)
+  - **SPEED-Bench 实测**：Qwen 3.5 系列（122B/35B/4B）在 32K 拆分上的 AL 曲线，外部草稿 AL 持续改进而 MTP/DFlash 较早平稳
+  - **草稿生成开销对比**：单层 MTP（11 步，T_draft = 11×T_layer）vs 五层 DFlash（一次并行，T_draft = 5×T_layer）
+  - 包含 6 张性能曲线（帕累托前沿、GEMM 吞吐量、注意力 TFLOPS、运行时间阶梯、AL 与 D 关系）
+  - 提供完整工具链：NVIDIA Model Optimizer（EAGLE-3/DFlash/DSpark 训练示例）、SPEED-Bench（基准测试）、TensorRT-LLM（草稿开销量化）
+- **技术价值**：A+ 级（协同设计系列完结篇，推测解码的系统性工程化指南，量化关联 AL/草稿长度/硬件特性，从 GEMM tile 对齐到草稿机制训练成本的完整决策框架）
