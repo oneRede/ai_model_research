@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（100 篇）
+### 翻译作品（101 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 异质智能 | 技术博客 | 2026-09-06 | [works/openai-alien-mind-translation.md](works/openai-alien-mind-translation.md) |
 | BOW：训练语言模型对可能的下一词进行推理 | 学术论文 | 2025-06-16 | [works/arxiv-2506-13502-translation.md](works/arxiv-2506-13502-translation.md) |
 | Latent Recurrent Thoughts: 利用冻结LLM进行推理的潜在表示循环精化 | 学术论文 | 2026-09-01 | [works/2609-01117-translation.md](works/2609-01117-translation.md) |
 | 学习保留什么：多智能体LLM系统中高效协作的门控记忆路由 | 学术论文 | 2026-08-31 | [works/arxiv-2609-00237-translation.md](works/arxiv-2609-00237-translation.md) |
