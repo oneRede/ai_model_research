@@ -10,10 +10,27 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：104 篇文章**。最近一次同步：2026-09-07。
+> **当前规模：105 篇文章**。最近一次同步：2026-09-07。
 ---
 
 ## 📚 文章索引
+
+### 105. AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化
+- **原标题**：Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference
+- **作者**：Tanya Lenz
+- **日期**：2026-07-31
+- **类型**：技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-codesign-attention-inference-translation.md](../works/nvidia-codesign-attention-inference-translation.md)
+- **原文**：https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/
+- **核心创新**：
+  - 系统性的 AI 模型-硬件协同设计方法论
+  - 分组大小 (G)、头维度 (Hsz)、序列长度的性能影响分析
+  - 基于 Roofline 模型的算术强度分析
+  - FlashAttention GEMM 形状详解
+  - 张量并行 (TP) 的限制与替代方案（ADP、KVP）
+  - 四条实用设计指南：优化 decode 效率、硬件对齐、KV 状态压缩、并行策略匹配
+- **技术价值**：A 级（推理优化方法论，与第 103 篇形成系列）
 
 ### 1. Kimi K3：开放前沿智能
 - **原标题**：KIMI K3: OPEN FRONTIER INTELLIGENCE
@@ -1598,7 +1615,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 104 篇）
+## 🔍 观察项 / 候选材料（不计入 105 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（104 篇）
+### 翻译作品（105 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化 | 技术博客 | 2026-07-31 | [works/nvidia-codesign-attention-inference-translation.md](works/nvidia-codesign-attention-inference-translation.md) |
 | AI 模型协同设计：利用推测解码加速 LLM 推理 | 技术博客 | 2026-09-02 | [works/nvidia-speculative-decoding-codesign-translation.md](works/nvidia-speculative-decoding-codesign-translation.md) |
 | AI 模型协同设计：硬件友好的 LLM 设计 | 技术博客 | 2026-07-10 | [works/nvidia-ai-model-codesign-translation.md](works/nvidia-ai-model-codesign-translation.md) |
 | 深度思维对齐：用于视频推理的轨迹级潜在蒸馏 | 学术论文 | 2026-08-17 | [works/arxiv-2608-16316-translation.md](works/arxiv-2608-16316-translation.md) |
