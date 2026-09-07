@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（102 篇）
+### 翻译作品（103 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| AI 模型协同设计：硬件友好的 LLM 设计 | 技术博客 | 2026-07-10 | [works/nvidia-ai-model-codesign-translation.md](works/nvidia-ai-model-codesign-translation.md) |
 | 深度思维对齐：用于视频推理的轨迹级潜在蒸馏 | 学术论文 | 2026-08-17 | [works/arxiv-2608-16316-translation.md](works/arxiv-2608-16316-translation.md) |
 | 异质智能 | 技术博客 | 2026-09-06 | [works/openai-alien-mind-translation.md](works/openai-alien-mind-translation.md) |
 | BOW：训练语言模型对可能的下一词进行推理 | 学术论文 | 2025-06-16 | [works/arxiv-2506-13502-translation.md](works/arxiv-2506-13502-translation.md) |
