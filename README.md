@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（110 篇）
+### 翻译作品（111 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 指令蒸馏：文本指令作为视觉示例 | 学术论文 | 2026-08-27 | [works/arxiv-2608-28696-translation.md](works/arxiv-2608-28696-translation.md) |
 | 迈向概念的通用语言：综述 | 学术论文 | 2026-09-03 | [works/arxiv-2609-04528-translation.md](works/arxiv-2609-04528-translation.md) |
 | mostik.ai —— AI 模型间的潜在通信 | 技术博客 | 2026-09-02 | [works/mostik-latent-comm-translation.md](works/mostik-latent-comm-translation.md) |
 | GraphMend：修复 PyTorch 2 中图断裂的代码转换技术 | 学术论文 | 2026-09-03 | [works/arxiv-2509-16248-translation.md](works/arxiv-2509-16248-translation.md) |
