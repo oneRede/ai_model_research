@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（106 篇）
+### 翻译作品（107 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| MaxKernel：面向 TPU 的智能体化内核生成 | 学术论文 | 2026-09-03 | [works/arxiv-2609-04523-translation.md](works/arxiv-2609-04523-translation.md) |
 | 面向内存高效 MoE 推理的缓存感知联合路由器适配 | 学术论文 | 2026-09-04 | [works/arxiv-2609-04895-translation.md](works/arxiv-2609-04895-translation.md) |
 | AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化 | 技术博客 | 2026-07-31 | [works/nvidia-codesign-attention-inference-translation.md](works/nvidia-codesign-attention-inference-translation.md) |
 | AI 模型协同设计：利用推测解码加速 LLM 推理 | 技术博客 | 2026-09-02 | [works/nvidia-speculative-decoding-codesign-translation.md](works/nvidia-speculative-decoding-codesign-translation.md) |

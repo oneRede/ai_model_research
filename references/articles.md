@@ -10,10 +10,31 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：106 篇文章**。最近一次同步：2026-09-08。
+> **当前规模：107 篇文章**。最近一次同步：2026-09-08。
 ---
 
 ## 📚 文章索引
+
+### 107. MaxKernel：面向 TPU 的智能体化内核生成
+- **原标题**：MaxKernel: Agentic Kernel Generation for TPUs
+- **作者**：Shangkun Wang, Nina Cai, Charles Hong, Julian Walker, et al.
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2609.04523
+- **译文**：[works/arxiv-2609-04523-translation.md](../works/arxiv-2609-04523-translation.md)
+- **原文**：https://arxiv.org/abs/2609.04523
+- **GitHub**：https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxKernel
+- **核心创新**：
+  - **多智能体内核生成框架**：首个针对 TPU 的多智能体系统，利用 LLM + 实时编译器反馈自动生成和优化硬件内核
+  - **三种编排范式**：(1) HITL（人在回路中）用于协作式设计；(2) Auto（自主循环）全自动优化；(3) Graph-based Search（基于图的搜索）全局设计空间探索
+  - **模块化子智能体架构**：专门的规划、实现、测试、自动调优、性能分析子智能体，与编译器流水线和 XProf 性能分析工具集成
+  - **RAG 知识存储**：动态检索硬件文档和框架规范，排除人工调优内核以评估智能体泛化能力
+  - **JaxBench 基准评估**：50 个多样化 TPU 内核任务，实现 1.58× 几何平均加速比（相比 XLA 基线）
+  - **超越人类专家**：在 8 个生产内核上，MaxKernel 达到 2.32× 加速比，超过人工手写内核的 2.02×
+  - **搜索算法对比**：并行搜索（深度优先，5 次迭代）vs 束搜索（广度优先，束宽 3），分析深度-广度权衡
+  - **SOTA 模型加速**：Qwen3-Next 训练步骤 4.70×，DeepSeek-V4 稀疏注意力预填充 7.85×，MLA v1 延迟降低 8.68%
+  - **开源框架**：完整代码和实验可复现，适用于 JAX/Pallas TPU 开发
+- **技术价值**：A+ 级（AI 智能体在编译器优化的突破性应用，系统设计完整，实验全面，性能超越人类专家）
 
 ### 106. 面向内存高效 MoE 推理的缓存感知联合路由器适配
 - **原标题**：Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference
@@ -1635,7 +1656,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 106 篇）
+## 🔍 观察项 / 候选材料（不计入 107 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
