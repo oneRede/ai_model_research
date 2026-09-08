@@ -10,10 +10,30 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：105 篇文章**。最近一次同步：2026-09-07。
+> **当前规模：106 篇文章**。最近一次同步：2026-09-08。
 ---
 
 ## 📚 文章索引
+
+### 106. 面向内存高效 MoE 推理的缓存感知联合路由器适配
+- **原标题**：Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference
+- **作者**：Zhenhe Wu, Yaping Jin, Qinghua Xing, Hang Zhou, Wei He, Xianjie Wu, Xianfu Cheng, Jian Yang, Hanting Chen
+- **日期**：2026-09-04
+- **类型**：学术论文
+- **来源**：arXiv:2609.04895
+- **译文**：[works/arxiv-2609-04895-translation.md](../works/arxiv-2609-04895-translation.md)
+- **原文**：https://arxiv.org/abs/2609.04895
+- **核心创新**：
+  - 将 MoE 专家缓存管理从运行时调度问题重新定位为**模型侧的后训练算法问题**
+  - 提出两阶段缓存路由框架：**时序路由器**（仅更新模式，无主动加载）和**时空路由器**（增加预访问细化）
+  - **联合后训练**适配 MoE 骨干和辅助缓存路由器，同时保留原生 Top-K 专家选择规则
+  - 时序路由器：预测同层专家复用，访问后保留策略，零主动传输开销
+  - 时空路由器：利用因果前驱隐状态进行预访问缓存细化，有界的主动加载预算
+  - 在 Qwen3-30B 和 GPT-OSS-20B 上系统评估（GSM8K、MATH、CommonsenseQA）
+  - 相比最强基线 ProMoE：调整命中率提升 1.15–18.03 个点，传输量减少 4.6–53.3%（Qwen3）
+  - 详细消融研究：适配范围（auxiliary-only vs joint）、路由器组合、缓存容量、细化预算、损失权重
+  - 算法设计完整：包含共享访问后更新算法和完整时空路由器推理算法
+- **技术价值**：A 级（MoE 推理优化的创新视角，将缓存管理转为可学习的模型问题，方法论完整且实验充分）
 
 ### 105. AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化
 - **原标题**：Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference
@@ -1615,7 +1635,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 105 篇）
+## 🔍 观察项 / 候选材料（不计入 106 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
