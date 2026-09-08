@@ -10,12 +10,45 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：111 篇文章**。最近一次同步：2026-09-08。
+> **当前规模：112 篇文章**。最近一次同步：2026-09-08。
 ---
 
 ## 📚 文章索引
 
 ### 111. 指令蒸馏：文本指令作为视觉示例
+- **原标题**：Instruction Distillation: Text Instructions as Visual Examples
+- **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
+- **日期**：2026-08-27
+- **类型**：学术论文
+- **来源**：arXiv:2608.28696
+- **译文**：[works/arxiv-2608-28696-translation.md](../works/arxiv-2608-28696-translation.md)
+- **原文**：https://arxiv.org/abs/2608.28696
+- **核心创新**：
+  - **指令蒸馏方法**：用 MLLM 自身为每张训练图像生成结构化文本指令，在推理时替代图像作为上下文示例
+  - **逐图像生成**：为每张图像（而非每个类别）生成指令，保留类内视觉多样性，每条指令包含通用外观线索、判别性特征、常见混淆点
+  - **推理成本优化**：每条指令约 95 token vs 每张图像约 550 token，在 K=5 时减少 2.9× token、降低 3.3× 推理延迟
+  - **准确率保持或提升**：在 7 个细粒度分类基准上，K=1 时匹配或超越图像 ICL，EuroSAT 上获得 +57.9% 增益
+  - **混合配置互补性**：P3（图像为主+指令辅助）和 P4（指令为主+图像辅助）证明视觉和文本 ICL 信号互补
+  - **系统性实验**：2 个 MLLM 主干（Gemma-3-4B-IT, Qwen2.5-VL-7B）× 7 个数据集 × 5 种推理配置（P0-P4）
+  - **可扩展性**：指令 ICL 可扩展到 K=25，在图像 ICL 于 K=5 耗尽的 token 预算内
+- **技术价值**：多模态 LLM 推理优化新方向，通过离线指令生成降低在线推理成本，兼顾效率与准确率
+
+### 112. 面向自然语言形式化的分层一致性蒸馏
+- **原标题**：Stratified Consistency Distillation for Natural Language Formalization
+- **作者**：Zhichao Hou, Ferhat Erata, Joe Lilien, MohamadAli Torkamani
+- **日期**：2026-08-31
+- **类型**：学术论文
+- **来源**：arXiv:2608.30258
+- **译文**：[works/arxiv-2608-30258-translation.md](../works/arxiv-2608-30258-translation.md)
+- **原文**：https://arxiv.org/abs/2608.30258
+- **核心创新**：
+  - **分层一致性蒸馏（SCD）**：基于语义等价性聚类和熵分层的知识蒸馏策略，将前沿 LLM 的逻辑翻译能力迁移到小型模型
+  - **符号语义熵**：扩展语义熵概念到符号推理，通过 Z3 求解器验证逻辑等价性进行聚类，熵水平决定伪标签选择策略
+  - **三层选择策略**：低熵用多数投票、中熵用 LLM-as-a-Judge、高熵进行合一或弃权，根据不确定性分配监督信号
+  - **合成数据生成**：从策略文档自动提取规则，生成自然语言-SMT-LIB 训练对，无需人工标注
+  - **性能提升**：FOLIO 数据集 Pass@10 从 21.875% 提升至 55.208%，超越 14B 参数基线，推理延迟降低 4 倍
+  - **评测体系**：二元等价性检查（Z3）+ 连续相似度评分（Egglog 反合一），全面评估逻辑翻译质量
+- **技术价值**：神经符号推理与知识蒸馏结合，为自然语言形式化验证提供可扩展方案，探索 LLM 在形式化逻辑领域的应用
 - **原标题**：Instruction Distillation: Text Instructions as Visual Examples
 - **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
 - **日期**：2026-08-27
@@ -1730,7 +1763,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 111 篇）
+## 🔍 观察项 / 候选材料（不计入 112 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
