@@ -10,10 +10,31 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：107 篇文章**。最近一次同步：2026-09-08。
+> **当前规模：108 篇文章**。最近一次同步：2026-09-08。
 ---
 
 ## 📚 文章索引
+
+### 108. GraphMend：修复 PyTorch 2 中图断裂的代码转换技术
+- **原标题**：GraphMend: Code Transformations for Fixing Graph Breaks in PyTorch 2
+- **作者**：Savini Kashmira, Jayanaka L. Dantanarayana, Thamirawaran Sathiyalogeswaran, Krisztian Flautner, Lingjia Tang, Jason Mars
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2509.16248
+- **译文**：[works/arxiv-2509-16248-translation.md](../works/arxiv-2509-16248-translation.md)
+- **原文**：https://arxiv.org/abs/2509.16248
+- **会议**：CGO 2027
+- **核心创新**：
+  - **源码级图断裂自动修复**：首次系统性解决 PyTorch 2 FX 图断裂问题，在 AST 层面而非字节码层面进行转换
+  - **三种自动化转换规则**：(1) 谓词化数据依赖控制流（重写为 torch.where）；(2) 图结尾延迟副作用（缓冲 print/logger 调用）；(3) 谓词化陷阱降低（torch._assert_async 替换 raise）
+  - **保守合法性分析**：基于 AST、CFG 和符号表的静态分析，仅在语义保持条件可静态确立时应用转换
+  - **Jaseci 编译框架集成**：利用 UniiR（统一中间表示）进行富语义分析，在字节码生成前重构代码
+  - **大规模实证研究**：调查 195 个 Hugging Face 模型，13.8% 存在图断裂（包括 T5、Whisper、BART、Phi-4 等广泛使用模型）
+  - **高修复率**：消除 147 个图断裂中的 107 个（73%），完全修复 21/27 模型
+  - **显著性能提升**：最高 26× 冷启动加速（平均 5×），最高 1.39× 稳态加速（RTX 3090/A40/H100）
+  - **服务框架兼容**：修复后的模型支持 torch.compile(fullgraph=True)，满足 vLLM/SGLang 的全图捕获要求
+  - **语义保持证明**：形式化证明每种转换规则的正确性，保持张量输出、可见状态、日志输出和异常
+- **技术价值**：A+ 级（编译器技术在深度学习系统的创新应用，解决真实生产问题，方法论完整，评估全面）
 
 ### 107. MaxKernel：面向 TPU 的智能体化内核生成
 - **原标题**：MaxKernel: Agentic Kernel Generation for TPUs
@@ -1656,7 +1677,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 107 篇）
+## 🔍 观察项 / 候选材料（不计入 108 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
