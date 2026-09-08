@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：112 篇文章**。最近一次同步：2026-09-08。
+> **当前规模：113 篇文章**。最近一次同步：2026-09-08。
 ---
 
 ## 📚 文章索引
@@ -49,6 +49,26 @@
   - **性能提升**：FOLIO 数据集 Pass@10 从 21.875% 提升至 55.208%，超越 14B 参数基线，推理延迟降低 4 倍
   - **评测体系**：二元等价性检查（Z3）+ 连续相似度评分（Egglog 反合一），全面评估逻辑翻译质量
 - **技术价值**：神经符号推理与知识蒸馏结合，为自然语言形式化验证提供可扩展方案，探索 LLM 在形式化逻辑领域的应用
+
+### 113. 超越语言的推理：潜在思维链推理综述
+- **原标题**：Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning
+- **作者**：Xinghao Chen, Anhao Zhao, Heming Xia, Xuan Lu, Hanlin Wang, Yanjun Chen, Wei Zhang, Jian Wang, Wenjie Li, Xiaoyu Shen
+- **日期**：2026-08-31
+- **类型**：学术综述论文
+- **来源**：arXiv:2505.16782v3
+- **译文**：[works/2505-16782-translation.md](../works/2505-16782-translation.md)
+- **原文**：https://arxiv.org/abs/2505.16782
+- **核心内容**：
+  - **潜在思维链（Latent CoT）范式**：将推理过程从显式语言token转移到连续潜在空间，解决传统CoT的表达冗余性和语义瓶颈问题
+  - **系统分类体系**：首个统一的Latent CoT分类法，分为token层面水平方法（§3）和layer层面垂直方法（§4）两大类
+  - **Token层面方法**：表示初始化（隐藏状态/加权嵌入/特殊向量）、模型优化（预训练/后训练：SFT与RL）、推理探索（序列扩展/并行扩展）
+  - **Layer层面方法**：通过循环应用层实现"思考后说话"机制，分为编码器型（RELAY、HRM）和解码器型（CoTFormer、Huginn等）
+  - **代表性方法综述**：涵盖50+篇相关论文，包括Coconut、CODI、LatentSeek、System-1.5 Reasoning、PCCoT、KaVa等
+  - **性能与效率对比**：表1总结代表性方法在GSM8K上的准确率与计算效率（token数、前向传递次数）
+  - **内部机制分析**：行为观察（深度计算vs模型规模）、实证分析（隐藏状态动态）、理论分析（推理容量）
+  - **应用场景**：多模态推理与生成（Heima、LatentLM）、信息检索与推荐（SSR、ReaRec）、其他领域（辩论、情感识别、自动驾驶）
+  - **挑战与未来方向**：训练不稳定性、泛化困难、可解释性缺失；未来探索替代架构、训练方法、智能体系统
+- **技术价值**：首个系统性Latent CoT综述，填补大模型推理技术空白，为该领域提供完整的方法论框架和研究路线图
 - **原标题**：Instruction Distillation: Text Instructions as Visual Examples
 - **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
 - **日期**：2026-08-27
@@ -1763,7 +1783,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 112 篇）
+## 🔍 观察项 / 候选材料（不计入 113 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

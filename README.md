@@ -46,11 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（112 篇）
+### 翻译作品（113 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | 面向自然语言形式化的分层一致性蒸馏 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30258-translation.md](works/arxiv-2608-30258-translation.md) |
+| 超越语言的推理：潜在思维链推理综述 | 学术综述论文 | 2026-08-31 | [works/2505-16782-translation.md](works/2505-16782-translation.md) |
 | 指令蒸馏：文本指令作为视觉示例 | 学术论文 | 2026-08-27 | [works/arxiv-2608-28696-translation.md](works/arxiv-2608-28696-translation.md) |
 | 迈向概念的通用语言：综述 | 学术论文 | 2026-09-03 | [works/arxiv-2609-04528-translation.md](works/arxiv-2609-04528-translation.md) |
 | mostik.ai —— AI 模型间的潜在通信 | 技术博客 | 2026-09-02 | [works/mostik-latent-comm-translation.md](works/mostik-latent-comm-translation.md) |
