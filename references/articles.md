@@ -10,10 +10,52 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：113 篇文章**。最近一次同步：2026-09-08。
+> **当前规模：115 篇文章**。最近一次同步：2026-09-10。
 ---
 
 ## 📚 文章索引
+
+### 115. 智能体式思维链引导：面向高效且可控的大语言模型推理
+- **原标题**：Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning
+- **作者**：Yu Xia, Zhouhang Xie, Xin Xu, Byungkyu Kang, Prarit Lamba, Xiang Gao, Julian McAuley（加州大学圣地亚哥分校 / Intuit）
+- **日期**：2026-06-02（v1）/ 2026-08-30（v2）
+- **类型**：学术论文（EMNLP 2026 Findings）
+- **来源**：arXiv:2606.03965v2
+- **译文**：[works/arxiv-2606-03965-translation.md](../works/arxiv-2606-03965-translation.md)
+- **原文**：https://arxiv.org/abs/2606.03965
+- **代码**：https://github.com/Andree-9/ACTS
+- **核心创新**：
+  - **策略级推理引导**：把高效推理的控制面从"全局长度控制"升级为逐步引导"模型如何思考"——控制器智能体在推理时逐步引导冻结推理器，动作为高层推理策略 + 自由形式引导短语
+  - **MDP 形式化**：将预算约束下的推理引导建模为马尔可夫决策过程（状态 = 引导历史，动作 = (策略, 引导短语)，奖励 = 正确性 × 预算利用）
+  - **合成引导轨迹**：从 OpenR1-Math + DeepSeek-R1 轨迹分割步骤、用 Qwen3-32B 标注策略并抽取开头短语，构造 17,277 条引导轨迹（多预算增强）
+  - **两阶段训练**：行为初始化 SFT（4B 控制器）→ 预算条件奖励塑形 GRPO，非对称惩罚过度思考与过早终止
+  - **异步双服务推理**：控制器与推理器作为独立 SGLang 服务器异步通信，吞吐接近直接推理（Qwen3-8B 上相差 1% 以内）
+  - **高效可控**：3 推理器 × 5 基准，Qwen3-8B 上仅落后 Vanilla 0.2–2.7 点而省 20–37% token；预算扫描给出平滑单调的准确率—token 权衡
+  - **可解释节省**：DeepSeek-R1-7B 上 28% 节省来自"挽救"（错→对），Qwen3-8B 上 42% 来自"缩短"，退化 <5%
+  - **跨模型/领域泛化**：仅用 DeepSeek-R1 数学轨迹训练的控制器，无需再训练即可迁移到 Qwen3-8B、GPQA 科学问答、Llama-3.1-Nemotron-Nano-8B
+- **技术价值**：A 级（提出"策略级推理引导"这一新的控制面，MDP 建模 + 合成轨迹 + SFT + GRPO 方法闭环，实验充分、工程可复现，填补仓库"推理时策略级控制 × 预算感知高效推理"盲区，与 #113/#114 的潜在推理视角互补）
+
+### 114. 触发思维链：通过大语言模型中的潜在特征干预
+- **原标题**：Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
+- **作者**：Zhenghao He, Guangzhi Xiong, Bohan Liu, Sanchit Sinha, Aidong Zhang（弗吉尼亚大学）
+- **日期**：2026-01-12（v1）/ 2026-08-31（v2）
+- **类型**：学术论文
+- **来源**：arXiv:2601.08058
+- **译文**：[works/arxiv-2601-08058-translation.md](../works/arxiv-2601-08058-translation.md)
+- **原文**：https://arxiv.org/abs/2601.08058
+- **代码**：https://github.com/Zhenghao-He/LatentCoT
+- **核心创新**：
+  - **根本问题**：证明 CoT 提示并非触发多步推理的唯一机制，只是激活潜在推理能力的途径之一
+  - **两阶段框架**：用 SAE 稀疏特征将激活分解为解耦潜在特征，通过差分分析（CoT vs 直接提示的 |Δz|）发现候选特征，再加性干预进行因果验证
+  - **稀疏引导优于稠密引导**：SAE 稀疏特征引导在所有模型上显著优于稠密引导（dense steering），Qwen3 上稠密引导完全失效而稀疏引导大幅提升（34.5%→60.0%），凸显解耦表征必要性
+  - **首生成步单特征引导**：仅引导 1 个或少数特征即可在直接提示下诱导推理，接近 CoT 准确率且输出更短（LLaMA-3.1-8B GSM8K：Direct 24.5% → Steered 73.3% vs CoT 79.3%）
+  - **残差注入方案**：注入解码引导表征与原始重构之差，规避 SAE 重构偏差，实现局部化干预
+  - **抑制实验的因果证据**：抑制 top-25 特征使 CoT 性能大幅下降（GSM8K 61.1%→12.1%，BBH 98.8%→62.8%），且生成长度不坍缩——证明长文本生成不等于可靠推理
+  - **与措辞/格式无关**：pseudo-CoT（只模仿格式不推理）激活低于直接提示，跨提示（Think/Explain/Solve carefully）泛化一致
+  - **模式信号诠释**：特征激活与"是否进入推理模式"强相关（point-biserial r=0.14, p=0.006），与答案正确性无关——引导是触发开关而非质量精炼
+  - **跨数据集部分共享**：从 GSM8K/GPQA/BBH 独立识别的特征集 Jaccard 重叠 0.09–0.28，GPQA 特征可迁移到 GSM8K/BBH 但无法提升 GPQA 本身
+  - **系统验证**：6 个模型（LLaMA-3/Qwen-3/Gemma-3，最高 70B）× 3 基准（GSM8K/GPQA/BBH），并扩展到 DeepSeek-R1-Distill-Llama-8B（GSM8K 36.8%→74.8%）
+- **技术价值**：A+ 级（首次用 SAE 稀疏特征因果触发 CoT 推理，直接回答"CoT 是否唯一机制"这一根本问题，因果证据链完整，填补仓库"SAE 可解释性 × 推理机制"盲区，与 #113、#7 呼应）
 
 ### 111. 指令蒸馏：文本指令作为视觉示例
 - **原标题**：Instruction Distillation: Text Instructions as Visual Examples
@@ -1783,7 +1825,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 
-## 🔍 观察项 / 候选材料（不计入 113 篇）
+## 🔍 观察项 / 候选材料（不计入 115 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

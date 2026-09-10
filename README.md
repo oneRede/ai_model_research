@@ -46,10 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（113 篇）
+### 翻译作品（115 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 智能体式思维链引导：面向高效且可控的大语言模型推理 | 学术论文 | 2026-06-02 | [works/arxiv-2606-03965-translation.md](works/arxiv-2606-03965-translation.md) |
+| 触发思维链：通过大语言模型中的潜在特征干预 | 学术论文 | 2026-01-12 | [works/arxiv-2601-08058-translation.md](works/arxiv-2601-08058-translation.md) |
 | 面向自然语言形式化的分层一致性蒸馏 | 学术论文 | 2026-08-31 | [works/arxiv-2608-30258-translation.md](works/arxiv-2608-30258-translation.md) |
 | 超越语言的推理：潜在思维链推理综述 | 学术综述论文 | 2026-08-31 | [works/2505-16782-translation.md](works/2505-16782-translation.md) |
 | 指令蒸馏：文本指令作为视觉示例 | 学术论文 | 2026-08-27 | [works/arxiv-2608-28696-translation.md](works/arxiv-2608-28696-translation.md) |
