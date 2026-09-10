@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：115 篇文章**。最近一次同步：2026-09-10。
+> **当前规模：116 篇文章**。最近一次同步：2026-09-10。
 ---
 
 ## 📚 文章索引
@@ -2194,8 +2194,28 @@
   - **跨模型/领域泛化**：仅用 DeepSeek-R1 数学轨迹训练的控制器，无需再训练即可迁移到 Qwen3-8B、GPQA 科学问答、Llama-3.1-Nemotron-Nano-8B
 - **技术价值**：A 级（提出"策略级推理引导"这一新的控制面，MDP 建模 + 合成轨迹 + SFT + GRPO 方法闭环，实验充分、工程可复现，填补仓库"推理时策略级控制 × 预算感知高效推理"盲区，与 #113/#114 的潜在推理视角互补）
 
+### 116. Prefilling-dLLM：面向扩散语言模型长上下文推理的预测性预填充
+- **原标题**：Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models
+- **作者**：Jing Xiong, Qi Han, Shansan Gong, Yunta Hsieh, Boyuan Zheng, Chengyue Wu, Chaofan Tao, Chenyang Zhao, Ngai Wong（香港大学 / 密歇根大学安娜堡分校 / LMSYS Org）
+- **日期**：2026-06-09（v1）/ 2026-08-29（v2）
+- **类型**：学术论文（EMNLP 2026 主会）
+- **来源**：arXiv:2606.10537v2
+- **译文**：[works/arxiv-2606-10537-translation.md](../works/arxiv-2606-10537-translation.md)
+- **原文**：https://arxiv.org/abs/2606.10537
+- **代码**：https://github.com/menik1126/Prefilling-dLLM
+- **核心创新**：
+  - **预填充-解码分离引入 dLLM**：首个把 AR 服务中的 PD 分离范式系统性迁移到扩散语言模型的免训练框架——前缀一次性分块预填充并缓存 KV，解码时复用，消除每个去噪步对整个前缀的重复编码
+  - **预测性块检索**：把前缀切成 N 个块（块内注意力，块间独立可并行），用自信息分数（查询窗口在块条件下的 NLL）+ 伪标签分数（单遍去噪得到的初步响应估计）等权组合为预测性分数，选 top-K 块参与解码
+  - **块内 token 稀疏**：按查询与块 token 的双向注意力累积权重驱逐，每块保留 top-B 个 KV 条目（B=512）
+  - **复杂度下降**：从 $O((L_p+L_q+L_d)^2\cdot T)$ 降至 $O(N(C+L_q+|m|)^2+(L_d^2+KC)T)$；8K–32K 上下文取得 9.1×/16.1×/28.0× 端到端加速，32K、输出 256 时达 42.1×
+  - **块级 BOS 作为周期性注意力锚点**：每块前置 BOS token 把注意力质量均匀分布到整个上下文，消除 lost-in-the-middle 现象，且不退化为注意力汇聚点（BOS 仅吸收 0.30–0.59%，远低于 AR 的 20–60%）
+  - **Split-S 并行注意力核**：解码时把选中后的 KV 序列切成 S 个计算分片并行执行、log-sum-exp 归并，取得 5.8–10.2× 加速
+  - **实验**：LongBench 超最强基线 Fast-dLLM v2 达 2.93 分（16 个子任务 9 个最佳）；InfiniteBench（>128K）43.62 vs 30.32；解码延迟恒为 ~0.86s，预填充随输入增长（8K 1.66s / 32K 4.14s）
+  - **诚实的局限**：静态块选择对聚合型摘要弱于 BM25；InfiniteBench KV 检索对 dLLM 与长上下文 AR 基线均全零；FlexAttention 缺分页内存管理；仅 Dream-7B/UltraLLaDA 英文基准
+- **技术价值**：A 级（首个把 PD 分离系统引入 dLLM 的免训练框架，方法—复杂度—加速数据—机制发现闭环，代码开源可复现，填补仓库"扩散语言模型 × 长上下文 × PD 分离"盲区，与 #5 CoSA、#83 GRKV 等稀疏注意力/KV 缓存条目互补）
 
-## 🔍 观察项 / 候选材料（不计入 115 篇）
+
+## 🔍 观察项 / 候选材料（不计入 116 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

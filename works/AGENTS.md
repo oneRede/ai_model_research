@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2606-10537-translation.md | Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models | arXiv:2606.10537 | 扩散语言模型推理加速 |
 | cosa-sparse-attention-translation.md | CoSA: Accelerating Long-Context Inference via Proxy-Kernel Co-Designed Sparse Attention | arXiv:2607.25291 | 长上下文推理优化 |
 | forgetbench-translation.md | ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models | arXiv:2607.26455 | 知识编辑与持续学习 |
 | global-workspace-translation.md | A global workspace in language models | Anthropic Research | 可解释性研究 |
