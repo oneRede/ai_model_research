@@ -15,233 +15,6 @@
 
 ## 📚 文章索引
 
-### 115. 智能体式思维链引导：面向高效且可控的大语言模型推理
-- **原标题**：Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning
-- **作者**：Yu Xia, Zhouhang Xie, Xin Xu, Byungkyu Kang, Prarit Lamba, Xiang Gao, Julian McAuley（加州大学圣地亚哥分校 / Intuit）
-- **日期**：2026-06-02（v1）/ 2026-08-30（v2）
-- **类型**：学术论文（EMNLP 2026 Findings）
-- **来源**：arXiv:2606.03965v2
-- **译文**：[works/arxiv-2606-03965-translation.md](../works/arxiv-2606-03965-translation.md)
-- **原文**：https://arxiv.org/abs/2606.03965
-- **代码**：https://github.com/Andree-9/ACTS
-- **核心创新**：
-  - **策略级推理引导**：把高效推理的控制面从"全局长度控制"升级为逐步引导"模型如何思考"——控制器智能体在推理时逐步引导冻结推理器，动作为高层推理策略 + 自由形式引导短语
-  - **MDP 形式化**：将预算约束下的推理引导建模为马尔可夫决策过程（状态 = 引导历史，动作 = (策略, 引导短语)，奖励 = 正确性 × 预算利用）
-  - **合成引导轨迹**：从 OpenR1-Math + DeepSeek-R1 轨迹分割步骤、用 Qwen3-32B 标注策略并抽取开头短语，构造 17,277 条引导轨迹（多预算增强）
-  - **两阶段训练**：行为初始化 SFT（4B 控制器）→ 预算条件奖励塑形 GRPO，非对称惩罚过度思考与过早终止
-  - **异步双服务推理**：控制器与推理器作为独立 SGLang 服务器异步通信，吞吐接近直接推理（Qwen3-8B 上相差 1% 以内）
-  - **高效可控**：3 推理器 × 5 基准，Qwen3-8B 上仅落后 Vanilla 0.2–2.7 点而省 20–37% token；预算扫描给出平滑单调的准确率—token 权衡
-  - **可解释节省**：DeepSeek-R1-7B 上 28% 节省来自"挽救"（错→对），Qwen3-8B 上 42% 来自"缩短"，退化 <5%
-  - **跨模型/领域泛化**：仅用 DeepSeek-R1 数学轨迹训练的控制器，无需再训练即可迁移到 Qwen3-8B、GPQA 科学问答、Llama-3.1-Nemotron-Nano-8B
-- **技术价值**：A 级（提出"策略级推理引导"这一新的控制面，MDP 建模 + 合成轨迹 + SFT + GRPO 方法闭环，实验充分、工程可复现，填补仓库"推理时策略级控制 × 预算感知高效推理"盲区，与 #113/#114 的潜在推理视角互补）
-
-### 114. 触发思维链：通过大语言模型中的潜在特征干预
-- **原标题**：Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
-- **作者**：Zhenghao He, Guangzhi Xiong, Bohan Liu, Sanchit Sinha, Aidong Zhang（弗吉尼亚大学）
-- **日期**：2026-01-12（v1）/ 2026-08-31（v2）
-- **类型**：学术论文
-- **来源**：arXiv:2601.08058
-- **译文**：[works/arxiv-2601-08058-translation.md](../works/arxiv-2601-08058-translation.md)
-- **原文**：https://arxiv.org/abs/2601.08058
-- **代码**：https://github.com/Zhenghao-He/LatentCoT
-- **核心创新**：
-  - **根本问题**：证明 CoT 提示并非触发多步推理的唯一机制，只是激活潜在推理能力的途径之一
-  - **两阶段框架**：用 SAE 稀疏特征将激活分解为解耦潜在特征，通过差分分析（CoT vs 直接提示的 |Δz|）发现候选特征，再加性干预进行因果验证
-  - **稀疏引导优于稠密引导**：SAE 稀疏特征引导在所有模型上显著优于稠密引导（dense steering），Qwen3 上稠密引导完全失效而稀疏引导大幅提升（34.5%→60.0%），凸显解耦表征必要性
-  - **首生成步单特征引导**：仅引导 1 个或少数特征即可在直接提示下诱导推理，接近 CoT 准确率且输出更短（LLaMA-3.1-8B GSM8K：Direct 24.5% → Steered 73.3% vs CoT 79.3%）
-  - **残差注入方案**：注入解码引导表征与原始重构之差，规避 SAE 重构偏差，实现局部化干预
-  - **抑制实验的因果证据**：抑制 top-25 特征使 CoT 性能大幅下降（GSM8K 61.1%→12.1%，BBH 98.8%→62.8%），且生成长度不坍缩——证明长文本生成不等于可靠推理
-  - **与措辞/格式无关**：pseudo-CoT（只模仿格式不推理）激活低于直接提示，跨提示（Think/Explain/Solve carefully）泛化一致
-  - **模式信号诠释**：特征激活与"是否进入推理模式"强相关（point-biserial r=0.14, p=0.006），与答案正确性无关——引导是触发开关而非质量精炼
-  - **跨数据集部分共享**：从 GSM8K/GPQA/BBH 独立识别的特征集 Jaccard 重叠 0.09–0.28，GPQA 特征可迁移到 GSM8K/BBH 但无法提升 GPQA 本身
-  - **系统验证**：6 个模型（LLaMA-3/Qwen-3/Gemma-3，最高 70B）× 3 基准（GSM8K/GPQA/BBH），并扩展到 DeepSeek-R1-Distill-Llama-8B（GSM8K 36.8%→74.8%）
-- **技术价值**：A+ 级（首次用 SAE 稀疏特征因果触发 CoT 推理，直接回答"CoT 是否唯一机制"这一根本问题，因果证据链完整，填补仓库"SAE 可解释性 × 推理机制"盲区，与 #113、#7 呼应）
-
-### 111. 指令蒸馏：文本指令作为视觉示例
-- **原标题**：Instruction Distillation: Text Instructions as Visual Examples
-- **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
-- **日期**：2026-08-27
-- **类型**：学术论文
-- **来源**：arXiv:2608.28696
-- **译文**：[works/arxiv-2608-28696-translation.md](../works/arxiv-2608-28696-translation.md)
-- **原文**：https://arxiv.org/abs/2608.28696
-- **核心创新**：
-  - **指令蒸馏方法**：用 MLLM 自身为每张训练图像生成结构化文本指令，在推理时替代图像作为上下文示例
-  - **逐图像生成**：为每张图像（而非每个类别）生成指令，保留类内视觉多样性，每条指令包含通用外观线索、判别性特征、常见混淆点
-  - **推理成本优化**：每条指令约 95 token vs 每张图像约 550 token，在 K=5 时减少 2.9× token、降低 3.3× 推理延迟
-  - **准确率保持或提升**：在 7 个细粒度分类基准上，K=1 时匹配或超越图像 ICL，EuroSAT 上获得 +57.9% 增益
-  - **混合配置互补性**：P3（图像为主+指令辅助）和 P4（指令为主+图像辅助）证明视觉和文本 ICL 信号互补
-  - **系统性实验**：2 个 MLLM 主干（Gemma-3-4B-IT, Qwen2.5-VL-7B）× 7 个数据集 × 5 种推理配置（P0-P4）
-  - **可扩展性**：指令 ICL 可扩展到 K=25，在图像 ICL 于 K=5 耗尽的 token 预算内
-- **技术价值**：多模态 LLM 推理优化新方向，通过离线指令生成降低在线推理成本，兼顾效率与准确率
-
-### 112. 面向自然语言形式化的分层一致性蒸馏
-- **原标题**：Stratified Consistency Distillation for Natural Language Formalization
-- **作者**：Zhichao Hou, Ferhat Erata, Joe Lilien, MohamadAli Torkamani
-- **日期**：2026-08-31
-- **类型**：学术论文
-- **来源**：arXiv:2608.30258
-- **译文**：[works/arxiv-2608-30258-translation.md](../works/arxiv-2608-30258-translation.md)
-- **原文**：https://arxiv.org/abs/2608.30258
-- **核心创新**：
-  - **分层一致性蒸馏（SCD）**：基于语义等价性聚类和熵分层的知识蒸馏策略，将前沿 LLM 的逻辑翻译能力迁移到小型模型
-  - **符号语义熵**：扩展语义熵概念到符号推理，通过 Z3 求解器验证逻辑等价性进行聚类，熵水平决定伪标签选择策略
-  - **三层选择策略**：低熵用多数投票、中熵用 LLM-as-a-Judge、高熵进行合一或弃权，根据不确定性分配监督信号
-  - **合成数据生成**：从策略文档自动提取规则，生成自然语言-SMT-LIB 训练对，无需人工标注
-  - **性能提升**：FOLIO 数据集 Pass@10 从 21.875% 提升至 55.208%，超越 14B 参数基线，推理延迟降低 4 倍
-  - **评测体系**：二元等价性检查（Z3）+ 连续相似度评分（Egglog 反合一），全面评估逻辑翻译质量
-- **技术价值**：神经符号推理与知识蒸馏结合，为自然语言形式化验证提供可扩展方案，探索 LLM 在形式化逻辑领域的应用
-
-### 113. 超越语言的推理：潜在思维链推理综述
-- **原标题**：Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning
-- **作者**：Xinghao Chen, Anhao Zhao, Heming Xia, Xuan Lu, Hanlin Wang, Yanjun Chen, Wei Zhang, Jian Wang, Wenjie Li, Xiaoyu Shen
-- **日期**：2026-08-31
-- **类型**：学术综述论文
-- **来源**：arXiv:2505.16782v3
-- **译文**：[works/2505-16782-translation.md](../works/2505-16782-translation.md)
-- **原文**：https://arxiv.org/abs/2505.16782
-- **核心内容**：
-  - **潜在思维链（Latent CoT）范式**：将推理过程从显式语言token转移到连续潜在空间，解决传统CoT的表达冗余性和语义瓶颈问题
-  - **系统分类体系**：首个统一的Latent CoT分类法，分为token层面水平方法（§3）和layer层面垂直方法（§4）两大类
-  - **Token层面方法**：表示初始化（隐藏状态/加权嵌入/特殊向量）、模型优化（预训练/后训练：SFT与RL）、推理探索（序列扩展/并行扩展）
-  - **Layer层面方法**：通过循环应用层实现"思考后说话"机制，分为编码器型（RELAY、HRM）和解码器型（CoTFormer、Huginn等）
-  - **代表性方法综述**：涵盖50+篇相关论文，包括Coconut、CODI、LatentSeek、System-1.5 Reasoning、PCCoT、KaVa等
-  - **性能与效率对比**：表1总结代表性方法在GSM8K上的准确率与计算效率（token数、前向传递次数）
-  - **内部机制分析**：行为观察（深度计算vs模型规模）、实证分析（隐藏状态动态）、理论分析（推理容量）
-  - **应用场景**：多模态推理与生成（Heima、LatentLM）、信息检索与推荐（SSR、ReaRec）、其他领域（辩论、情感识别、自动驾驶）
-  - **挑战与未来方向**：训练不稳定性、泛化困难、可解释性缺失；未来探索替代架构、训练方法、智能体系统
-- **技术价值**：首个系统性Latent CoT综述，填补大模型推理技术空白，为该领域提供完整的方法论框架和研究路线图
-- **原标题**：Instruction Distillation: Text Instructions as Visual Examples
-- **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
-- **日期**：2026-08-27
-- **类型**：学术论文
-- **来源**：arXiv:2608.28696
-- **译文**：[works/arxiv-2608-28696-translation.md](../works/arxiv-2608-28696-translation.md)
-- **原文**：https://arxiv.org/abs/2608.28696
-- **核心创新**：
-  - **指令蒸馏方法**：用 MLLM 自身为每张训练图像生成结构化文本指令，在推理时替代图像作为上下文示例
-  - **逐图像生成**：为每张图像（而非每个类别）生成指令，保留类内视觉多样性，每条指令包含通用外观线索、判别性特征、常见混淆点
-  - **推理成本优化**：每条指令约 95 token vs 每张图像约 550 token，在 K=5 时减少 2.9× token、降低 3.3× 推理延迟
-  - **准确率保持或提升**：在 7 个细粒度分类基准上，K=1 时匹配或超越图像 ICL，EuroSAT 上获得 +57.9% 增益
-  - **混合配置互补性**：P3（图像为主+指令辅助）和 P4（指令为主+图像辅助）证明视觉和文本 ICL 信号互补
-  - **系统性实验**：2 个 MLLM 主干（Gemma-3-4B-IT, Qwen2.5-VL-7B）× 7 个数据集 × 5 种推理配置（P0-P4）
-  - **可扩展性**：指令 ICL 可扩展到 K=25，在图像 ICL 于 K=5 耗尽的 token 预算内
-- **技术价值**：多模态 LLM 推理优化新方向，通过离线指令生成降低在线推理成本，兼顾效率与准确率
-
-### 110. 迈向概念的通用语言：综述
-- **原标题**：Towards a universal language of concepts: A survey
-- **作者**：Aishni Parab
-- **日期**：2026-09-03
-- **类型**：学术综述论文
-- **来源**：arXiv:2609.04528
-- **译文**：[works/arxiv-2609-04528-translation.md](../works/arxiv-2609-04528-translation.md)
-- **原文**：https://arxiv.org/abs/2609.04528
-- **核心内容**：
-  - **程序作为概念表示**：提出程序是概念通用表示的强候选者，满足模块化、抽象、状态变化、因果性、不确定性五个必要属性
-  - **两种表示范式**：(1) 概念作为程序实例集合（生成式规则、PCFG、贝叶斯推理）；(2) 概念作为相互依赖的程序（组合逻辑 S&K 组合子）
-  - **文献综述覆盖**：45篇文献，跨认知科学、AI、程序语言领域，涵盖2000-2021年代表性工作
-  - **理论基础**：形式语言理论、Kolmogorov复杂度、最小描述长度、贝叶斯程序学习、组合逻辑
-  - **应用案例**：Omniglot手写字符学习、Bongard视觉推理、数字概念网络、抽象视觉概念（ABA/Ring规则）
-  - **研究空白**：两种范式的结合（概率+组合逻辑）、表示与算法的纠缠、跨领域概念学习
-- **技术价值**：理论综述，为理解AI概念学习和程序合成提供认知科学视角，与神经符号AI、可解释性相关
-
-### 109. mostik.ai —— AI 模型间的潜在通信
-- **原标题**：mostik.ai — latent communication between AI models
-- **作者**：mostik.ai 团队
-- **日期**：2026-09-02
-- **类型**：技术博客
-- **来源**：mostik.ai
-- **译文**：[works/mostik-latent-comm-translation.md](../works/mostik-latent-comm-translation.md)
-- **原文**：https://mostik.ai/read-more
-- **核心创新**：
-  - **模型间潜在通信**：通过训练的桥梁（bridge）直接传递隐藏状态（hidden states），而非文本，实现低损耗模型协作
-  - **冻结模型架构**：两个模型权重保持冻结，仅训练连接它们的桥梁，利用已存在的表征空间几何结构
-  - **显著性能提升**：大模型（GLM-5.2, 753B）→ 小模型（Qwen-3.5, 4B），小模型性能提升 25%（困难任务提升 2 倍）
-  - **计算成本降低**：桥接对比等效中型模型计算量降低 2.5 倍，在所有测试点显示帕累托改进
-  - **理论基础**：引用可解释性研究（Hanna & Ameisen, Anthropic 团队），证明隐藏状态包含未显式输出的深层推理
-  - **应用场景**：低延迟服务（大模型预填充 + 小模型解码）、异步批处理、可观测性工具（干预传输状态）
-  - **未来方向**：蒸馏（训练期间的内部监督）、专业化（通过附加模块扩展大模型）、多模型协同训练
-- **技术价值**：A- 级（多模型协作新范式，填补仓库技术盲区，有实验验证但缺少学术级完整方法论）
-
-### 108. GraphMend：修复 PyTorch 2 中图断裂的代码转换技术
-- **原标题**：GraphMend: Code Transformations for Fixing Graph Breaks in PyTorch 2
-- **作者**：Savini Kashmira, Jayanaka L. Dantanarayana, Thamirawaran Sathiyalogeswaran, Krisztian Flautner, Lingjia Tang, Jason Mars
-- **日期**：2026-09-03
-- **类型**：学术论文
-- **来源**：arXiv:2509.16248
-- **译文**：[works/arxiv-2509-16248-translation.md](../works/arxiv-2509-16248-translation.md)
-- **原文**：https://arxiv.org/abs/2509.16248
-- **会议**：CGO 2027
-- **核心创新**：
-  - **源码级图断裂自动修复**：首次系统性解决 PyTorch 2 FX 图断裂问题，在 AST 层面而非字节码层面进行转换
-  - **三种自动化转换规则**：(1) 谓词化数据依赖控制流（重写为 torch.where）；(2) 图结尾延迟副作用（缓冲 print/logger 调用）；(3) 谓词化陷阱降低（torch._assert_async 替换 raise）
-  - **保守合法性分析**：基于 AST、CFG 和符号表的静态分析，仅在语义保持条件可静态确立时应用转换
-  - **Jaseci 编译框架集成**：利用 UniiR（统一中间表示）进行富语义分析，在字节码生成前重构代码
-  - **大规模实证研究**：调查 195 个 Hugging Face 模型，13.8% 存在图断裂（包括 T5、Whisper、BART、Phi-4 等广泛使用模型）
-  - **高修复率**：消除 147 个图断裂中的 107 个（73%），完全修复 21/27 模型
-  - **显著性能提升**：最高 26× 冷启动加速（平均 5×），最高 1.39× 稳态加速（RTX 3090/A40/H100）
-  - **服务框架兼容**：修复后的模型支持 torch.compile(fullgraph=True)，满足 vLLM/SGLang 的全图捕获要求
-  - **语义保持证明**：形式化证明每种转换规则的正确性，保持张量输出、可见状态、日志输出和异常
-- **技术价值**：A+ 级（编译器技术在深度学习系统的创新应用，解决真实生产问题，方法论完整，评估全面）
-
-### 107. MaxKernel：面向 TPU 的智能体化内核生成
-- **原标题**：MaxKernel: Agentic Kernel Generation for TPUs
-- **作者**：Shangkun Wang, Nina Cai, Charles Hong, Julian Walker, et al.
-- **日期**：2026-09-03
-- **类型**：学术论文
-- **来源**：arXiv:2609.04523
-- **译文**：[works/arxiv-2609-04523-translation.md](../works/arxiv-2609-04523-translation.md)
-- **原文**：https://arxiv.org/abs/2609.04523
-- **GitHub**：https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxKernel
-- **核心创新**：
-  - **多智能体内核生成框架**：首个针对 TPU 的多智能体系统，利用 LLM + 实时编译器反馈自动生成和优化硬件内核
-  - **三种编排范式**：(1) HITL（人在回路中）用于协作式设计；(2) Auto（自主循环）全自动优化；(3) Graph-based Search（基于图的搜索）全局设计空间探索
-  - **模块化子智能体架构**：专门的规划、实现、测试、自动调优、性能分析子智能体，与编译器流水线和 XProf 性能分析工具集成
-  - **RAG 知识存储**：动态检索硬件文档和框架规范，排除人工调优内核以评估智能体泛化能力
-  - **JaxBench 基准评估**：50 个多样化 TPU 内核任务，实现 1.58× 几何平均加速比（相比 XLA 基线）
-  - **超越人类专家**：在 8 个生产内核上，MaxKernel 达到 2.32× 加速比，超过人工手写内核的 2.02×
-  - **搜索算法对比**：并行搜索（深度优先，5 次迭代）vs 束搜索（广度优先，束宽 3），分析深度-广度权衡
-  - **SOTA 模型加速**：Qwen3-Next 训练步骤 4.70×，DeepSeek-V4 稀疏注意力预填充 7.85×，MLA v1 延迟降低 8.68%
-  - **开源框架**：完整代码和实验可复现，适用于 JAX/Pallas TPU 开发
-- **技术价值**：A+ 级（AI 智能体在编译器优化的突破性应用，系统设计完整，实验全面，性能超越人类专家）
-
-### 106. 面向内存高效 MoE 推理的缓存感知联合路由器适配
-- **原标题**：Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference
-- **作者**：Zhenhe Wu, Yaping Jin, Qinghua Xing, Hang Zhou, Wei He, Xianjie Wu, Xianfu Cheng, Jian Yang, Hanting Chen
-- **日期**：2026-09-04
-- **类型**：学术论文
-- **来源**：arXiv:2609.04895
-- **译文**：[works/arxiv-2609-04895-translation.md](../works/arxiv-2609-04895-translation.md)
-- **原文**：https://arxiv.org/abs/2609.04895
-- **核心创新**：
-  - 将 MoE 专家缓存管理从运行时调度问题重新定位为**模型侧的后训练算法问题**
-  - 提出两阶段缓存路由框架：**时序路由器**（仅更新模式，无主动加载）和**时空路由器**（增加预访问细化）
-  - **联合后训练**适配 MoE 骨干和辅助缓存路由器，同时保留原生 Top-K 专家选择规则
-  - 时序路由器：预测同层专家复用，访问后保留策略，零主动传输开销
-  - 时空路由器：利用因果前驱隐状态进行预访问缓存细化，有界的主动加载预算
-  - 在 Qwen3-30B 和 GPT-OSS-20B 上系统评估（GSM8K、MATH、CommonsenseQA）
-  - 相比最强基线 ProMoE：调整命中率提升 1.15–18.03 个点，传输量减少 4.6–53.3%（Qwen3）
-  - 详细消融研究：适配范围（auxiliary-only vs joint）、路由器组合、缓存容量、细化预算、损失权重
-  - 算法设计完整：包含共享访问后更新算法和完整时空路由器推理算法
-- **技术价值**：A 级（MoE 推理优化的创新视角，将缓存管理转为可学习的模型问题，方法论完整且实验充分）
-
-### 105. AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化
-- **原标题**：Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference
-- **作者**：Tanya Lenz
-- **日期**：2026-07-31
-- **类型**：技术博客
-- **来源**：NVIDIA Technical Blog
-- **译文**：[works/nvidia-codesign-attention-inference-translation.md](../works/nvidia-codesign-attention-inference-translation.md)
-- **原文**：https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/
-- **核心创新**：
-  - 系统性的 AI 模型-硬件协同设计方法论
-  - 分组大小 (G)、头维度 (Hsz)、序列长度的性能影响分析
-  - 基于 Roofline 模型的算术强度分析
-  - FlashAttention GEMM 形状详解
-  - 张量并行 (TP) 的限制与替代方案（ADP、KVP）
-  - 四条实用设计指南：优化 decode 效率、硬件对齐、KV 状态压缩、并行策略匹配
-- **技术价值**：A 级（推理优化方法论，与第 103 篇形成系列）
-
 ### 1. Kimi K3：开放前沿智能
 - **原标题**：KIMI K3: OPEN FRONTIER INTELLIGENCE
 - **作者**：Kimi 团队（月之暗面 Moonshot AI）
@@ -1157,7 +930,6 @@
   - 显著性能提升：100ms 延迟约束下，吞吐量提升 2.49×，能效提升 1.93×（vs HBM-only GPU）
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
-
 ### 50. FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速
 - **原标题**：FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
 - **作者**：Geraldo F. Oliveira, Arash Tavakkol, Xiangyu Zhu, Ahmet Caner Yüzügüler, Vamanan Arulchelvan, Lukas Cavigelli, Renzo Andri, Mohammad Sadrosadati, Jia Xinglei, Onur Mutlu, Zhou Ke, Shai Bergman, Ji Zhang（华为技术瑞士 AG、华为技术有限公司、ETH Zürich、HUST）
@@ -1177,7 +949,6 @@
   - 硬件成本可控：HBF die 面积增加 3.1%，base die 增加 3.9mm²（7nm 工艺）
   - 可靠性保证：幻影平面刷新使设备寿命在 10⁵ P/E cycles 下达 29 天（连续解码）至 0.8 年（10⁶ cycles）
 - **技术价值**：S 级（首个工作负载驱动的 HBF 推理系统，解决超大 LLM 单 GPU 部署难题，幻影平面刷新为闪存可靠性管理提供新范式，完整的问题识别-机制设计-实验验证闭环，HBF 商业化前夜的关键技术参考）
-
 
 ### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
 - **原标题**：TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting
@@ -1352,7 +1123,6 @@
   - 对 7 个治疗靶标的结合剂生成（BHRF1, SARS-CoV-2 RBD, IL-7Rα, PD-L1, TrkA, VEGF-A, TNFα）展示强预测亲和力
   - 模型开源：HuggingFace 公开发布（Omics42 平台，包括 Gene42 和 Chem42）
 - **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
-
 
 ### 61. OSWorld-Human：计算机使用代理效率基准测试
 - **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
@@ -1687,7 +1457,6 @@
   - 跨三代架构验证：34,000+ 内核实例在 Ampere/Hopper/Blackwell 上的严格验证
 - **技术价值**：S 级（首个支持当代 AI 工作负载的周期级 GPU 仿真器，系统性量化异步开销、chiplet NUMA 和多 GPU 瓶颈，为未来 GPU 架构设计提供不可替代的工具和洞察，填补仓库 GPU 微架构仿真空白）
 
-
 ### 79. 超快前沿推理：Cerebras 在 Hot Chips 2026 的深度技术解析
 - **原标题**：Ultrafast Frontier Inference: Cerebras Deep Dive at Hot Chips 2026
 - **作者**：Jessica Liu
@@ -1823,15 +1592,6 @@
   - 高稀疏性：平均 82%（δ=5）和 73%（δ=7）稀疏度，无精度损失
   - 跨架构泛化：Qwen2.5-7B 上 RULER 85.90 / LongBench 30.11，优于所有基线
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
-
-
-## 🔍 观察项 / 候选材料（不计入 115 篇）
-
-| 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
-|---|---|---|---|---|
-| LLaDA 2.2：全球首个 Agentic 扩散模型 | 科技报道 | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
-| DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。 | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md) |
-| OpenAI GPT-5.6 自我进化技术 | 科技报道 | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md) |
 
 ### 86. DynaNDE: 面向批处理 MoE 推理的动态近数据专家调度
 - **原标题**：DynaNDE: Dynamic Near-Data Expert Scheduling for Batched MoE Inference
@@ -2222,3 +1982,223 @@
   - 包含 6 张性能曲线（帕累托前沿、GEMM 吞吐量、注意力 TFLOPS、运行时间阶梯、AL 与 D 关系）
   - 提供完整工具链：NVIDIA Model Optimizer（EAGLE-3/DFlash/DSpark 训练示例）、SPEED-Bench（基准测试）、TensorRT-LLM（草稿开销量化）
 - **技术价值**：A+ 级（协同设计系列完结篇，推测解码的系统性工程化指南，量化关联 AL/草稿长度/硬件特性，从 GEMM tile 对齐到草稿机制训练成本的完整决策框架）
+
+### 105. AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化
+- **原标题**：Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference
+- **作者**：Tanya Lenz
+- **日期**：2026-07-31
+- **类型**：技术博客
+- **来源**：NVIDIA Technical Blog
+- **译文**：[works/nvidia-codesign-attention-inference-translation.md](../works/nvidia-codesign-attention-inference-translation.md)
+- **原文**：https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference/
+- **核心创新**：
+  - 系统性的 AI 模型-硬件协同设计方法论
+  - 分组大小 (G)、头维度 (Hsz)、序列长度的性能影响分析
+  - 基于 Roofline 模型的算术强度分析
+  - FlashAttention GEMM 形状详解
+  - 张量并行 (TP) 的限制与替代方案（ADP、KVP）
+  - 四条实用设计指南：优化 decode 效率、硬件对齐、KV 状态压缩、并行策略匹配
+- **技术价值**：A 级（推理优化方法论，与第 103 篇形成系列）
+
+### 106. 面向内存高效 MoE 推理的缓存感知联合路由器适配
+- **原标题**：Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference
+- **作者**：Zhenhe Wu, Yaping Jin, Qinghua Xing, Hang Zhou, Wei He, Xianjie Wu, Xianfu Cheng, Jian Yang, Hanting Chen
+- **日期**：2026-09-04
+- **类型**：学术论文
+- **来源**：arXiv:2609.04895
+- **译文**：[works/arxiv-2609-04895-translation.md](../works/arxiv-2609-04895-translation.md)
+- **原文**：https://arxiv.org/abs/2609.04895
+- **核心创新**：
+  - 将 MoE 专家缓存管理从运行时调度问题重新定位为**模型侧的后训练算法问题**
+  - 提出两阶段缓存路由框架：**时序路由器**（仅更新模式，无主动加载）和**时空路由器**（增加预访问细化）
+  - **联合后训练**适配 MoE 骨干和辅助缓存路由器，同时保留原生 Top-K 专家选择规则
+  - 时序路由器：预测同层专家复用，访问后保留策略，零主动传输开销
+  - 时空路由器：利用因果前驱隐状态进行预访问缓存细化，有界的主动加载预算
+  - 在 Qwen3-30B 和 GPT-OSS-20B 上系统评估（GSM8K、MATH、CommonsenseQA）
+  - 相比最强基线 ProMoE：调整命中率提升 1.15–18.03 个点，传输量减少 4.6–53.3%（Qwen3）
+  - 详细消融研究：适配范围（auxiliary-only vs joint）、路由器组合、缓存容量、细化预算、损失权重
+  - 算法设计完整：包含共享访问后更新算法和完整时空路由器推理算法
+- **技术价值**：A 级（MoE 推理优化的创新视角，将缓存管理转为可学习的模型问题，方法论完整且实验充分）
+
+### 107. MaxKernel：面向 TPU 的智能体化内核生成
+- **原标题**：MaxKernel: Agentic Kernel Generation for TPUs
+- **作者**：Shangkun Wang, Nina Cai, Charles Hong, Julian Walker, et al.
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2609.04523
+- **译文**：[works/arxiv-2609-04523-translation.md](../works/arxiv-2609-04523-translation.md)
+- **原文**：https://arxiv.org/abs/2609.04523
+- **GitHub**：https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxKernel
+- **核心创新**：
+  - **多智能体内核生成框架**：首个针对 TPU 的多智能体系统，利用 LLM + 实时编译器反馈自动生成和优化硬件内核
+  - **三种编排范式**：(1) HITL（人在回路中）用于协作式设计；(2) Auto（自主循环）全自动优化；(3) Graph-based Search（基于图的搜索）全局设计空间探索
+  - **模块化子智能体架构**：专门的规划、实现、测试、自动调优、性能分析子智能体，与编译器流水线和 XProf 性能分析工具集成
+  - **RAG 知识存储**：动态检索硬件文档和框架规范，排除人工调优内核以评估智能体泛化能力
+  - **JaxBench 基准评估**：50 个多样化 TPU 内核任务，实现 1.58× 几何平均加速比（相比 XLA 基线）
+  - **超越人类专家**：在 8 个生产内核上，MaxKernel 达到 2.32× 加速比，超过人工手写内核的 2.02×
+  - **搜索算法对比**：并行搜索（深度优先，5 次迭代）vs 束搜索（广度优先，束宽 3），分析深度-广度权衡
+  - **SOTA 模型加速**：Qwen3-Next 训练步骤 4.70×，DeepSeek-V4 稀疏注意力预填充 7.85×，MLA v1 延迟降低 8.68%
+  - **开源框架**：完整代码和实验可复现，适用于 JAX/Pallas TPU 开发
+- **技术价值**：A+ 级（AI 智能体在编译器优化的突破性应用，系统设计完整，实验全面，性能超越人类专家）
+
+### 108. GraphMend：修复 PyTorch 2 中图断裂的代码转换技术
+- **原标题**：GraphMend: Code Transformations for Fixing Graph Breaks in PyTorch 2
+- **作者**：Savini Kashmira, Jayanaka L. Dantanarayana, Thamirawaran Sathiyalogeswaran, Krisztian Flautner, Lingjia Tang, Jason Mars
+- **日期**：2026-09-03
+- **类型**：学术论文
+- **来源**：arXiv:2509.16248
+- **译文**：[works/arxiv-2509-16248-translation.md](../works/arxiv-2509-16248-translation.md)
+- **原文**：https://arxiv.org/abs/2509.16248
+- **会议**：CGO 2027
+- **核心创新**：
+  - **源码级图断裂自动修复**：首次系统性解决 PyTorch 2 FX 图断裂问题，在 AST 层面而非字节码层面进行转换
+  - **三种自动化转换规则**：(1) 谓词化数据依赖控制流（重写为 torch.where）；(2) 图结尾延迟副作用（缓冲 print/logger 调用）；(3) 谓词化陷阱降低（torch._assert_async 替换 raise）
+  - **保守合法性分析**：基于 AST、CFG 和符号表的静态分析，仅在语义保持条件可静态确立时应用转换
+  - **Jaseci 编译框架集成**：利用 UniiR（统一中间表示）进行富语义分析，在字节码生成前重构代码
+  - **大规模实证研究**：调查 195 个 Hugging Face 模型，13.8% 存在图断裂（包括 T5、Whisper、BART、Phi-4 等广泛使用模型）
+  - **高修复率**：消除 147 个图断裂中的 107 个（73%），完全修复 21/27 模型
+  - **显著性能提升**：最高 26× 冷启动加速（平均 5×），最高 1.39× 稳态加速（RTX 3090/A40/H100）
+  - **服务框架兼容**：修复后的模型支持 torch.compile(fullgraph=True)，满足 vLLM/SGLang 的全图捕获要求
+  - **语义保持证明**：形式化证明每种转换规则的正确性，保持张量输出、可见状态、日志输出和异常
+- **技术价值**：A+ 级（编译器技术在深度学习系统的创新应用，解决真实生产问题，方法论完整，评估全面）
+
+### 109. mostik.ai —— AI 模型间的潜在通信
+- **原标题**：mostik.ai — latent communication between AI models
+- **作者**：mostik.ai 团队
+- **日期**：2026-09-02
+- **类型**：技术博客
+- **来源**：mostik.ai
+- **译文**：[works/mostik-latent-comm-translation.md](../works/mostik-latent-comm-translation.md)
+- **原文**：https://mostik.ai/read-more
+- **核心创新**：
+  - **模型间潜在通信**：通过训练的桥梁（bridge）直接传递隐藏状态（hidden states），而非文本，实现低损耗模型协作
+  - **冻结模型架构**：两个模型权重保持冻结，仅训练连接它们的桥梁，利用已存在的表征空间几何结构
+  - **显著性能提升**：大模型（GLM-5.2, 753B）→ 小模型（Qwen-3.5, 4B），小模型性能提升 25%（困难任务提升 2 倍）
+  - **计算成本降低**：桥接对比等效中型模型计算量降低 2.5 倍，在所有测试点显示帕累托改进
+  - **理论基础**：引用可解释性研究（Hanna & Ameisen, Anthropic 团队），证明隐藏状态包含未显式输出的深层推理
+  - **应用场景**：低延迟服务（大模型预填充 + 小模型解码）、异步批处理、可观测性工具（干预传输状态）
+  - **未来方向**：蒸馏（训练期间的内部监督）、专业化（通过附加模块扩展大模型）、多模型协同训练
+- **技术价值**：A- 级（多模型协作新范式，填补仓库技术盲区，有实验验证但缺少学术级完整方法论）
+
+### 110. 迈向概念的通用语言：综述
+- **原标题**：Towards a universal language of concepts: A survey
+- **作者**：Aishni Parab
+- **日期**：2026-09-03
+- **类型**：学术综述论文
+- **来源**：arXiv:2609.04528
+- **译文**：[works/arxiv-2609-04528-translation.md](../works/arxiv-2609-04528-translation.md)
+- **原文**：https://arxiv.org/abs/2609.04528
+- **核心内容**：
+  - **程序作为概念表示**：提出程序是概念通用表示的强候选者，满足模块化、抽象、状态变化、因果性、不确定性五个必要属性
+  - **两种表示范式**：(1) 概念作为程序实例集合（生成式规则、PCFG、贝叶斯推理）；(2) 概念作为相互依赖的程序（组合逻辑 S&K 组合子）
+  - **文献综述覆盖**：45篇文献，跨认知科学、AI、程序语言领域，涵盖2000-2021年代表性工作
+  - **理论基础**：形式语言理论、Kolmogorov复杂度、最小描述长度、贝叶斯程序学习、组合逻辑
+  - **应用案例**：Omniglot手写字符学习、Bongard视觉推理、数字概念网络、抽象视觉概念（ABA/Ring规则）
+  - **研究空白**：两种范式的结合（概率+组合逻辑）、表示与算法的纠缠、跨领域概念学习
+- **技术价值**：理论综述，为理解AI概念学习和程序合成提供认知科学视角，与神经符号AI、可解释性相关
+
+### 111. 指令蒸馏：文本指令作为视觉示例
+- **原标题**：Instruction Distillation: Text Instructions as Visual Examples
+- **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
+- **日期**：2026-08-27
+- **类型**：学术论文
+- **来源**：arXiv:2608.28696
+- **译文**：[works/arxiv-2608-28696-translation.md](../works/arxiv-2608-28696-translation.md)
+- **原文**：https://arxiv.org/abs/2608.28696
+- **核心创新**：
+  - **指令蒸馏方法**：用 MLLM 自身为每张训练图像生成结构化文本指令，在推理时替代图像作为上下文示例
+  - **逐图像生成**：为每张图像（而非每个类别）生成指令，保留类内视觉多样性，每条指令包含通用外观线索、判别性特征、常见混淆点
+  - **推理成本优化**：每条指令约 95 token vs 每张图像约 550 token，在 K=5 时减少 2.9× token、降低 3.3× 推理延迟
+  - **准确率保持或提升**：在 7 个细粒度分类基准上，K=1 时匹配或超越图像 ICL，EuroSAT 上获得 +57.9% 增益
+  - **混合配置互补性**：P3（图像为主+指令辅助）和 P4（指令为主+图像辅助）证明视觉和文本 ICL 信号互补
+  - **系统性实验**：2 个 MLLM 主干（Gemma-3-4B-IT, Qwen2.5-VL-7B）× 7 个数据集 × 5 种推理配置（P0-P4）
+  - **可扩展性**：指令 ICL 可扩展到 K=25，在图像 ICL 于 K=5 耗尽的 token 预算内
+- **技术价值**：多模态 LLM 推理优化新方向，通过离线指令生成降低在线推理成本，兼顾效率与准确率
+
+### 112. 面向自然语言形式化的分层一致性蒸馏
+- **原标题**：Stratified Consistency Distillation for Natural Language Formalization
+- **作者**：Zhichao Hou, Ferhat Erata, Joe Lilien, MohamadAli Torkamani
+- **日期**：2026-08-31
+- **类型**：学术论文
+- **来源**：arXiv:2608.30258
+- **译文**：[works/arxiv-2608-30258-translation.md](../works/arxiv-2608-30258-translation.md)
+- **原文**：https://arxiv.org/abs/2608.30258
+- **核心创新**：
+  - **分层一致性蒸馏（SCD）**：基于语义等价性聚类和熵分层的知识蒸馏策略，将前沿 LLM 的逻辑翻译能力迁移到小型模型
+  - **符号语义熵**：扩展语义熵概念到符号推理，通过 Z3 求解器验证逻辑等价性进行聚类，熵水平决定伪标签选择策略
+  - **三层选择策略**：低熵用多数投票、中熵用 LLM-as-a-Judge、高熵进行合一或弃权，根据不确定性分配监督信号
+  - **合成数据生成**：从策略文档自动提取规则，生成自然语言-SMT-LIB 训练对，无需人工标注
+  - **性能提升**：FOLIO 数据集 Pass@10 从 21.875% 提升至 55.208%，超越 14B 参数基线，推理延迟降低 4 倍
+  - **评测体系**：二元等价性检查（Z3）+ 连续相似度评分（Egglog 反合一），全面评估逻辑翻译质量
+- **技术价值**：神经符号推理与知识蒸馏结合，为自然语言形式化验证提供可扩展方案，探索 LLM 在形式化逻辑领域的应用
+
+### 113. 超越语言的推理：潜在思维链推理综述
+- **原标题**：Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning
+- **作者**：Xinghao Chen, Anhao Zhao, Heming Xia, Xuan Lu, Hanlin Wang, Yanjun Chen, Wei Zhang, Jian Wang, Wenjie Li, Xiaoyu Shen
+- **日期**：2026-08-31
+- **类型**：学术综述论文
+- **来源**：arXiv:2505.16782v3
+- **译文**：[works/2505-16782-translation.md](../works/2505-16782-translation.md)
+- **原文**：https://arxiv.org/abs/2505.16782
+- **核心内容**：
+  - **潜在思维链（Latent CoT）范式**：将推理过程从显式语言token转移到连续潜在空间，解决传统CoT的表达冗余性和语义瓶颈问题
+  - **系统分类体系**：首个统一的Latent CoT分类法，分为token层面水平方法（§3）和layer层面垂直方法（§4）两大类
+  - **Token层面方法**：表示初始化（隐藏状态/加权嵌入/特殊向量）、模型优化（预训练/后训练：SFT与RL）、推理探索（序列扩展/并行扩展）
+  - **Layer层面方法**：通过循环应用层实现"思考后说话"机制，分为编码器型（RELAY、HRM）和解码器型（CoTFormer、Huginn等）
+  - **代表性方法综述**：涵盖50+篇相关论文，包括Coconut、CODI、LatentSeek、System-1.5 Reasoning、PCCoT、KaVa等
+  - **性能与效率对比**：表1总结代表性方法在GSM8K上的准确率与计算效率（token数、前向传递次数）
+  - **内部机制分析**：行为观察（深度计算vs模型规模）、实证分析（隐藏状态动态）、理论分析（推理容量）
+  - **应用场景**：多模态推理与生成（Heima、LatentLM）、信息检索与推荐（SSR、ReaRec）、其他领域（辩论、情感识别、自动驾驶）
+  - **挑战与未来方向**：训练不稳定性、泛化困难、可解释性缺失；未来探索替代架构、训练方法、智能体系统
+- **技术价值**：首个系统性Latent CoT综述，填补大模型推理技术空白，为该领域提供完整的方法论框架和研究路线图
+
+### 114. 触发思维链：通过大语言模型中的潜在特征干预
+- **原标题**：Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
+- **作者**：Zhenghao He, Guangzhi Xiong, Bohan Liu, Sanchit Sinha, Aidong Zhang（弗吉尼亚大学）
+- **日期**：2026-01-12（v1）/ 2026-08-31（v2）
+- **类型**：学术论文
+- **来源**：arXiv:2601.08058
+- **译文**：[works/arxiv-2601-08058-translation.md](../works/arxiv-2601-08058-translation.md)
+- **原文**：https://arxiv.org/abs/2601.08058
+- **代码**：https://github.com/Zhenghao-He/LatentCoT
+- **核心创新**：
+  - **根本问题**：证明 CoT 提示并非触发多步推理的唯一机制，只是激活潜在推理能力的途径之一
+  - **两阶段框架**：用 SAE 稀疏特征将激活分解为解耦潜在特征，通过差分分析（CoT vs 直接提示的 |Δz|）发现候选特征，再加性干预进行因果验证
+  - **稀疏引导优于稠密引导**：SAE 稀疏特征引导在所有模型上显著优于稠密引导（dense steering），Qwen3 上稠密引导完全失效而稀疏引导大幅提升（34.5%→60.0%），凸显解耦表征必要性
+  - **首生成步单特征引导**：仅引导 1 个或少数特征即可在直接提示下诱导推理，接近 CoT 准确率且输出更短（LLaMA-3.1-8B GSM8K：Direct 24.5% → Steered 73.3% vs CoT 79.3%）
+  - **残差注入方案**：注入解码引导表征与原始重构之差，规避 SAE 重构偏差，实现局部化干预
+  - **抑制实验的因果证据**：抑制 top-25 特征使 CoT 性能大幅下降（GSM8K 61.1%→12.1%，BBH 98.8%→62.8%），且生成长度不坍缩——证明长文本生成不等于可靠推理
+  - **与措辞/格式无关**：pseudo-CoT（只模仿格式不推理）激活低于直接提示，跨提示（Think/Explain/Solve carefully）泛化一致
+  - **模式信号诠释**：特征激活与"是否进入推理模式"强相关（point-biserial r=0.14, p=0.006），与答案正确性无关——引导是触发开关而非质量精炼
+  - **跨数据集部分共享**：从 GSM8K/GPQA/BBH 独立识别的特征集 Jaccard 重叠 0.09–0.28，GPQA 特征可迁移到 GSM8K/BBH 但无法提升 GPQA 本身
+  - **系统验证**：6 个模型（LLaMA-3/Qwen-3/Gemma-3，最高 70B）× 3 基准（GSM8K/GPQA/BBH），并扩展到 DeepSeek-R1-Distill-Llama-8B（GSM8K 36.8%→74.8%）
+- **技术价值**：A+ 级（首次用 SAE 稀疏特征因果触发 CoT 推理，直接回答"CoT 是否唯一机制"这一根本问题，因果证据链完整，填补仓库"SAE 可解释性 × 推理机制"盲区，与 #113、#7 呼应）
+
+### 115. 智能体式思维链引导：面向高效且可控的大语言模型推理
+- **原标题**：Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning
+- **作者**：Yu Xia, Zhouhang Xie, Xin Xu, Byungkyu Kang, Prarit Lamba, Xiang Gao, Julian McAuley（加州大学圣地亚哥分校 / Intuit）
+- **日期**：2026-06-02（v1）/ 2026-08-30（v2）
+- **类型**：学术论文（EMNLP 2026 Findings）
+- **来源**：arXiv:2606.03965v2
+- **译文**：[works/arxiv-2606-03965-translation.md](../works/arxiv-2606-03965-translation.md)
+- **原文**：https://arxiv.org/abs/2606.03965
+- **代码**：https://github.com/Andree-9/ACTS
+- **核心创新**：
+  - **策略级推理引导**：把高效推理的控制面从"全局长度控制"升级为逐步引导"模型如何思考"——控制器智能体在推理时逐步引导冻结推理器，动作为高层推理策略 + 自由形式引导短语
+  - **MDP 形式化**：将预算约束下的推理引导建模为马尔可夫决策过程（状态 = 引导历史，动作 = (策略, 引导短语)，奖励 = 正确性 × 预算利用）
+  - **合成引导轨迹**：从 OpenR1-Math + DeepSeek-R1 轨迹分割步骤、用 Qwen3-32B 标注策略并抽取开头短语，构造 17,277 条引导轨迹（多预算增强）
+  - **两阶段训练**：行为初始化 SFT（4B 控制器）→ 预算条件奖励塑形 GRPO，非对称惩罚过度思考与过早终止
+  - **异步双服务推理**：控制器与推理器作为独立 SGLang 服务器异步通信，吞吐接近直接推理（Qwen3-8B 上相差 1% 以内）
+  - **高效可控**：3 推理器 × 5 基准，Qwen3-8B 上仅落后 Vanilla 0.2–2.7 点而省 20–37% token；预算扫描给出平滑单调的准确率—token 权衡
+  - **可解释节省**：DeepSeek-R1-7B 上 28% 节省来自"挽救"（错→对），Qwen3-8B 上 42% 来自"缩短"，退化 <5%
+  - **跨模型/领域泛化**：仅用 DeepSeek-R1 数学轨迹训练的控制器，无需再训练即可迁移到 Qwen3-8B、GPQA 科学问答、Llama-3.1-Nemotron-Nano-8B
+- **技术价值**：A 级（提出"策略级推理引导"这一新的控制面，MDP 建模 + 合成轨迹 + SFT + GRPO 方法闭环，实验充分、工程可复现，填补仓库"推理时策略级控制 × 预算感知高效推理"盲区，与 #113/#114 的潜在推理视角互补）
+
+
+## 🔍 观察项 / 候选材料（不计入 115 篇）
+
+| 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
+|---|---|---|---|---|
+| LLaDA 2.2：全球首个 Agentic 扩散模型 | 科技报道 | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
+| DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。 | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md) |
+| OpenAI GPT-5.6 自我进化技术 | 科技报道 | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md) |
