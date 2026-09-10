@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（116 篇）
+### 翻译作品（117 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 掩码蒸馏：将思维链内化进语言模型 | 学术论文 | 2026-06-18 | [works/arxiv-2607-22629-translation.md](works/arxiv-2607-22629-translation.md) |
 | Prefilling-dLLM：面向扩散语言模型长上下文推理的预测性预填充 | 学术论文 | 2026-06-09 | [works/arxiv-2606-10537-translation.md](works/arxiv-2606-10537-translation.md) |
 | 智能体式思维链引导：面向高效且可控的大语言模型推理 | 学术论文 | 2026-06-02 | [works/arxiv-2606-03965-translation.md](works/arxiv-2606-03965-translation.md) |
 | 触发思维链：通过大语言模型中的潜在特征干预 | 学术论文 | 2026-01-12 | [works/arxiv-2601-08058-translation.md](works/arxiv-2601-08058-translation.md) |
