@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（118 篇）
+### 翻译作品（119 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 从 AGI 到 ASI | 研究报告 | 2026-06-10 | [works/from-agi-to-asi-translation.md](works/from-agi-to-asi-translation.md) |
 | 停止向量：将因果 steering 干预内化以实现高效推理 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28859-translation.md](works/arxiv-2608-28859-translation.md) |
 | 掩码蒸馏：将思维链内化进语言模型 | 学术论文 | 2026-06-18 | [works/arxiv-2607-22629-translation.md](works/arxiv-2607-22629-translation.md) |
 | Prefilling-dLLM：面向扩散语言模型长上下文推理的预测性预填充 | 学术论文 | 2026-06-09 | [works/arxiv-2606-10537-translation.md](works/arxiv-2606-10537-translation.md) |
