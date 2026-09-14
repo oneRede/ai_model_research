@@ -1,5 +1,1 @@
-#!/usr/bin/env sh
-set -eu
-
-script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-exec bun "$script_dir/lib/cli.ts" "$@"
+baoyu-fetch <url> --output ./translate/2609.11299/source.md --download-media --headless --timeout 30000
