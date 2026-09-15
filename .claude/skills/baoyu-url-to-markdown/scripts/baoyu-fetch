@@ -1,7 +1,5 @@
-#!/bin/bash
-export BAOYU_URL="$1"
-shift
-export BAOYU_OUTPUT=$(eval $1 | sed -n 's/--output=\\([^ ]*\\).*/\\1/p')
+#!/usr/bin/env sh
+set -eu
 
-cd /Users/rede/Git/deep_analysis/ai_model_research/.claude/skills/baoyu-url-to-markdown/scripts/lib
-bun run lib/commands/convert.ts "$BAOYU_URL" --output "$BAOYU_OUTPUT" 2>&1 | tail -3
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec bun "$script_dir/lib/cli.ts" "$@"
