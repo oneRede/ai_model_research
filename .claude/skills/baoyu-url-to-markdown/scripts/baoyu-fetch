@@ -1,1 +1,7 @@
-baoyu-fetch <url> --output ./translate/2609.11299/source.md --download-media --headless --timeout 30000
+#!/bin/bash
+export BAOYU_URL="$1"
+shift
+export BAOYU_OUTPUT=$(eval $1 | sed -n 's/--output=\\([^ ]*\\).*/\\1/p')
+
+cd /Users/rede/Git/deep_analysis/ai_model_research/.claude/skills/baoyu-url-to-markdown/scripts/lib
+bun run lib/commands/convert.ts "$BAOYU_URL" --output "$BAOYU_OUTPUT" 2>&1 | tail -3
