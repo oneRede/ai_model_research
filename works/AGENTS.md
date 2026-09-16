@@ -50,6 +50,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | cerebras-disaggregated-inference-translation.md | Disaggregated Inference | Cerebras Blog | 推理架构与硬件优化 |
 | osdi26-kim-donghwan-translation.md | Cocoon: A System Architecture for Differentially Private Training with Correlated Noises | USENIX OSDI 2026 | 差分隐私训练系统架构 |
 | arxiv-2609-06396-translation.md | MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves | arXiv:2609.06396 | 递归自我改进 / 自演化智能体 |
+| arxiv-2608-21891-translation.md | Mie Optical Computing | arXiv:2608.21891 | 光计算 / 紧凑光学神经网络架构 |
 
 ## 作品方向参考
 
