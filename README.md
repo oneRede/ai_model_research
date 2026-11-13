@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（122 篇）
+### 翻译作品（123 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 揭开 NVIDIA 剖析器隐藏的信息：快速准确的 GPU 解析性能建模 | 学术论文 | 2026-11-10 | [works/arxiv-2611-13762-translation.md](works/arxiv-2611-13762-translation.md) |
 | 面向张量内核的可重定向编译：基于统一布局抽象 | 学术论文 | 2026-11-10 | [works/arxiv-2611-13741-translation.md](works/arxiv-2611-13741-translation.md) |
 | 从 AGI 到 ASI | 研究报告 | 2026-06-10 | [works/from-agi-to-asi-translation.md](works/from-agi-to-asi-translation.md) |
 | 停止向量：将因果 steering 干预内化以实现高效推理 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28859-translation.md](works/arxiv-2608-28859-translation.md) |

@@ -52,6 +52,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2609-06396-translation.md | MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves | arXiv:2609.06396 | 递归自我改进 / 自演化智能体 |
 | arxiv-2608-21891-translation.md | Mie Optical Computing | arXiv:2608.21891 | 光计算 / 紧凑光学神经网络架构 |
 | arxiv-2611-13741-translation.md | Retargetable Compilation for Tensor Kernels via a Unified Layout Abstraction | arXiv:2611.13741 | 可重定向编译 / 指令布局代数 / 内核生成 |
+| arxiv-2611-13762-translation.md | Exploiting What NVIDIA Profilers Hide: Fast and Accurate Analytical GPU Performance Modeling | arXiv:2611.13762 | GPU 性能建模 / 剖析器 / 设计空间探索 |
 
 ## 作品方向参考
 
