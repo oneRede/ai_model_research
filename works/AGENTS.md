@@ -55,6 +55,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2611-13762-translation.md | Exploiting What NVIDIA Profilers Hide: Fast and Accurate Analytical GPU Performance Modeling | arXiv:2611.13762 | GPU 性能建模 / 剖析器 / 设计空间探索 |
 | arxiv-2611-13860-translation.md | Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation | arXiv:2611.13860 | GPU 存储层次 / 微体系结构逆向 / 模拟器保真度 |
 | arxiv-2610-38851-translation.md | Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training | arXiv:2610.38851 | 学习型奖励 / 对抗式后训练 / 科学写作生成 |
+| arxiv-2602-00282-translation.md | Constrained Bilevel Reinforcement Learning via Approximate Lower-Level Responses | arXiv:2602.00282 | 约束双层优化 / 随机编码超梯度 / 非渐近复杂度 |
 
 ## 作品方向参考
 
