@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（126 篇）
+### 翻译作品（127 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| TIDE：熵门控有界偏差下的 token 级信用分配 | 学术论文 | 2026-11-12 | [works/arxiv-2605-03327-translation.md](works/arxiv-2605-03327-translation.md) |
 | 通过近似下层响应求解约束双层强化学习 | 学术论文 | 2026-11-12 | [works/arxiv-2602-00282-translation.md](works/arxiv-2602-00282-translation.md) |
 | 仅凭参考样本学会推理：面向现代 LLM 后训练的强化对抗学习 | 学术论文 | 2026-11-10 | [works/arxiv-2610-38851-translation.md](works/arxiv-2610-38851-translation.md) |
 | 揭开现代 NVIDIA GPU 的存储层次：面向精确模拟 | 学术论文 | 2026-11-10 | [works/arxiv-2611-13860-translation.md](works/arxiv-2611-13860-translation.md) |

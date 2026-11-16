@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2605-03327-translation.md | TIDE: Token-Level Credit Assignment via Entropy-Gated Bounded Deviation | arXiv:2605.03327 | 强化学习后训练 / 信用分配 |
 | from-agi-to-asi-translation.md | From AGI to ASI | arXiv:2606.12683 | AGI/ASI 与超级智能 / AI 安全与治理 |
 | arxiv-2608-28859-translation.md | The Halt Vector: Internalizing a Causal Steering Intervention for Efficient Reasoning | arXiv:2608.28859 | 可解释性 / 推理优化 |
 | arxiv-2607-22629-translation.md | Masked Distillation: Internalizing the Chain-of-Thought in Language Models | arXiv:2607.22629 | 知识蒸馏 / 推理优化 |
