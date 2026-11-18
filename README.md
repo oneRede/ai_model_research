@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（127 篇）
+### 翻译作品（128 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| Cerebras 正式发布分离式推理：GPU 做预填充，晶圆级芯片做解码 | 技术博客 | 2026-11-17 | [works/cerebras-launches-disaggregated-inference-translation.md](works/cerebras-launches-disaggregated-inference-translation.md) |
 | TIDE：熵门控有界偏差下的 token 级信用分配 | 学术论文 | 2026-11-12 | [works/arxiv-2605-03327-translation.md](works/arxiv-2605-03327-translation.md) |
 | 通过近似下层响应求解约束双层强化学习 | 学术论文 | 2026-11-12 | [works/arxiv-2602-00282-translation.md](works/arxiv-2602-00282-translation.md) |
 | 仅凭参考样本学会推理：面向现代 LLM 后训练的强化对抗学习 | 学术论文 | 2026-11-10 | [works/arxiv-2610-38851-translation.md](works/arxiv-2610-38851-translation.md) |
