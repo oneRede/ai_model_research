@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（129 篇）
+### 翻译作品（130 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| NAQsim：面向快速、空间高效的中性原子量子计算全栈架构仿真框架 | 学术论文（量子计算体系结构支线，非 AI 模型） | 2026-09-13 | [works/arxiv-2609-14478-translation.md](works/arxiv-2609-14478-translation.md) |
 | 在通用硅光芯片上同时实现光谱测量与可编程滤波 | 学术论文 | 2026-11-18 | [works/arxiv-2611-23667-translation.md](works/arxiv-2611-23667-translation.md) |
 | Cerebras 正式发布分离式推理：GPU 做预填充，晶圆级芯片做解码 | 技术博客 | 2026-11-17 | [works/cerebras-launches-disaggregated-inference-translation.md](works/cerebras-launches-disaggregated-inference-translation.md) |
 | TIDE：熵门控有界偏差下的 token 级信用分配 | 学术论文 | 2026-11-12 | [works/arxiv-2605-03327-translation.md](works/arxiv-2605-03327-translation.md) |
