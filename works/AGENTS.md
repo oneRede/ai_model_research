@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| designing-efficient-quantum-circuits-translation.md | Designing more efficient quantum circuits with Claude | Anthropic Research | 模型能力边界 / AI for Science / 量子电路自主设计 |
 | claude-shaped-science-translation.md | Claude-shaped science | Anthropic Research（客座文章） | 智能体式 AI / 科研 harness / 模型能力边界 |
 | arxiv-2609-14478-translation.md | NAQsim: Full-Stack Architecture Simulation Framework for Fast and Space-Efficient Neutral Atom Quantum Computing | arXiv:2609.14478 | 中性原子量子计算 / 全栈架构仿真 / 体系结构协同优化（非 AI 模型支线） |
 | arxiv-2611-23667-translation.md | Simultaneous Spectral Measurement and Programmable Filtering on a Universal Silicon Photonic Chip | arXiv:2611.23667 | 硅光子 / 重建式光谱仪 / 可编程滤波 |

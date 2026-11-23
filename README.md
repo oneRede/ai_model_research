@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（131 篇）
+### 翻译作品（132 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 用 Claude 设计更高效的量子电路 | 研究博客（模型能力边界 / AI for Science） | 2026-10-16 | [works/designing-efficient-quantum-circuits-translation.md](works/designing-efficient-quantum-circuits-translation.md) |
 | Claude 形状的科学：让 AI 去找适合 AI 的问题 | 研究随笔（智能体工程 / 能力边界） | 2026-10-01 | [works/claude-shaped-science-translation.md](works/claude-shaped-science-translation.md) |
 | NAQsim：面向快速、空间高效的中性原子量子计算全栈架构仿真框架 | 学术论文（量子计算体系结构支线，非 AI 模型） | 2026-09-13 | [works/arxiv-2609-14478-translation.md](works/arxiv-2609-14478-translation.md) |
 | 在通用硅光芯片上同时实现光谱测量与可编程滤波 | 学术论文 | 2026-11-18 | [works/arxiv-2611-23667-translation.md](works/arxiv-2611-23667-translation.md) |
