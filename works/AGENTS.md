@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| nvfp4-attention-register-recycling-translation.md | How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling | NVIDIA Developer Blog | NVFP4 注意力 / kernel 调度 / 寄存器回收 / SM120 |
 | why-photonic-design-system-level-challenge-translation.md | Why Photonic Design Is Becoming a System-Level Challenge | Semiconductor Engineering（Keysight 厂商博客） | 光电子 / 光链路系统级仿真 / VCSEL 多模链路 |
 | openai-gpt6-protein-design-translation.md | GPT-6 models demonstrate intrinsic protein-design capabilities | OpenAI | AI for Science / 蛋白质设计 / 通用模型 vs 专用模型 |
 | provable-inference-translation.md | Progress on provable inference for large language models | Anthropic Research | zkSNARK 推理证明 / 形式化验证 / 模型可验证性 |

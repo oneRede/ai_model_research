@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：138 篇文章**。最近一次同步：2026-11-28。
+> **当前规模：139 篇文章**。最近一次同步：2026-11-28。
 ---
 
 ## 📚 文章索引
@@ -2619,7 +2619,25 @@
   - **边界与局限**：研究原型而非同行评议，性能全部自报、无第三方复现；比较基线为 FP8 而证明用 4-bit，精度不同档；证明只覆盖**整数权重模型 + 贪婪解码**（浮点实现或采样解码会在某处偏离，不再匹配被证明的计算）；隐藏的是权重而非架构；侧信道（如出证明耗时）未处理；上下文仅 1,024 token，与前沿模型数十万至百万级差距明显；快可执行代码本身无形式保证（Lean、论文、代码三者一致性未证明）。
 - **技术价值**：A- 级（对齐与安全 / 模型可验证性，仓库该主题首篇）。它把「模型输出可验证」从玩具规模推到前沿规模，并且是少见的把**性能数字、代价倍数、形式化安全命题与自我限制**同时写清楚的工程自述；十年 zkML 谱系本身就是可复用的坐标。与 #132（用 Claude 设计量子电路，闭环由自动评测器完成）、#136（GPT-6 蛋白质设计，闭环只能靠湿实验）同属「AI 产出如何被审计」这一能力边界主题：那两篇问「任务能不能被自动判对」，本篇问「产出到底是不是它声称的那个模型产的」。与 #66/#67 这类光计算/封装条目互补——后者讲算力怎么变快，本篇讲算力产出的东西怎么被证明来源。扣分在体裁与可核性：官方博客、数字自报、上下文与解码假设都远离真实对话负载。
 
-## 🔍 观察项 / 候选材料（不计入 138 篇）
+### 139. 如何通过寄存器回收优化 NVIDIA RTX Blackwell 上的 NVFP4 注意力
+- **原标题**：How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling
+- **作者**：Atharva Joshi（NVIDIA）
+- **日期**：2026-11-25
+- **类型**：厂商技术博客（NVIDIA Technical Blog；kernel 优化已合并进 FlashInfer 主分支，附生产流量基准，非同行评议）
+- **来源**：NVIDIA Developer Blog
+- **译文**：[works/nvfp4-attention-register-recycling-translation.md](../works/nvfp4-attention-register-recycling-translation.md)
+- **原文**：https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/
+- **核心创新**：
+  - **约束驱动的调度**：寄存器已占 95.3%（producer warp 3,072 + consumer warp 59,392 = 62,464，SM 共 64K 个 32 位寄存器）→ 装不下第二块完整分数 tile → 把每个 N128 分数 tile 拆成两个 N64 槽位，半块做完指数运算与 NVFP4 量化后立即回收其寄存器，交给下一个 tile 的 QK 矩阵乘，形成「跨块乒乓」（N64/N64 cross-block ping-pong）。
+  - **RTX 为何要反着优化**：数据中心 Blackwell 的前向注意力受限于 softmax（FlashAttention4 用流水线 + `exp2` 模拟绕开），而 RTX Blackwell 的 BF16 矩阵乘吞吐低，注意力受限于 MMA——所以 RTX 上抬吞吐的手段是降到 NVFP4，而不是照搬数据中心那套 softmax 规避。
+  - **指令级的两条硬约束**：TMA 加载绑定 128×128 形状（用不满即浪费带宽）；`mma.sync.aligned.kind::mxf4nvf4.block_scale.scale_vec::4X.m16n8k64` 把单条 MMA 限制在 m16/n8/k64，覆盖 k=128 必须发两条——且 MMA 同步执行，发指令的 consumer warp 必须等它算完才能继续做在线 softmax，Tensor Core 的空档正来自这里。
+  - **数值语义不变**：在线 softmax 状态仍在完整 N128 分数 tile 上统一更新后才消费任一半块；warp 结构（4 producer + 8 consumer）与 K/V 加载粒度都不动，因此是纯调度优化。
+  - **两套加速口径**：kernel 级（同输入、同打包张量、同 `log-sum-exp`）1.17×–1.64×，因果掩码 8,192 长度最优 1.64×；端到端生产模型 1.11%–15.34%，OmniDreams 因注意力占比高（自注意力 + 缓存历史）达 15%，Helios 因 NVFP4 只覆盖部分注意力调用仅 1.1%–1.8%——两者不能混说。
+  - **证据的软处**：「Tensor Core 大片空档」没有任何 profiler 数字（无 MMA util、无 stall 归因），只由两段 CTA 时间轴动画示意；全文也未给 NVFP4 相对 BF16 的输出质量指标，精度仅靠引用 SageAttention3 的两级缩放结论背书。原文自身有一处对不上：Helios「All self-attention calls」报 1.11%，而 5.94→5.87 的比值是 1.18%（译文照译未擅改）。
+  - **落地路径**：核心优化已合并 FlashInfer 主分支（PR #4502）并开放 SM120 NVFP4 注意力 API；姊妹篇讲 Reactor 如何把它接进生产服务栈。
+- **技术价值**：A 级（推理优化 / 低精度注意力 kernel 工程，仓库该格首篇）。与 #123（剖析器隐藏了什么：快速准确的 GPU 性能建模）、#124（现代 NVIDIA GPU 存储层次的逆向）构成「观测 → 建模 → 改调度」的链条：那两篇教你看清硬件，本篇是在看清之后、在寄存器将近占满的约束下重排流水线；与 NVFP4 量化工具链条目互补——后者讲训练后量化如何产出 NVFP4 权重，本篇讲推理期 kernel 怎么把这口饭真正喂进 Tensor Core。扣分在体裁与证据面：厂商博客、单一 SKU（SM120）、无第三方复现、无精度数据、核心机制只有动画示意。
+
+## 🔍 观察项 / 候选材料（不计入 139 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

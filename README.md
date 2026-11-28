@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（136 篇）
+### 翻译作品（137 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 如何通过寄存器回收优化 NVIDIA RTX Blackwell 上的 NVFP4 注意力 | 厂商技术博客（NVFP4 注意力 kernel 调度） | 2026-11-25 | [works/nvfp4-attention-register-recycling-translation.md](works/nvfp4-attention-register-recycling-translation.md) |
 | 大语言模型可证明推理的进展 | 研究博客（开源原型 / zkSNARK 推理证明） | 2026-11-02 | [works/provable-inference-translation.md](works/provable-inference-translation.md) |
 | 为什么光子设计正在变成系统级难题 | 厂商技术博客（光链路仿真方法论） | 2026-11-24 | [works/why-photonic-design-system-level-challenge-translation.md](works/why-photonic-design-system-level-challenge-translation.md) |
 | GPT-6 模型展现出内生的蛋白质设计能力 | 研究博客（AI for Science / 蛋白质设计） | 2026-11-24 | [works/openai-gpt6-protein-design-translation.md](works/openai-gpt6-protein-design-translation.md) |
