@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| openai-astra-distant-planets-translation.md | Searching for distant planets with Astra | OpenAI | AI for Science / 智能体 / 系外行星 / 模型能力边界 |
 | working-with-ai-translation.md | Working with AI | Anthropic Research（Economics 团队） | AI 采用 / 组织变革 / 人机分工 / 模型能力边界 |
 | 3d-nand-cim-analog-in-memory-compute-translation.md | 3D-NAND-CIM: A Hybrid-Bonded 3D-NAND-Flash-based Analog In-Memory-Compute macro offering 4.8M weights/mm2 | arXiv:2611.27479 | 3D NAND 存内计算 / 混合键合 / 推理加速硬件 |
 | designing-efficient-quantum-circuits-translation.md | Designing more efficient quantum circuits with Claude | Anthropic Research | 模型能力边界 / AI for Science / 量子电路自主设计 |

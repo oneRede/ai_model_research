@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（132 篇）
+### 翻译作品（133 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 用 Astra 搜寻遥远的行星 | 研究博客（AI for Science / 用户故事） | 2026-11-24 | [works/openai-astra-distant-planets-translation.md](works/openai-astra-distant-planets-translation.md) |
 | 与 AI 共事 | 研究报告（66 次企业访谈 / 定性研究） | 2026-11-23 | [works/working-with-ai-translation.md](works/working-with-ai-translation.md) |
 | 3D-NAND-CIM：混合键合 3D NAND 闪存模拟存内计算宏单元，权重密度达 4.8M weights/mm² | 学术论文（硬件原型 + 实测） | 2026-11-20 | [works/3d-nand-cim-analog-in-memory-compute-translation.md](works/3d-nand-cim-analog-in-memory-compute-translation.md) |
 | 用 Claude 设计更高效的量子电路 | 研究博客（模型能力边界 / AI for Science） | 2026-10-16 | [works/designing-efficient-quantum-circuits-translation.md](works/designing-efficient-quantum-circuits-translation.md) |
