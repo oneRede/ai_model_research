@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| why-photonic-design-system-level-challenge-translation.md | Why Photonic Design Is Becoming a System-Level Challenge | Semiconductor Engineering（Keysight 厂商博客） | 光电子 / 光链路系统级仿真 / VCSEL 多模链路 |
 | openai-gpt6-protein-design-translation.md | GPT-6 models demonstrate intrinsic protein-design capabilities | OpenAI | AI for Science / 蛋白质设计 / 通用模型 vs 专用模型 |
 | openai-astra-distant-planets-translation.md | Searching for distant planets with Astra | OpenAI | AI for Science / 智能体 / 系外行星 / 模型能力边界 |
 | working-with-ai-translation.md | Working with AI | Anthropic Research（Economics 团队） | AI 采用 / 组织变革 / 人机分工 / 模型能力边界 |

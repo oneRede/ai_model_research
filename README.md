@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（134 篇）
+### 翻译作品（135 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 为什么光子设计正在变成系统级难题 | 厂商技术博客（光链路仿真方法论） | 2026-11-24 | [works/why-photonic-design-system-level-challenge-translation.md](works/why-photonic-design-system-level-challenge-translation.md) |
 | GPT-6 模型展现出内生的蛋白质设计能力 | 研究博客（AI for Science / 蛋白质设计） | 2026-11-24 | [works/openai-gpt6-protein-design-translation.md](works/openai-gpt6-protein-design-translation.md) |
 | 用 Astra 搜寻遥远的行星 | 研究博客（AI for Science / 用户故事） | 2026-11-24 | [works/openai-astra-distant-planets-translation.md](works/openai-astra-distant-planets-translation.md) |
 | 与 AI 共事 | 研究报告（66 次企业访谈 / 定性研究） | 2026-11-23 | [works/working-with-ai-translation.md](works/working-with-ai-translation.md) |
