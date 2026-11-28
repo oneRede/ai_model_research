@@ -37,6 +37,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 |------|------|------|------|
 | why-photonic-design-system-level-challenge-translation.md | Why Photonic Design Is Becoming a System-Level Challenge | Semiconductor Engineering（Keysight 厂商博客） | 光电子 / 光链路系统级仿真 / VCSEL 多模链路 |
 | openai-gpt6-protein-design-translation.md | GPT-6 models demonstrate intrinsic protein-design capabilities | OpenAI | AI for Science / 蛋白质设计 / 通用模型 vs 专用模型 |
+| provable-inference-translation.md | Progress on provable inference for large language models | Anthropic Research | zkSNARK 推理证明 / 形式化验证 / 模型可验证性 |
 | openai-astra-distant-planets-translation.md | Searching for distant planets with Astra | OpenAI | AI for Science / 智能体 / 系外行星 / 模型能力边界 |
 | working-with-ai-translation.md | Working with AI | Anthropic Research（Economics 团队） | AI 采用 / 组织变革 / 人机分工 / 模型能力边界 |
 | 3d-nand-cim-analog-in-memory-compute-translation.md | 3D-NAND-CIM: A Hybrid-Bonded 3D-NAND-Flash-based Analog In-Memory-Compute macro offering 4.8M weights/mm2 | arXiv:2611.27479 | 3D NAND 存内计算 / 混合键合 / 推理加速硬件 |
