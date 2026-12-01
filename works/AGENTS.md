@@ -88,3 +88,12 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 作品发出后，把外部读者的反馈（评论、转发、质疑）回流到 [feedback/](../feedback/)；
 新出现的洞见、被挑战的论点回到 [thinking/](../thinking/) 继续打磨。
+
+## 核查记录
+
+- **2026-12-01 核实（收录 arXiv:2610.40325 时）**：此前本节写「`scripts/check-consistency.sh` C10 会校验 `sourceFigureCount` 与正文嵌图数」。实际脚本共 256 行，**全文不含 C10/C11/C12 与 `sourceFigureCount` 任何实现**——这句是假声明。以下三条同样不成立，不能当作已生效的守卫：
+  - C10（图数对账 `sourceFigureCount` vs 正文嵌图数）：**未实现** → 每批图数只能人工核对。
+  - C11（markdown 表格列数一致）：**未实现**。
+  - C12（articles.md 编号条目必含「作者：」「日期：」）：**未实现**。
+  - 另外 C2/C3/C4 的三个 badge / 计数模式在本仓库**实际跑出来是 SKIP 而非 PASS**（模式串对不上现有 README 写法），即计数同步没有机械保障。
+- 真正生效的只有 C1–C8；真实同步面永远是 `references/articles.md` / `README.md` / `works/AGENTS.md` 三处人工枚举。
