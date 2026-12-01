@@ -36,6 +36,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
 | cerebras-bad-harness-translation.md | A Smarter Model Won't Save Your Bad Harness | Cerebras 官方博客 | 智能体执行框架 / 工具调用 / 低延迟推理 / 基准评测方法学 |
+| arxiv-1807-03819-translation.md | Universal Transformers | arXiv:1807.03819 | 架构创新 / 深度方向权值共享 / 自适应计算 / 图灵完备 |
 | early-progress-drug-development-translation.md | Early progress on accelerating drug development with Claude | Anthropic Research | AI for Science / 药物研发流程 / 法规文书审阅 / 抗体工程 |
 | nvfp4-attention-register-recycling-translation.md | How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling | NVIDIA Developer Blog | NVFP4 注意力 / kernel 调度 / 寄存器回收 / SM120 |
 | why-photonic-design-system-level-challenge-translation.md | Why Photonic Design Is Becoming a System-Level Challenge | Semiconductor Engineering（Keysight 厂商博客） | 光电子 / 光链路系统级仿真 / VCSEL 多模链路 |
