@@ -100,5 +100,5 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 - 真正生效的只有 C1–C8；真实同步面永远是 `references/articles.md` / `README.md` / `works/AGENTS.md` 三处人工枚举。
 
 - **2026-12-01 追加（收录 #146 时的一次计数核对结论：无漂移）**：收录过程中一度以为 `works/*-translation.md` 有 285 个而 `README.md` 只写 143 篇，曾写成「严重漂移」。**该判断是错的，已更正**：`ls works/*-translation.md | wc -l` 在本仓库会给出被干扰的数（285），直接数目录（Node `readdirSync`）才是 144。
-  - **两个计数口径不同且各自自洽**：`README.md` 的「翻译作品（N 篇）」= `works/` 下 `*-translation.md` 文件数（现 144）；`references/articles.md` 的「当前规模：N 篇文章」= 编号文章条目数（现 146）。差额 2 不代表漏登。
+  - **两个计数口径不同且各自自洽**：`README.md` 的「翻译作品（N 篇）」= `works/` 下 `*-translation.md` 文件数（现 145）；`references/articles.md` 的「当前规模：N 篇文章」= 编号文章条目数（现 147）。差额 2 不代表漏登。
   - **教训**：核对文件数要用不受 glob / 管道干扰的方式（Node `readdirSync`），不要用 `ls | wc -l`。用错工具数出来的差额会指向一个不存在的问题。
