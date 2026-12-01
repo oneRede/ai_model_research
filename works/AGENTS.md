@@ -75,6 +75,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2602-00282-translation.md | Constrained Bilevel Reinforcement Learning via Approximate Lower-Level Responses | arXiv:2602.00282 | 约束双层优化 / 随机编码超梯度 / 非渐近复杂度 |
 | cot-vector-projection-reasoning-transfer-translation.md | Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection | arXiv:2611.34183 | 推理能力迁移 / 激活引导 / CoT 向量 / 知识蒸馏 |
 | cerebras-high-level-code-wafer-scale-translation.md | High-level code, wafer-scale performance | Cerebras 官方博客 | 晶圆级引擎 / Tungsten 编译器 / 数据流架构 / 科学计算 / 智能体编程 |
+| arxiv-2610-40325-translation.md | How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference | arXiv:2610.40325 | 循环 Transformer / 循环专用化 / 并行循环推理（PLT）/ 训练 FLOPs 与解码效率权衡 |
 
 ## 作品方向参考
 
@@ -97,3 +98,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
   - C12（articles.md 编号条目必含「作者：」「日期：」）：**未实现**。
   - 另外 C2/C3/C4 的三个 badge / 计数模式在本仓库**实际跑出来是 SKIP 而非 PASS**（模式串对不上现有 README 写法），即计数同步没有机械保障。
 - 真正生效的只有 C1–C8；真实同步面永远是 `references/articles.md` / `README.md` / `works/AGENTS.md` 三处人工枚举。
+
+- **2026-12-01 追加（收录 #146 时的一次计数核对结论：无漂移）**：收录过程中一度以为 `works/*-translation.md` 有 285 个而 `README.md` 只写 143 篇，曾写成「严重漂移」。**该判断是错的，已更正**：`ls works/*-translation.md | wc -l` 在本仓库会给出被干扰的数（285），直接数目录（Node `readdirSync`）才是 144。
+  - **两个计数口径不同且各自自洽**：`README.md` 的「翻译作品（N 篇）」= `works/` 下 `*-translation.md` 文件数（现 144）；`references/articles.md` 的「当前规模：N 篇文章」= 编号文章条目数（现 146）。差额 2 不代表漏登。
+  - **教训**：核对文件数要用不受 glob / 管道干扰的方式（Node `readdirSync`），不要用 `ls | wc -l`。用错工具数出来的差额会指向一个不存在的问题。

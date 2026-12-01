@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（143 篇）
+### 翻译作品（144 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -197,6 +197,7 @@ ai_application_research/
 | Mie 光学计算 | 学术论文 | 2026-08-22 | [works/arxiv-2608-21891-translation.md](works/arxiv-2608-21891-translation.md) |
 | 通过思维链向量投影实现轻量推理迁移 | 学术论文（CoT 向量跨模型投影迁移 / 推理优化） | 2026-11-25 | [works/cot-vector-projection-reasoning-transfer-translation.md](works/cot-vector-projection-reasoning-transfer-translation.md) |
 | 高层代码，晶圆级性能 | 技术博客（编译器机制 + 应用基准） | 2026-11-16 | [works/cerebras-high-level-code-wafer-scale-translation.md](works/cerebras-high-level-code-wafer-scale-translation.md) |
+| 如何循环你的 Transformer：循环缩放、专用化与并行推理 | 学术论文（循环 Transformer / 循环专用化 / 并行循环推理） | 2026-10-29 | [works/arxiv-2610-40325-translation.md](works/arxiv-2610-40325-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
