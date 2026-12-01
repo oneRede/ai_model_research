@@ -46,11 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（142 篇）
+### 翻译作品（143 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | 再聪明的模型，也救不了一个糟糕的执行框架 | 厂商技术博客（执行框架 / 智能体评测方法学） | 未标注（2026-12-01 抓取） | [works/cerebras-bad-harness-translation.md](works/cerebras-bad-harness-translation.md) |
+| 循环 Transformer 作为可编程计算机 | 学术论文（构造性理论 / 表达能力证明） | 2023-01-30 | [works/arxiv-2301-13196-translation.md](works/arxiv-2301-13196-translation.md) |
 | 通用 Transformer | 学术论文（架构 / 深度方向权值共享 / 自适应计算） | 2018-07-10 | [works/arxiv-1807-03819-translation.md](works/arxiv-1807-03819-translation.md) |
 | 用 Claude 加速药物研发的早期进展 | 研究博客（六家机构合作 / 药物研发流程侧） | 2026-10-27 | [works/early-progress-drug-development-translation.md](works/early-progress-drug-development-translation.md) |
 | 如何通过寄存器回收优化 NVIDIA RTX Blackwell 上的 NVFP4 注意力 | 厂商技术博客（NVFP4 注意力 kernel 调度） | 2026-11-25 | [works/nvfp4-attention-register-recycling-translation.md](works/nvfp4-attention-register-recycling-translation.md) |
