@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（139 篇）
+### 翻译作品（140 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -193,6 +193,7 @@ ai_application_research/
 | MetaRSI / RSI²：面向递归自我改进系统本身的元递归自我改进系统 | 学术论文 | 2026-09-06 | [works/arxiv-2609-06396-translation.md](works/arxiv-2609-06396-translation.md) |
 | Mie 光学计算 | 学术论文 | 2026-08-22 | [works/arxiv-2608-21891-translation.md](works/arxiv-2608-21891-translation.md) |
 | 通过思维链向量投影实现轻量推理迁移 | 学术论文（CoT 向量跨模型投影迁移 / 推理优化） | 2026-11-25 | [works/cot-vector-projection-reasoning-transfer-translation.md](works/cot-vector-projection-reasoning-transfer-translation.md) |
+| 高层代码，晶圆级性能 | 技术博客（编译器机制 + 应用基准） | 2026-11-16 | [works/cerebras-high-level-code-wafer-scale-translation.md](works/cerebras-high-level-code-wafer-scale-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

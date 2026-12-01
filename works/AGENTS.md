@@ -71,6 +71,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2610-38851-translation.md | Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training | arXiv:2610.38851 | 学习型奖励 / 对抗式后训练 / 科学写作生成 |
 | arxiv-2602-00282-translation.md | Constrained Bilevel Reinforcement Learning via Approximate Lower-Level Responses | arXiv:2602.00282 | 约束双层优化 / 随机编码超梯度 / 非渐近复杂度 |
 | cot-vector-projection-reasoning-transfer-translation.md | Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection | arXiv:2611.34183 | 推理能力迁移 / 激活引导 / CoT 向量 / 知识蒸馏 |
+| cerebras-high-level-code-wafer-scale-translation.md | High-level code, wafer-scale performance | Cerebras 官方博客 | 晶圆级引擎 / Tungsten 编译器 / 数据流架构 / 科学计算 / 智能体编程 |
 
 ## 作品方向参考
 
