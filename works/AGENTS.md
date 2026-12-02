@@ -102,3 +102,13 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 - **2026-12-01 追加（收录 #146 时的一次计数核对结论：无漂移）**：收录过程中一度以为 `works/*-translation.md` 有 285 个而 `README.md` 只写 143 篇，曾写成「严重漂移」。**该判断是错的，已更正**：`ls works/*-translation.md | wc -l` 在本仓库会给出被干扰的数（285），直接数目录（Node `readdirSync`）才是 144。
   - **两个计数口径不同且各自自洽**：`README.md` 的「翻译作品（N 篇）」= `works/` 下 `*-translation.md` 文件数（现 146）；`references/articles.md` 的「当前规模：N 篇文章」= 编号文章条目数（现 148）。差额 2 不代表漏登。
   - **教训**：核对文件数要用不受 glob / 管道干扰的方式（Node `readdirSync`），不要用 `ls | wc -l`。用错工具数出来的差额会指向一个不存在的问题。
+
+
+## 实证记录
+
+### 2026-12-02 · arXiv:2502.05171（Huginn 循环深度）fallback 抓取
+
+- 主线 `baoyu-fetch` 因本机无 Chrome 超时；改为 vendored Defuddle 解析 arXiv HTML v2，用户授权。全过程见 `translate/20261202-arxiv-2502-05171/00-fetch-log.md`。
+- 本篇命中的导出缺陷：**17 个 SVG `<object>` 图全丢**（Defuddle 只嵌位图）；**图 2 图注整条丢失且物理位置错节**；**13 对 `$$` 块把公式劈成左右两半**；**表 8 是 CSS span 表而非 `<table>`**（按标签计数会漏）。
+- 修复后对账全闭合：33 图注 / 36 图形对象 / 8 表 / 17 公式 / 187 参考文献。
+- 教训：**"表数"对账口径必须覆盖 `ltx_tr` 形态**，否则 CSS 表会被当成"已拍平"漏掉。
