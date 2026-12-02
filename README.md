@@ -46,11 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（148 篇）
+### 翻译作品（149 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | Loo-P 走向语言之外：用结构化残差扩展循环 Transformer | 学术论文（训练配方 / 结构化残差 / 超参数迁移 / 跨模态实证） | 2026-11-26 | [works/arxiv-2611-36567-translation.md](works/arxiv-2611-36567-translation.md) |
+| 改进什么，谁驱动改进：通往可靠递归自我改进的路线图 | 综述（双轴分类法 / 七个里程碑 / 可验证递归改进） | 2026-11-27 | [works/arxiv-2611-37168-translation.md](works/arxiv-2611-37168-translation.md) |
 | 循环 Transformer：架构、训练与推理 | 综述（循环深度权值共享 / 架构—训练—推理三轴框架） | 2026-11-26 | [works/looped-transformers-survey-translation.md](works/looped-transformers-survey-translation.md) |
 | 再聪明的模型，也救不了一个糟糕的执行框架 | 厂商技术博客（执行框架 / 智能体评测方法学） | 未标注（2026-12-01 抓取） | [works/cerebras-bad-harness-translation.md](works/cerebras-bad-harness-translation.md) |
 | 循环 Transformer 作为可编程计算机 | 学术论文（构造性理论 / 表达能力证明） | 2023-01-30 | [works/arxiv-2301-13196-translation.md](works/arxiv-2301-13196-translation.md) |
