@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（146 篇）
+### 翻译作品（148 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -169,6 +169,7 @@ ai_application_research/
 | 使用集成光子学的可编程传输中计算 | 学术论文 | 2026-08-21 | [works/arxiv-2608-21536-translation.md](works/arxiv-2608-21536-translation.md) |
 | FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理 | 学术论文 | 2026-07-11 | [works/arxiv-2607-10186-translation.md](works/arxiv-2607-10186-translation.md) |
 | Cerebras CS-4 发布：最快的 AI 加速器再次提速 | 产品发布技术博客 | 2026-08-27 | [works/cerebras-cs4-translation.md](works/cerebras-cs4-translation.md) |
+| 超快前沿推理：Cerebras 在 Hot Chips 2026 的深入解读 | 技术博客（Hot Chips 2026 / 晶圆级推理） | 2026-08-27 | [works/cerebras-hotchips-2026-ultrafast-inference-translation.md](works/cerebras-hotchips-2026-ultrafast-inference-translation.md) |
 | FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速 | 学术论文 | 2026-08-25 | [works/arxiv-2608-25062-translation.md](works/arxiv-2608-25062-translation.md) |
 | TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义 | 学术论文 | 2026-04-15 | [works/arxiv-2604-13523-translation.md](works/arxiv-2604-13523-translation.md) |
 | Zomboss：重新思考新兴加速器的智能体内核生成 | 学术论文 | 2026-08-01 | [works/arxiv-2608-00894-translation.md](works/arxiv-2608-00894-translation.md) |
@@ -192,7 +193,6 @@ ai_application_research/
 | Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量 | 学术论文 | 2026-06-10 | [works/arxiv-2606-12638-translation.md](works/arxiv-2606-12638-translation.md) |
 | OpenAI 让模型自我优化，GPT-5.6 价格降低 80% | 技术博客 | 2026-07-31 | [works/openai-gpt56-recursive-self-improvement-translation.md](works/openai-gpt56-recursive-self-improvement-translation.md) |
 | 利用封装内光学和高带宽内存扩展路由器 | 学术论文 | 2026-02-11 | [works/arxiv-2602-10505-translation.md](works/arxiv-2602-10505-translation.md) |
-| 大语言模型推理硬件的挑战与研究方向 | 学术论文 | 2026-01-08 | [works/arxiv-2601-05047-translation.md](works/arxiv-2601-05047-translation.md) |
 | 神经形态架构作为计算神经科学的数值求解器 | 学术论文 | 2026-08-28 | [works/neuromorphic-architectures-numerical-solvers-translation.md](works/neuromorphic-architectures-numerical-solvers-translation.md) |
 | 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试 | 学术论文 | 2026-08-28 | [works/arxiv-2608-28097-translation.md](works/arxiv-2608-28097-translation.md) |
 | MetaRSI / RSI²：面向递归自我改进系统本身的元递归自我改进系统 | 学术论文 | 2026-09-06 | [works/arxiv-2609-06396-translation.md](works/arxiv-2609-06396-translation.md) |
@@ -201,6 +201,7 @@ ai_application_research/
 | 高层代码，晶圆级性能 | 技术博客（编译器机制 + 应用基准） | 2026-11-16 | [works/cerebras-high-level-code-wafer-scale-translation.md](works/cerebras-high-level-code-wafer-scale-translation.md) |
 | 如何循环你的 Transformer：循环缩放、专用化与并行推理 | 学术论文（循环 Transformer / 循环专用化 / 并行循环推理） | 2026-10-29 | [works/arxiv-2610-40325-translation.md](works/arxiv-2610-40325-translation.md) |
 | 通过潜空间推理扩展测试时计算：一种循环深度方法 | 学术论文（循环深度 / 潜空间推理 / 测试时计算扩展） | 2025-02-07 | [works/recurrent-depth-latent-reasoning-translation.md](works/recurrent-depth-latent-reasoning-translation.md) |
+| CellGemma：预测细胞响应，加速癌症研究 | 厂商研究博客（AI for Science / 细胞扰动响应预测 / 开放小模型能力边界） | 2026-12-01 | [works/deepmind-cellgemma-translation.md](works/deepmind-cellgemma-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 

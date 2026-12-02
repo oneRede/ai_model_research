@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：149 篇文章**。最近一次同步：2026-12-02。
+> **当前规模：150 篇文章**。最近一次同步：2026-12-02。
 ---
 
 ## 📚 文章索引
@@ -2857,7 +2857,30 @@
   - 附录 B 图 21 原文明确标注"reprinted from Figure 11"，与正文图 11 为同一张图，故共用同一文件——37 处引用对应 36 个文件，是原文事实而非重复引用。
   - 原文自身缺陷按惯例保留并加译者注：Remark 3.1 一处缺词（"We also evaluated and ..."）、§5.4 "GMS8k" 笔误、图 15 编号混用 "a) / 2) / 3)"、图 17 "Fa ust" 断词、图 11 图注排版损坏、两处学习率与阈值公式的 LaTeX 渲染产物。
 
-## 🔍 观察项 / 候选材料（不计入 149 篇）
+### 150. CellGemma：预测细胞响应，加速癌症研究
+- **原标题**：CellGemma: Predicting cell responses to help accelerate cancer research
+- **作者**：Shekoofeh Azizi（Google DeepMind）
+- **日期**：2026-12-01
+- **类型**：厂商研究博客（模型发布 + 方法论说明 + 湿实验概念验证）
+- **来源**：Google DeepMind / blog.google（原 deepmind.google 博客 URL 重定向至 blog.google 的 Gemma 频道）
+- **译文**：[works/deepmind-cellgemma-translation.md](../works/deepmind-cellgemma-translation.md)
+- **原文**：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- **配套资源**：技术报告（preprint）"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma" https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf ；模型权重 https://huggingface.co/google/cellgemma-e4b ；推理入口 Hugging Face Space / Google Colab / Google AI Studio；许可证 Apache 2.0
+- **核心创新**：
+  - **开放小模型做细胞扰动响应预测**：构建在 Gemma 4 E4B 之上，体量为去年 27B 模型的六分之一，可在**单张工作站 GPU** 上本地跑大规模虚拟筛选，训练数据为超过 5.64 亿个细胞状态。
+  - **近 2 万个整基因专用词元**：标准 LLM 会把陌生基因名切成子词片段；CellGemma 给每个人类基因分配一个完整词元，保住基因身份的同时压缩序列，使任一细胞可表示成一句"细胞句子"（活跃基因的有序序列）。
+  - **把生物情境作为输入**：化学药物读分子结构，基因与细胞因子靶点读局部蛋白网络，从而对**全新药物**做零样本反应预测。
+  - **只预测相对群体平均的偏移量**：不浪费容量去拟合数千个不变的本底基因或通用应激反应，只输出相对预期平均响应上下偏移的基因清单，用来刻画耐药与备用生存通路。作者称这是其在全部 32 项基准评测上唯一超过群体平均值的模型。
+  - **完整的闭环证据**：全基因组筛选（近 2 万基因）× 化学筛选（1.5 万药物）跑超过一百万次虚拟模拟，找出提升 GPNMB 表达的候选药；在 GPNMB 低/无表达的甲状腺癌细胞系中，预给药 + GPNMB CAR T 共培养可清除肿瘤细胞，而单用 CAR T 不能。
+- **与本仓库 AI for Science 线的关系**：与已收录的「GPT-6 蛋白质设计」「用 Claude 加速药物研发」「用 Claude 设计更高效的量子电路」同属一条线：**通用/开放模型在特定科学任务上替代专用模型的边界在哪**。区别于前几条的是，本篇给出"虚拟筛选 → 湿实验验证"的完整闭环，且模型小到可在单卡本地运行、按 Apache 2.0 开放权重——门槛从"云集群"降到"一张 GPU"。
+- **收录边界**：厂商博客，全部效果数字（六分之一体量、多捕获近 50% 真实生物信号、32 项基准全胜）均引自自家技术报告与 model card，无第三方复现；正文仅约 1.1k 词，方法论细节需回到 PDF 技术报告。**收录它等于认可"带湿实验验证的厂商模型发布稿"属于本仓库主题范围**——这是本条的反向理由，一并记录。
+- **抓取与档案说明**：
+  - `baoyu-fetch`（generic 适配器 + Defuddle + `--download-media`）一次成功，无需 fallback。过程异常：首次调用在 500 s 后随执行环境断连返回，但产物已完整落盘（重跑前先核实状态）；`$.fetch` 抓原页 HTML 两次 1230 s 超时，改用 `curl -sL` 落地 358 KB `source.html` 作对账原件。
+  - **正文插图数为 0**：`sourceFigureCount: 0`。正文两处视觉证据都是 mp4 动画（模型总览 7:06、CAR T 共培养 48 小时荧光显微），已归档为 `works/imgs/deepmind-cellgemma/` 并以 video 标签嵌入；换源后的页面**无 poster**，故 `archivedPosterCount: 0`，静态档案无法呈现动画过程，已加译者注说明。
+  - 保真对账：正文媒体块 2/2、h2 5/5、正文外链 10/10、正文段落 15/15 逐段配对、正文词数 1,111（原页）↔ 1,133（导出稿，差值来自播放器文案与 video aria-label）。原页全页 img 共 8，其中 7 张属页尾 Related stories 推荐卡、1 张为页头装饰 SVG，均不计入正文。表格 / pre / 行内公式 / canvas 均为 0。
+  - Cell 论文超链接原文含一对圆括号（`S0092-8674(26)00651-3`），会截断 markdown 链接目标，本档案改用尖括号包裹 URL 的写法并去掉 Cloudflare 跟踪参数。
+
+## 🔍 观察项 / 候选材料（不计入 150 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|
