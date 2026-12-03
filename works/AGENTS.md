@@ -78,6 +78,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | cerebras-high-level-code-wafer-scale-translation.md | High-level code, wafer-scale performance | Cerebras 官方博客 | 晶圆级引擎 / Tungsten 编译器 / 数据流架构 / 科学计算 / 智能体编程 |
 | arxiv-2610-40325-translation.md | How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference | arXiv:2610.40325 | 循环 Transformer / 循环专用化 / 并行循环推理（PLT）/ 训练 FLOPs 与解码效率权衡 |
 | arxiv-2611-37168-translation.md | What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement | arXiv:2611.37168 | 递归自我改进 / 智能体外壳演进 / 环境工程 / 反馈自动化 / 智能体–环境协同演进 |
+| never-loop-without-verifiers-translation.md | Never Loop Without Verifiers | Cerebras Blog | 循环与验证 / 智能体工程 / 提示工程 / 视觉反馈 |
 
 ## 作品方向参考
 

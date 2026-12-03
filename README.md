@@ -46,7 +46,7 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（149 篇）
+### 翻译作品（150 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
@@ -203,6 +203,7 @@ ai_application_research/
 | 如何循环你的 Transformer：循环缩放、专用化与并行推理 | 学术论文（循环 Transformer / 循环专用化 / 并行循环推理） | 2026-10-29 | [works/arxiv-2610-40325-translation.md](works/arxiv-2610-40325-translation.md) |
 | 通过潜空间推理扩展测试时计算：一种循环深度方法 | 学术论文（循环深度 / 潜空间推理 / 测试时计算扩展） | 2025-02-07 | [works/recurrent-depth-latent-reasoning-translation.md](works/recurrent-depth-latent-reasoning-translation.md) |
 | CellGemma：预测细胞响应，加速癌症研究 | 厂商研究博客（AI for Science / 细胞扰动响应预测 / 开放小模型能力边界） | 2026-12-01 | [works/deepmind-cellgemma-translation.md](works/deepmind-cellgemma-translation.md) |
+| 没有验证器，就别谈循环 | 厂商技术博客（观点文 / 循环与验证 / 提示工程） | 2026-06-24 | [works/never-loop-without-verifiers-translation.md](works/never-loop-without-verifiers-translation.md) |
 
 完整索引见 [references/articles.md](references/articles.md)
 
