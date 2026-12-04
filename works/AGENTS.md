@@ -79,6 +79,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2610-40325-translation.md | How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference | arXiv:2610.40325 | 循环 Transformer / 循环专用化 / 并行循环推理（PLT）/ 训练 FLOPs 与解码效率权衡 |
 | arxiv-2611-37168-translation.md | What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement | arXiv:2611.37168 | 递归自我改进 / 智能体外壳演进 / 环境工程 / 反馈自动化 / 智能体–环境协同演进 |
 | never-loop-without-verifiers-translation.md | Never Loop Without Verifiers | Cerebras Blog | 循环与验证 / 智能体工程 / 提示工程 / 视觉反馈 |
+| arxiv-2612-03091-translation.md | Distilling Model-Inherent Reasoning Circuit for Large Language Models | arXiv:2612.03091 | 知识蒸馏 / 机制可解释性 / 推理电路 / 电路发现（EAP-IG）/ 效果对齐 |
 
 ## 作品方向参考
 
