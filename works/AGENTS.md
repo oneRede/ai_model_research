@@ -118,3 +118,4 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 - 本篇命中的导出缺陷：**17 个 SVG `<object>` 图全丢**（Defuddle 只嵌位图）；**图 2 图注整条丢失且物理位置错节**；**13 对 `$$` 块把公式劈成左右两半**；**表 8 是 CSS span 表而非 `<table>`**（按标签计数会漏）。
 - 修复后对账全闭合：33 图注 / 36 图形对象 / 8 表 / 17 公式 / 187 参考文献。
 - 教训：**"表数"对账口径必须覆盖 `ltx_tr` 形态**，否则 CSS 表会被当成"已拍平"漏掉。
+| arxiv-2612-05890-translation.md | How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B | arXiv:2612.05890 | 权重空间编辑 / 预注册复现 / 推理配置与评测基线 / 思考与非思考模式 / 推理循环测量 / 准确率—token 权衡 |

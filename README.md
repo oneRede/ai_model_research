@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（153 篇）
+### 翻译作品（154 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 权重空间编辑的增益，有多少能被推理配置找回？——对 Qwen3.5-0.8B 的一项预注册检验 | 学术论文（预注册复现 / 评测配置 / 推理循环） | 2026-12-03 | [works/arxiv-2612-05890-translation.md](works/arxiv-2612-05890-translation.md) |
 | Hybrid-Recast：把 Qwen3 改造为 GQA–Mamba2 混合模型 | 技术报告（模型改造 / 混合架构 / 知识蒸馏 / 推理缓存优化） | 2026-12-03 | [works/arxiv-2612-04818-translation.md](works/arxiv-2612-04818-translation.md) |
 | 为大语言模型蒸馏模型固有的推理电路 | 学术论文（知识蒸馏 / 机制可解释性 / 推理电路 / 理论分析） | 2026-12-02 | [works/arxiv-2612-03091-translation.md](works/arxiv-2612-03091-translation.md) |
 | 面向存内计算的深度学习加速器上的神经架构搜索 | 综述（存内计算硬件 / 硬件感知 NAS） | 2026-12-02 | [works/arxiv-2612-03598-translation.md](works/arxiv-2612-03598-translation.md) |
