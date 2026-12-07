@@ -82,6 +82,8 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2612-03091-translation.md | Distilling Model-Inherent Reasoning Circuit for Large Language Models | arXiv:2612.03091 | 知识蒸馏 / 机制可解释性 / 推理电路 / 电路发现（EAP-IG）/ 效果对齐 |
 | arxiv-2612-03598-translation.md | Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators | arXiv:2612.03598 | 存内计算硬件 / 硬件感知 NAS / 量化与剪枝统一表述 / 器件非理想性 / 软硬件协同设计（综述） |
 | arxiv-2612-04818-translation.md | Hybrid-Recast: Converting Qwen3 to a GQA–Mamba2 Hybrid | arXiv:2612.04818 | 混合架构 / GQA–Mamba2 / 权重复用 / 继续预训练 / 离线与在策略蒸馏 / KV 缓存闭式收益 / 隐藏态蒸馏 |
+| arxiv-2612-05890-translation.md | How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B | arXiv:2612.05890 | 权重空间编辑 / 预注册复现 / 推理配置与评测基线 / 思考与非思考模式 / 推理循环测量 / 准确率—token 权衡 |
+| anthropic-capabilities-pacing-frontier-translation.md | Measuring model capabilities for pacing the frontier | Anthropic Research | 前沿定速 / 预训练损失 / 能力评测指标设计 / ECI–AECI / RL 后训练 / 可监控性 / 治理提案 |
 
 ## 作品方向参考
 
@@ -118,4 +120,3 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 - 本篇命中的导出缺陷：**17 个 SVG `<object>` 图全丢**（Defuddle 只嵌位图）；**图 2 图注整条丢失且物理位置错节**；**13 对 `$$` 块把公式劈成左右两半**；**表 8 是 CSS span 表而非 `<table>`**（按标签计数会漏）。
 - 修复后对账全闭合：33 图注 / 36 图形对象 / 8 表 / 17 公式 / 187 参考文献。
 - 教训：**"表数"对账口径必须覆盖 `ltx_tr` 形态**，否则 CSS 表会被当成"已拍平"漏掉。
-| arxiv-2612-05890-translation.md | How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B | arXiv:2612.05890 | 权重空间编辑 / 预注册复现 / 推理配置与评测基线 / 思考与非思考模式 / 推理循环测量 / 准确率—token 权衡 |
