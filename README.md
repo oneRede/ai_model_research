@@ -46,11 +46,12 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（151 篇）
+### 翻译作品（152 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
 | 为大语言模型蒸馏模型固有的推理电路 | 学术论文（知识蒸馏 / 机制可解释性 / 推理电路 / 理论分析） | 2026-12-02 | [works/arxiv-2612-03091-translation.md](works/arxiv-2612-03091-translation.md) |
+| 面向存内计算的深度学习加速器上的神经架构搜索 | 综述（存内计算硬件 / 硬件感知 NAS） | 2026-12-02 | [works/arxiv-2612-03598-translation.md](works/arxiv-2612-03598-translation.md) |
 | Loo-P 走向语言之外：用结构化残差扩展循环 Transformer | 学术论文（训练配方 / 结构化残差 / 超参数迁移 / 跨模态实证） | 2026-11-26 | [works/arxiv-2611-36567-translation.md](works/arxiv-2611-36567-translation.md) |
 | 改进什么，谁驱动改进：通往可靠递归自我改进的路线图 | 综述（双轴分类法 / 七个里程碑 / 可验证递归改进） | 2026-11-27 | [works/arxiv-2611-37168-translation.md](works/arxiv-2611-37168-translation.md) |
 | 循环 Transformer：架构、训练与推理 | 综述（循环深度权值共享 / 架构—训练—推理三轴框架） | 2026-11-26 | [works/looped-transformers-survey-translation.md](works/looped-transformers-survey-translation.md) |

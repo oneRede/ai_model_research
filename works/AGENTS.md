@@ -80,6 +80,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2611-37168-translation.md | What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement | arXiv:2611.37168 | 递归自我改进 / 智能体外壳演进 / 环境工程 / 反馈自动化 / 智能体–环境协同演进 |
 | never-loop-without-verifiers-translation.md | Never Loop Without Verifiers | Cerebras Blog | 循环与验证 / 智能体工程 / 提示工程 / 视觉反馈 |
 | arxiv-2612-03091-translation.md | Distilling Model-Inherent Reasoning Circuit for Large Language Models | arXiv:2612.03091 | 知识蒸馏 / 机制可解释性 / 推理电路 / 电路发现（EAP-IG）/ 效果对齐 |
+| arxiv-2612-03598-translation.md | Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators | arXiv:2612.03598 | 存内计算硬件 / 硬件感知 NAS / 量化与剪枝统一表述 / 器件非理想性 / 软硬件协同设计（综述） |
 
 ## 作品方向参考
 
