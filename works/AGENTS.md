@@ -84,6 +84,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2612-04818-translation.md | Hybrid-Recast: Converting Qwen3 to a GQA–Mamba2 Hybrid | arXiv:2612.04818 | 混合架构 / GQA–Mamba2 / 权重复用 / 继续预训练 / 离线与在策略蒸馏 / KV 缓存闭式收益 / 隐藏态蒸馏 |
 | arxiv-2612-05890-translation.md | How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B | arXiv:2612.05890 | 权重空间编辑 / 预注册复现 / 推理配置与评测基线 / 思考与非思考模式 / 推理循环测量 / 准确率—token 权衡 |
 | anthropic-capabilities-pacing-frontier-translation.md | Measuring model capabilities for pacing the frontier | Anthropic Research | 前沿定速 / 预训练损失 / 能力评测指标设计 / ECI–AECI / RL 后训练 / 可监控性 / 治理提案 |
+| nvidia-nim-tuning-2x-throughput-translation.md | How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models | NVIDIA Technical Blog | 推理服务工程 / NIM 配置档案 / 自动调优闭环 / KV 缓存与投机解码 / 基准方法学 / Blackwell 与 Hopper |
 
 ## 作品方向参考
 
