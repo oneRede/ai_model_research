@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2602-08009-translation.md | Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective | arXiv:2602.08009 | 多智能体协同 / 发布-订阅协议 / 贝叶斯声誉 / 拜占庭鲁棒性 |
 | cerebras-bad-harness-translation.md | A Smarter Model Won't Save Your Bad Harness | Cerebras 官方博客 | 智能体执行框架 / 工具调用 / 低延迟推理 / 基准评测方法学 |
 | arxiv-2301-13196-translation.md | Looped Transformers as Programmable Computers | arXiv:2301.13196 | 计算理论 / 可编程 Transformer / 单指令集计算机 / 图灵完备 / 上下文学习 |
 | arxiv-1807-03819-translation.md | Universal Transformers | arXiv:1807.03819 | 架构创新 / 深度方向权值共享 / 自适应计算 / 图灵完备 |

@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（156 篇）
+### 翻译作品（157 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 面向自适应、可扩展、鲁棒的 LLM 智能体协同：动态自组织网络视角 | 学术论文（多智能体协同 / 发布-订阅协议 / 鲁棒性） | 2026-02-08 | [works/arxiv-2602-08009-translation.md](works/arxiv-2602-08009-translation.md) |
 | NVIDIA NIM 调优为开放模型带来 2 倍吞吐 | 厂商技术博客（推理服务工程 / 基准方法学） | 2026-12-04 | [works/nvidia-nim-tuning-2x-throughput-translation.md](works/nvidia-nim-tuning-2x-throughput-translation.md) |
 | 衡量模型能力，为前沿发展定速 | 官方研究博客（政策技术论证 / 指标设计） | 2026-12-04 | [works/anthropic-capabilities-pacing-frontier-translation.md](works/anthropic-capabilities-pacing-frontier-translation.md) |
 | 权重空间编辑的增益，有多少能被推理配置找回？——对 Qwen3.5-0.8B 的一项预注册检验 | 学术论文（预注册复现 / 评测配置 / 推理循环） | 2026-12-03 | [works/arxiv-2612-05890-translation.md](works/arxiv-2612-05890-translation.md) |
