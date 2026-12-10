@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（158 篇）
+### 翻译作品（159 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 扩展循环语言模型：深度上的正则化与效率 | 学术论文（循环语言模型 / 混合专家 / 参数共享 / 智能体微调） | 2026-12-08 | [works/arxiv-2612-13385-translation.md](works/arxiv-2612-13385-translation.md) |
 | 线路连通性就是编译量子条件门所需的一切 | 学术论文（量子编译 / 电路合成 / 资源估计） | 2026-11-13 | [works/arxiv-2612-11763-translation.md](works/arxiv-2612-11763-translation.md) |
 | 面向自适应、可扩展、鲁棒的 LLM 智能体协同：动态自组织网络视角 | 学术论文（多智能体协同 / 发布-订阅协议 / 鲁棒性） | 2026-02-08 | [works/arxiv-2602-08009-translation.md](works/arxiv-2602-08009-translation.md) |
 | NVIDIA NIM 调优为开放模型带来 2 倍吞吐 | 厂商技术博客（推理服务工程 / 基准方法学） | 2026-12-04 | [works/nvidia-nim-tuning-2x-throughput-translation.md](works/nvidia-nim-tuning-2x-throughput-translation.md) |
