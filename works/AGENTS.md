@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-11484-translation.md | MiniMax-M4: Scaling Model Intelligence Under Compute Constraints | arXiv:2612.11484 | 稀疏注意力 / KV 卸载 / 训练与推理基础设施 / 后训练 RL / 多教师蒸馏 |
 | arxiv-2612-09588-translation.md | MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving | arXiv:2612.09588 | 稀疏注意力 / KV 分层卸载 / 分离式 SSD 池 / GPU 直驱 I/O / 模型-存储协同设计 |
 | arxiv-2612-13385-translation.md | Scaling Looped Language Models: Regularization and Efficiency in Depth | arXiv:2612.13385 | 循环语言模型 / 混合专家 / 专家绑定 / 自正则化 / token 效率 |
 | arxiv-2602-08009-translation.md | Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective | arXiv:2602.08009 | 多智能体协同 / 发布-订阅协议 / 贝叶斯声誉 / 拜占庭鲁棒性 |

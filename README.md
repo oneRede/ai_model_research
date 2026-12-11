@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（160 篇）
+### 翻译作品（161 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| MiniMax-M4：在算力约束下扩展模型智能 | 技术报告（开放权重模型；稀疏注意力 / 训练与推理基础设施 / 后训练） | 2026-12-07 | [works/arxiv-2612-11484-translation.md](works/arxiv-2612-11484-translation.md) |
 | MFlashKV：面向高性能稀疏注意力服务的大模型与存储基础设施协同设计 | 学术论文（模型–存储协同设计 / 稀疏注意力服务 / KV 分层卸载） | 2026-12-06 | [works/arxiv-2612-09588-translation.md](works/arxiv-2612-09588-translation.md) |
 | 扩展循环语言模型：深度上的正则化与效率 | 学术论文（循环语言模型 / 混合专家 / 参数共享 / 智能体微调） | 2026-12-08 | [works/arxiv-2612-13385-translation.md](works/arxiv-2612-13385-translation.md) |
 | 线路连通性就是编译量子条件门所需的一切 | 学术论文（量子编译 / 电路合成 / 资源估计） | 2026-11-13 | [works/arxiv-2612-11763-translation.md](works/arxiv-2612-11763-translation.md) |
