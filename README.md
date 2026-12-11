@@ -50,6 +50,7 @@ ai_application_research/
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| Nemotron-Cascade：以级联强化学习扩展通用推理模型 | 技术报告（后训练 / 级联 RL 配方 / 统一推理模型 / 竞技编程与软件工程） | 2025-12-15 | [works/nemotron-cascade-translation.md](works/nemotron-cascade-translation.md) |
 | HINT：降低分离式量子存储层次中的存储开销 | 学术论文（量子计算体系结构 / 存储访问调度 / 量子编译） | 2026-12-07 | [works/arxiv-2612-12161-translation.md](works/arxiv-2612-12161-translation.md) |
 | 自主研究与发现的科学（第一部分） | 学术论文（自主研究系统评测方法论；统计物理式理论模型 + 七任务实证） | 2026-12-09 | [works/arxiv-2612-15488-translation.md](works/arxiv-2612-15488-translation.md) |
 | MiniMax-M4：在算力约束下扩展模型智能 | 技术报告（开放权重模型；稀疏注意力 / 训练与推理基础设施 / 后训练） | 2026-12-07 | [works/arxiv-2612-11484-translation.md](works/arxiv-2612-11484-translation.md) |

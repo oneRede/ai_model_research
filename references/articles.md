@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：165 篇文章**。最近一次同步：2026-12-11。
+> **当前规模：166 篇文章**。最近一次同步：2026-12-11。
 ---
 
 ## 📚 文章索引
@@ -3096,7 +3096,27 @@
 - **抓取与档案说明**：`baoyu-fetch`（Defuddle 引擎，无 Chrome、未开 `--download-media`）抓 abs 页与 arXiv HTML v1（1.76 MB），PDF 911 KB 对照；Defuddle 初稿 812 KB。6 类导出缺陷均按原页补齐：24 张图全丢、2 张表塌成裸 HTML（含 `colspan` 跨列）、18 条公式编号丢失、9 处 `align` 被拆成两个 `$$` 块（另有 10 处超长公式折行）、24 处渲染器图像描述黏在作者图注尾部、3 处证明标题补偿引理号。**插图不用 SVG**：这些 TikZ 图的标签全在 `<foreignObject>` 的 MathML 里，脱离论文页面 CSS 渲染会「骨架完整、标签全无」而自检全绿，故改由 PDF 400 dpi 裁切（18 张自动 + 6 张显式覆盖），逐张目视核对面板标号。详见 `translate/20261210-arxiv-2612-11763/00-fetch-log.md`。
 - **未核对项（诚实记录）**：表格按 colspan 展开重建后与 PDF 第 3、34 页排版文本逐格比对，但未逐格复算其中的数值；硬件保真度数字按原文照录、未独立复算；图 22 的精度扫描曲线只核了图注与正文趋势描述一致，未逐点核对。
 
-## 🔍 观察项 / 候选材料（不计入 165 篇）
+### 166. Nemotron-Cascade：以级联强化学习扩展通用推理模型
+- **原标题**：Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
+- **作者**：Boxin Wang、Chankyu Lee、Nayeon Lee、Sheng-Chieh Lin、Wenliang Dai、Yang Chen、Yangyi Chen、Zhuolin Yang、Zihan Liu、Mohammad Shoeybi、Bryan Catanzaro、Wei Ping（NVIDIA Nemo 团队）
+- **日期**：2025-12-15（v1）；2026-03-27（v2，本译文所据版本）
+- **类型**：技术报告（后训练 / 强化学习配方 / 统一推理模型）
+- **来源**：arXiv:2512.13607v2（cs.CL，60 页）
+- **译文**：[works/nemotron-cascade-translation.md](../works/nemotron-cascade-translation.md)
+- **原文**：https://arxiv.org/abs/2512.13607
+- **核心创新**：
+  - **Cascade RL（按领域串行 RL）**：不把不同领域的异构提示混进一个阶段，而是 SFT → RLHF → IF-RL → 数学 RL → 代码 RL → SWE RL 逐域推进；每阶段只面对同质数据，课程（如回复长度扩展）与超参可逐域单独设计，上一阶段 checkpoint 即下一阶段热启动。所有 RLVR 阶段共用一个配方（GRPO + token 级损失、无 KL 正则、超长过滤、代码切换惩罚），差异只在数据与采样温度。
+  - **顺序有理由**：数学 RL 前置以热启动代码 RL（稳定训练并增强通用推理）；IF-RL 紧跟 RLHF，因为它会拉低数学/代码分数，须由后续阶段修复；SWE RL 最专门，放最后。
+  - **RLHF 前置会提升推理**：Half-Half（每 batch 两模式均分）在统一模型上同时拿到最高 ArenaHard（风格控制下亦然）与更好的数学/代码分数；只在 thinking 模式做 RLHF 反而更差——对齐与推理在 RL 阶段不是两笔独立预算。
+  - **SWE RL 的无执行奖励**：奖励 = 生成补丁与金标准补丁的词法相似度（Unidiff）+ Kimi-Dev-72B 判定的语义相似度（"YES" token 概率），绕开"能同时跑多少 Docker 实例决定数据集规模"的瓶颈；奖励塑形（低于 0.5 置 0）压噪声，代码修复训练集 9.8K 样本。
+  - **结果**：14B-Thinking 在 LiveCodeBench v5/v6 上 78.0 / 74.8，超过其 SFT 教师 DeepSeek-R1-0528（74.8 / 73.3）；SWE-bench Verified 43.1 pass@1（DeepSWE-32B 42.2）；IOI 2025 总分 343.37（银牌水平，≤1000 次生成、每题 ≤50 次官方提交），第 2 题 *Triples* 90.37 分超过 OpenAI 内部 IOI 金牌模型的 75.29。8B 统一模型在 SWE-bench Verified 上 37.2，与 8B-Thinking 的 38.5 接近——SFT 阶段 26.1 对 30.2 的差距被级联 RL 大幅弥合。
+- **技术价值**：A 级（不是新算法，而是把"多阶段 RL 怎么排"讲清并给出完整超参数与消融；三条可迁移结论：顺序即课程、RLHF 兼任推理增益、无执行奖励可扩展 RL 数据）
+- **为何收录**：仓库后训练/RL 支线缺的正是"配方层"——已收录条目多为单点技术（蒸馏、LoRA 变体、评测方法、单个模型报告），本篇给的是流水线级的顺序论据与对照数字，且公开训练与数据配方。与既有蒸馏类、模型报告类条目互补而不重复。
+- **反向理由（一并记录）**：(1) **维护面在仓库里属最重一档**（60 页、22 张表、16 个图形资产）；(2) **第三方不可独立复现**：数字依赖自家 checkpoint 与自家评测流水线，baseline 数字多为官方报告值，凡缺失由作者按自选配置补测；(3) **带产品叙事**：Nemotron 系列命名贯穿全文，读者需自行剥离；(4) **部分奖励被模型化**：无执行奖励的等价性未验证，作者自己在 §7.2 末尾把奖励模型训练留作未来工作——收录它等于接受"可用工程折中"这一层的证据强度。
+- **抓取与档案说明**：arXiv LaTeXML HTML（v2，1,726,315 B）+ 60 页 PDF（1,491,288 B）双源。**弃用 Defuddle 导出稿**：本页 22 张表有三种载体（真表格元素、span.ltx_tabular、Table 1 的 SVG 彩片单元格），14 个内联 SVG 的标签靠 use 字形路径承载，通用转换器会剥掉 SVG 样式并把合并单元格塌陷成"每行列数相等、内容整体错位一列"；改由 tools/build_source.js（jsdom）从 HTML 确定性重建（translate/20261211-arxiv-2512-13607/00-fetch-log.md 有逐类对账）。16 个图形资产（15 SVG + 1 PNG）全部自包含（text=0、external object=0、无悬空 id），已本地嵌入 works/imgs/arxiv-2512-13607/。
+- **未核对项（诚实记录）**：12 张编号图中只有 3 张**栅格化目视**，其余按同一 LaTeXML 生成路径推定、未逐张目视；22 张表做过非空单元格计数（3083 ≡ 3083）与数字 token 对 PDF 文本层 0 缺失核对，但未逐格复算派生值（如各阶段增量的平均值）；7 处提示词模板按原文保留英文未译；"正文零增写"以装配器断言（数学段与引用集合逐字符一致）+ 逐单元数字多重集守住，未做全文逐句人工回看。
+
+## 🔍 观察项 / 候选材料（不计入 166 篇）
 
 | 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
 |---|---|---|---|---|

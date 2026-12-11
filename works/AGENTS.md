@@ -38,6 +38,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | arxiv-2612-12161-translation.md | HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy | arXiv:2612.12161 | 容错量子计算 / 分离式存储层次 / 存储访问调度 / CST 与 MCI 度量 / 与 #130 #160 构成量子体系结构支线 |
 | arxiv-2612-15488-translation.md | On the science of autonomous research and discovery I | arXiv:2612.15488 | 自主研究系统 / MARS 评测方法论 / 持续学习 / 想法多样性 / 多智能体加速 / NK 模型与 Metropolis / 首达与 Weibull 标度 |
 | arxiv-2612-11484-translation.md | MiniMax-M4: Scaling Model Intelligence Under Compute Constraints | arXiv:2612.11484 | 稀疏注意力 / KV 卸载 / 训练与推理基础设施 / 后训练 RL / 多教师蒸馏 |
+| nemotron-cascade-translation.md | Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models | arXiv:2512.13607 | 后训练 / 级联 RL 配方 / RLHF 与 RLVR 相互作用 / 统一推理模型 / 竞技编程与 SWE |
 | arxiv-2612-09588-translation.md | MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving | arXiv:2612.09588 | 稀疏注意力 / KV 分层卸载 / 分离式 SSD 池 / GPU 直驱 I/O / 模型-存储协同设计 |
 | arxiv-2612-13385-translation.md | Scaling Looped Language Models: Regularization and Efficiency in Depth | arXiv:2612.13385 | 循环语言模型 / 混合专家 / 专家绑定 / 自正则化 / token 效率 |
 | arxiv-2602-08009-translation.md | Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective | arXiv:2602.08009 | 多智能体协同 / 发布-订阅协议 / 贝叶斯声誉 / 拜占庭鲁棒性 |
