@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（165 篇）
+### 翻译作品（166 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 编码智能体能否加速社会科学？ | 官方研究博客（预注册 RCT / AI 与科研生产力；边界材料） | 2026-12-07 | [works/anthropic-social-science-rct-translation.md](works/anthropic-social-science-rct-translation.md) |
 | KVCC：将 KV 缓存优化编译进生产推理引擎 | 学术论文（ML 系统 / LLM 推理引擎 / 编译器与 DSL；KV 缓存优化插件化） | 2026-12-10 | [works/arxiv-2612-16243-translation.md](works/arxiv-2612-16243-translation.md) |
 | Nemotron-Cascade：以级联强化学习扩展通用推理模型 | 技术报告（后训练 / 级联 RL 配方 / 统一推理模型 / 竞技编程与软件工程） | 2025-12-15 | [works/nemotron-cascade-translation.md](works/nemotron-cascade-translation.md) |
 | HINT：降低分离式量子存储层次中的存储开销 | 学术论文（量子计算体系结构 / 存储访问调度 / 量子编译） | 2026-12-07 | [works/arxiv-2612-12161-translation.md](works/arxiv-2612-12161-translation.md) |

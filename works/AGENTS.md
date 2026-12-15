@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| anthropic-social-science-rct-translation.md | Can coding agents accelerate social science? | Anthropic Research（RCT；配套 Anthropic Institute WP 2026-03） | 编码智能体 / 预注册 RCT / 科研生产力 / 非编码瓶颈 / 模型能力边界（与 claude-shaped-science 互补） |
 | arxiv-2612-16243-translation.md | KVCC: Compiling KV Cache Optimizations into Production Inference Engines | arXiv:2612.16243 | KV 缓存优化 / LLM 推理引擎 / DSL 与编译器 / 插件化扩展接口 / 跨引擎可移植（与 KIVI/SnapKV 等具体方法为上下位关系） |
 | arxiv-2612-12161-translation.md | HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy | arXiv:2612.12161 | 容错量子计算 / 分离式存储层次 / 存储访问调度 / CST 与 MCI 度量 / 与 #130 #160 构成量子体系结构支线 |
 | arxiv-2612-15488-translation.md | On the science of autonomous research and discovery I | arXiv:2612.15488 | 自主研究系统 / MARS 评测方法论 / 持续学习 / 想法多样性 / 多智能体加速 / NK 模型与 Metropolis / 首达与 Weibull 标度 |
