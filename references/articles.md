@@ -11,11 +11,13 @@
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
 > **当前规模：168 篇文章**。最近一次同步：2026-12-15。
+
 ---
 
 ## 📚 文章索引
 
 ### 1. Kimi K3：开放前沿智能
+
 - **原标题**：KIMI K3: OPEN FRONTIER INTELLIGENCE
 - **作者**：Kimi 团队（月之暗面 Moonshot AI）
 - **日期**：2026-07-27
@@ -33,6 +35,7 @@
 - **技术价值**：S 级（全球首个开放 3T 级模型，开源前沿重大突破）
 
 ### 2. 在 NVIDIA GB300 NVL72 上创造 MoE 预训练世界记录
+
 - **原标题**：Setting a World Record for MoE Pre-Training on NVIDIA GB300 NVL72
 - **作者**：Kirthi Devleker
 - **日期**：2026-07-21
@@ -50,6 +53,7 @@
 - **技术价值**：A 级（MoE 训练基础设施新标杆）
 
 ### 3. 大规模隐藏解码：大语言模型的潜在计算扩展
+
 - **原标题**：Hidden Decoding at Scale: Latent Computation Scaling for Large Language Models
 - **作者**：WeChat AI Team（微信 AI 团队）
 - **日期**：2026-07-09
@@ -67,6 +71,7 @@
 - **技术价值**：A 级（新的模型扩展范式）
 
 ### 4. OlmoEarth 平台：行星级地理空间推理
+
 - **原标题**：The OlmoEarth Platform: Geospatial inference at planetary scale
 - **作者**：Allen Institute for AI
 - **日期**：2026-07-28
@@ -84,6 +89,7 @@
 - **技术价值**：A 级（地球观测基础模型工业级部署架构）
 
 ### 5. CoSA：通过代理-内核协同设计的稀疏注意力加速长上下文推理
+
 - **原标题**：CoSA: Accelerating Long-Context Inference via Proxy-Kernel Co-Designed Sparse Attention
 - **作者**：Yufei Xue, Lin Niu, Hong Liu 等（腾讯）
 - **日期**：2026-07-28
@@ -100,6 +106,7 @@
 - **技术价值**：S 级（长上下文推理优化的重大突破，系统-算法协同设计范式）
 
 ### 6. ForgetBench：大语言模型长期参数记忆遗忘动态基准
+
 - **原标题**：ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models
 - **作者**：Ruxi Gu, Zhenliang Zhang, Wei Wang
 - **日期**：2026-07-29
@@ -116,6 +123,7 @@
 - **技术价值**：A 级（知识编辑领域新评测基准，填补持续学习评估空白）
 
 ### 7. 语言模型中的全局工作空间
+
 - **原标题**：A global workspace in language models
 - **作者**：Anthropic AI 团队
 - **日期**：2026 年
@@ -132,6 +140,7 @@
 - **技术价值**：S 级（可解释性研究重大突破，AI 对齐与安全的实用工具）
 
 ### 8. SVR：通过联合判定-置信度强化学习实现自适应测试时计算的自我验证精炼
+
 - **原标题**：SVR: Self-Verifying Refinement via Joint Verdict-Confidence Reinforcement Learning for Adaptive Test-Time Compute
 - **作者**：Hongyu Chen, Liang Lin, Guangrun Wang（中山大学）
 - **日期**：2026-07-30
@@ -149,6 +158,7 @@
 - **技术价值**：S 级（测试时计算自适应分配的重大突破，无需外部验证器）
 
 ### 9. LATCH：扩散语言模型的候选感知解码
+
 - **原标题**：Where and When to Commit: Candidate-Aware Decoding for Diffusion Language Models
 - **作者**：Chia-Ming Lee, Ming-Ching Chang, Xin Li, Yu-Lun Liu, Chih-Chung Hsu
 - **日期**：2026-07-30
@@ -166,6 +176,7 @@
 - **技术价值**：S 级（扩散语言模型推理加速重大突破，训练无关优化新范式）
 
 ### 10. 从专家归约到行为分歧：追踪稀疏 MoE 推理中的数值状态
+
 - **原标题**：From Expert Reduction to Behavioral Divergence: Tracing Numerical State through Sparse MoE Inference
 - **作者**：Tianyang Zhu（独立研究者）
 - **日期**：2026-07-30
@@ -183,6 +194,7 @@
 - **技术价值**：S 级（MoE 数值稳定性的重大发现，为运行时和硬件设计提供数值兼容性契约）
 
 ### 11. 虚拟宽度网络
+
 - **原标题**：Virtual Width Networks
 - **作者**：ByteDance Seed Team
 - **日期**：2025-11-17
@@ -199,6 +211,7 @@
 - **技术价值**：S 级（突破宽度-计算二次方耦合，提出模型扩展新维度，理论 + 大规模验证）
 
 ### 12. GFlowRL：将分布匹配强化学习扩展到大语言模型
+
 - **原标题**：GFlowRL: Scaling Distribution-Matching RL to Large Language Models
 - **作者**：Xiaodong Liu, Michael Xu, Jack W. Stokes, Paul Smolensky, Doug Burger, Jianfeng Gao
 - **日期**：2026-07-27
@@ -216,6 +229,7 @@
 - **技术价值**：A 级（LLM 后训练核心算法突破，分布匹配 RL 工程化里程碑）
 
 ### 13. AURORA-LM：面向连续潜在扩散语言建模的自编码统一表示
+
 - **原标题**：AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling
 - **作者**：Jiajun Liang, Yucheng Liao, Yukang Cao, Jiazhe Wei, Ken Li, Wende Tan, Jiankun Zhang, ZY Cui, Jingkang Yang, Liucheng Guo, Shiqi Yang, B. Yang, Caifeng Shan, Ziwei Liu, Chenyang Si
 - **日期**：2026-08-03
@@ -234,6 +248,7 @@
 - **技术价值**：S 级（连续语言生成范式突破，解耦表示学习与分布建模的方法论创新）
 
 ### 14. MA-LoT：基于多智能体 Lean 的长链式思考推理增强形式化定理证明
+
 - **原标题**：MA-LoT: Multi-Agent Lean-based Long Chain-of-Thought Reasoning enhances Formal Theorem Proving
 - **作者**：Ruida Wang, Rui Pan, Yuxin Li, Jipeng Zhang, Yizhen Jia, Shizhe Diao, Renjie Pi, Junjie Hu, Tong Zhang
 - **日期**：2025-03
@@ -251,6 +266,7 @@
 - **技术价值**：S 级（形式化验证与 Long CoT 结合的首个框架，多智能体协作新范式）
 
 ### 15. 轻量语言模型的检索增强推理
+
 - **原标题**：Retrieval-Augmented Reasoning with Lean Language Models
 - **作者**：Ryan Sze-Yin Chan, Federico Nanni, Tomas Lazauskas, Rosie Wood, Penelope Yong, Lionel Tarassenko, Mark Girolami, James Geddes, Andrew Duncan
 - **日期**：2025-08-15
@@ -270,6 +286,7 @@
 - **技术价值**：A 级（轻量模型 RAG+推理整合工程化方案，隐私保护场景实用突破）
 
 ### 16. LLaDA MoE v2：扩展混合专家扩散语言模型
+
 - **原标题**：LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models
 - **作者**：Fengqi Zhu, Shaoxuan Xu, Jingyang Ou, Zebin You, Yipeng Xing, Huabin Liu, Xiaolu Zhang, Jun Zhou, Zhenzhong Lan, Yankai Lin, Wayne Xin Zhao, Jianguo Li, Chongxuan Li, Ji-Rong Wen（人大高瓴 AI 学院、蚂蚁集团）
 - **日期**：2026-08-04
@@ -288,6 +305,7 @@
 - **技术价值**：S 级（首次系统化 MoE dLLM 缩放定律，填补该领域空白，理论+大规模验证完整）
 
 ### 17. 全带宽 Transformer
+
 - **原标题**：Full-bandwidth transformer
 - **作者**：Xi Wang, Ziyang Cai, Zheng Zhan, Harry Dong, Ying Fan, Gustavo de Rosa, Tim Pearce, John Langford（Johns Hopkins University, Princeton University, Microsoft）
 - **日期**：2026-08-09
@@ -307,6 +325,7 @@
 - **技术价值**：S 级（Transformer 架构核心创新，首次系统解决步间反馈带宽问题，理论+训练+验证完整）
 
 ### 18. Transformer 是贝叶斯网络
+
 - **原标题**：Transformers are Bayesian Networks
 - **作者**：Greg Coppola
 - **日期**：2026-03-17
@@ -324,6 +343,7 @@
 - **技术价值**：S 级（Transformer 理论基础重大突破，形式化证明 + 实验双重验证，解答"为什么有效"的根本问题）
 
 ### 19. 超循环 Transformer
+
 - **原标题**：Hyperloop Transformers
 - **作者**：Abbas Zeitoun, Lucas Torroba-Hennigen, Yoon Kim
 - **日期**：2026-04-23
@@ -342,6 +362,7 @@
 - **技术价值**：A 级（参数高效架构创新，实验严谨全面，适用边缘部署场景，工程实用价值高）
 
 ### 20. 可变宽度 Transformer
+
 - **原标题**：Variable-Width Transformers
 - **作者**：Zhaofeng Wu, Oliver Sieberling, Shawn Tan, Rameswar Panda, Yury Polyanskiy, Yoon Kim
 - **日期**：2026-06-16
@@ -360,6 +381,7 @@
 - **技术价值**：A 级（架构设计新范式，理论证明与实验验证结合紧密，为非均匀容量分配提供系统化研究）
 
 ### 21. SlimQwen：大规模 MoE 模型预训练中的剪枝与蒸馏探索
+
 - **原标题**：SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training
 - **作者**：Shengkun Tang, Zekun Wang, Bo Zheng, Liangyu Wang, Rui Men, Siqi Zhang, Xiulong Yuan, Zihan Qiu, Zhiqiang Shen, Dayiheng Liu
 - **日期**：2026-05-09（v1）、2026-05-18（v2）
@@ -379,6 +401,7 @@
 - **技术价值**：S 级（MoE 预训练规模压缩的首个系统性研究，方法创新+大规模实验验证，填补该领域研究空白，对工业界有重要参考价值）
 
 ### 22. 超越 RLHF：对齐的统一理论框架
+
 - **原标题**：Beyond RLHF: A Unified Theoretical Framework of Alignment
 - **作者**：Jihun Yun, Juno Kim, Jongho Park, Junhyuck Kim, Jongha Jon Ryu, Jaewoong Cho, Kwang-Sung Jun
 - **日期**：2025-06-02（v1）、2026-05-18（v2）
@@ -394,12 +417,13 @@
     2. **偏好蒸馏**：类似 REBEL，但从 Bradley-Terry 模型明确推导，使用期望偏好而非平方损失
     3. **反向 KL**（RKL）：RLHF 的修正版本，带额外熵项，γ→0 时退化为 RLHF
   - 证明三种方法均享有强非渐近 O(1/n) 收敛保证（首个从配对反馈学习分布的此类保证）
-  - 理论解释经验发现：RKL（类 RLHF）比 PMLE（类 DPO）有更优保证，依赖 C_ℛ 而非 C_Π
+  - 理论解释经验发现：RKL（类 RLHF）比 PMLE（类 DPO）有更优保证，依赖 C*ℛ 而非 C*Π
   - 识别 RLHF 的渐近困境：固定 β 导致欠拟合，β→0 导致退化；RKL 避免此问题
   - 实验验证：TL;DR 摘要任务胜率优于基线，通用对话生成更受偏好的响应
 - **技术价值**：S 级（为 RLHF 提供严格理论正当性，统一框架允许不同方法理论比较，首次从理论上确认 RLHF 优于 DPO 的经验发现，填补对齐领域理论基础空白）
 
 ### 23. VecInfer：通过离群值抑制向量量化实现高效低比特 KV 缓存的 LLM 推理
+
 - **原标题**：VecInfer: Efficient LLM Inference with Low-Bit KV Cache via Outlier-Suppressed Vector Quantization
 - **作者**：Dingyu Yao, Chenxu Yang, Zhengyang Tong, Zheng Lin, Wei Liu, Jian Luan, Weiping Wang
 - **日期**：2026-07（ACL 2026）
@@ -418,6 +442,7 @@
 - **技术价值**：S 级（KV 缓存向量量化的重大突破，解决超低比特量化的核心难题，系统实现完整且开源，填补仓库 KV 缓存量化方向空白）
 
 ### 24. ZeroLock：基于模块化更新解耦的并发内存高效 LLM 训练
+
 - **原标题**：ZeroLock: Concurrent Memory-Efficient LLM Training via Modular Update Decoupling
 - **作者**：Wentao Dai, Xuanran Li, Yuxiang Zhang, Ming Tang, Chao Huang
 - **日期**：2026-08-08
@@ -436,6 +461,7 @@
 - **技术价值**：S 级（边缘设备 LLM 微调完整解决方案，填补 BP-free 训练和移动端部署空白，算法-理论-系统三位一体）
 
 ### 25. Intern-S2-Preview：科学智能体基础模型
+
 - **原标题**：Intern-S2-Preview: Scientific Agentic Foundation Model
 - **作者**：Intern-S2-Preview Team, Shanghai AI Laboratory
 - **日期**：2026-08
@@ -453,6 +479,7 @@
 - **技术价值**：S 级（首个系统性整合科学多模态理解、长时域智能体、可扩展 RL 的工作，工程实践深度极高，填补智能体 RL 工程实践空白）
 
 ### 26. LLM 预预训练的不稳定性：并非总是有效——多语言调查研究
+
 - **原标题**：Instability of LLM Pre-Pretraining: It Doesn't Always Help. An Investigation on Multiple Languages
 - **作者**：Sofiia Riazhskykh, Nam Luu, Ondřej Bojar（查理大学）
 - **日期**：2026-08-09
@@ -470,6 +497,7 @@
 - **技术价值**：A 级（对热门预训练优化方法的批判性验证，强调实验鲁棒性，具有重要方法论意义）
 
 ### 27. 多智能体 AI 工作流中的 Token 优化与上下文窗口管理
+
 - **原标题**：Token Optimization and Context Window Management in Multi-Agent AI Workflows
 - **作者**：Dvir Shamay
 - **日期**：2026-08-17
@@ -487,6 +515,7 @@
 - **技术价值**：S 级（多智能体工作流优化重大突破，系统化方法论 + 严格实验验证 + 工程实践价值）
 
 ### 28. MoNe：面向高效长上下文推理的模块化神经记忆
+
 - **原标题**：MoNe: Modular Neural Memory for Efficient Long Context Inference
 - **作者**：Wonguk Cho, Kyubyung Chae, Tribhuvanesh Orekondy, Sunghyun Park, Hyoungwoo Park, Jeongho Kim, Arash Behboodi, Kyuwoong Hwang, Sungrack Yun（高通AI研究院）
 - **日期**：2026-08-18
@@ -504,6 +533,7 @@
 - **技术价值**：A 级（长上下文推理优化重大突破，模块化设计 + 测试时学习范式创新，工程实用性强）
 
 ### 29. Data-DPO：用于大模型后训练数据选择的直接偏好优化
+
 - **原标题**：Data-DPO: Direct Preference Optimization for Target Model Data Selection in LLM Post-Training
 - **作者**：Peng Sun, Yi Yang, Antong Zhang, Chunxiao Li, Yanbo Wang, Dianbo Liu, Xin Chen, Kai Yu, Lu Chen, Tianfan Fu
 - **日期**：2026-08-05
@@ -521,6 +551,7 @@
 - **技术价值**：S 级（SFT 数据选择方法论创新，将 DPO 迁移到数据选择领域，实验充分且性能稳定）
 
 ### 30. 基于图结构在线难度估计的高效 RLVR 调度
+
 - **原标题**：Efficient RLVR Scheduling via Graph-Structured Online Difficulty Estimation
 - **作者**：Zhizhao Liu, Zhiliang Tian, Xi Wang, Zhihua Wen, Yihang Xiong, Zhiquan Lai, Dongsheng Li
 - **日期**：2026-08-18
@@ -539,6 +570,7 @@
 - **技术价值**：A 级（RLVR 训练调度优化重大突破，方法论完整且具备工程实用性）
 
 ### 31. Abra：扩散图像训练的缩放
+
 - **原标题**：Abra: Scaling Diffusion Image Training
 - **作者**：Kyle Chickering, Wei-An Lin, Swayam Bhanded, Dan Saunders, Akshat Tripathi, Jiaming Song, Shyamal Buch, Xinchen Yan（Luma AI）
 - **日期**：2026-08-18
@@ -557,6 +589,7 @@
 - **技术价值**：S 级（视觉生成缩放定律重大突破，填补扩散模型计算最优研究空白，200 TPP 规则具有重要实践指导价值）
 
 ### 32. Agentic ESOpt：以最小GPU内存需求微调长视距LLM智能体
+
 - **原标题**：Agentic ESOpt: Fine-Tuning Long-Horizon LLM Agents with Minimal GPU Memory Requirements
 - **作者**：Zhi Zheng, Rongsheng Chen, Yunpeng Ba, Zhenkun Wang, Yee Whye Teh, Wee Sun Lee
 - **机构**：新加坡国立大学（NUS）
@@ -578,6 +611,7 @@
 - **技术价值**：S 级（长视距智能体微调重大突破，ES vs RL系统对比，理论+实验完整，27B全参数微调工程价值高）
 
 ### 33. ArmorOCR: 通过观察迁移自蒸馏实现基础化对抗性视觉感知
+
 - **原标题**：ArmorOCR: Grounded Adversarial Visual Perception via Observation-Transferred Self-Distillation
 - **作者**：Linhan Cao, Siyuan Li, Jun Lan, Liangbo He, Guannan Li, Xiaolei Huang, Jun Jia, Shuheng Zhou, Huijia Zhu, Weiqiang Wang, Wei Sun
 - **日期**：2026-08-20
@@ -598,6 +632,7 @@
 - **技术价值**：S 级（首个区域定位对抗性OCR基准，观察迁移自蒸馏方法论创新，系统化分类法与实验验证）
 
 ### 34. AI 推理的经济学：何时「思考」反而拖累性能
+
 - **原标题**：The Economics of AI Reasoning
 - **作者**：Sherif Cherfa
 - **日期**：2026 年初（推测）
@@ -617,6 +652,7 @@
 - **注意**：作者来自 Cerebras（高性能 AI 硬件厂商），快速推理是其产品优势，观点可能受立场影响
 
 ### 35. Cerebras 如何构建企业知识库
+
 - **原标题**：How Cerebras Built Its Enterprise Knowledge Base
 - **作者**：Isaac Tai, Daniel Kim, Mike Gao
 - **日期**：2026
@@ -637,6 +673,7 @@
 - **技术价值**：A 级（完整的企业级 RAG 系统工程实践，15,000 次/天生产验证）
 
 ### 36. 分离式推理：专用硬件如何重塑 AI 推理架构
+
 - **原标题**：Disaggregated Inference
 - **作者**：Sarah Chieng
 - **日期**：2026
@@ -655,6 +692,7 @@
 - **技术价值**：A 级（推理系统架构重大创新，异构硬件优化，云规模工程实践）
 
 ### 37. Sentence Transformers 中的多向量（晚期交互）嵌入模型
+
 - **原标题**：Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers
 - **作者**：Hugging Face
 - **日期**：2026-08-18
@@ -676,6 +714,7 @@
 - **技术价值**：A 级（晚期交互检索系统性介绍，完整实践指南，多模态统一框架）
 
 ### 38. 通过 LFM2.5-DSpark 实现高达 3.2 倍的推理加速
+
 - **原标题**：Up to 3.2x Faster Inference with LFM2.5-DSpark
 - **作者**：Liquid AI 团队
 - **日期**：2026-08-20
@@ -695,6 +734,7 @@
 - **技术价值**：A 级（推测解码前沿技术，完整工程落地方案，从数据中心到边缘设备）
 
 ### 39. 通过 NVIDIA DSX MaxLPS 最大化 AI 工厂每瓦性能
+
 - **原标题**：Maximizing AI Factory Performance per Watt with NVIDIA DSX MaxLPS
 - **作者**：Sarah McKenney, Harry Petty
 - **日期**：2026-08-21
@@ -719,6 +759,7 @@
 - **技术价值**：A 级（AI 数据中心能效优化系统级方案，软件-硬件-设施三层协同，完整实施路径）
 
 ### 40. 指挥者与引擎：通往协同设计推理之路
+
 - **原标题**：The Conductor and the Engine: A Path Towards Co-Designed Reasoning
 - **作者**：Ganesh Venkatesh 等
 - **日期**：2025-09-24
@@ -739,6 +780,7 @@
 - **技术价值**：A 级（推理优化工程实践方法论，中小模型超越大模型的系统级解决方案，完整消融实验与开源承诺）
 
 ### 41. DREAM：通过精炼目标特征和熵自适应交叉注意力融合实现多模态推测解码
+
 - **原标题**：DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding
 - **作者**：Yunhai Hu, Tianhua Xia, Zining Liu, Rahul Raman, Xingyu Liu, Bo Bao, Eric Sather, Vithursan Thangarasa, Sai Qian Zhang
 - **日期**：2025-05-25
@@ -764,6 +806,7 @@
 - **技术价值**：A 级（VLM 推测解码领域填补空白，系统化方法论，5 个 VLM × 6 个基准 × 6 个基线的完整验证）
 
 ### 42. 别偷懒：CompleteP 实现计算高效的深度 Transformer
+
 - **原标题**：Don't be lazy: CompleteP enables compute-efficient deep transformers
 - **作者**：Nolan Dey, Bin Claire Zhang, Lorenzo Noci, Mufan Li, Blake Bordelon, Shane Bergsma, Cengiz Pehlevan, Boris Hanin, Joel Hestness
 - **日期**：2025-05-02（v4: 2026-01-19）
@@ -789,6 +832,7 @@
 - **技术价值**：A 级（解决深度模型训练的根本性问题，完整理论框架 + 大规模实验验证 + 开源实现，填补参数化方法技术空白）
 
 ### 43. PTPP-Aware 适应缩放定律：预测未见预训练预算下的领域适应性能
+
 - **原标题**：PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets
 - **作者**：Avraham Sheinin, Natalia Vassilieva, Shaheer Muhammad (Cerebras Systems), Preslav Nakov (MBZUAI)
 - **日期**：2025-10-27
@@ -807,6 +851,7 @@
 - **技术价值**：A 级（CPT 缩放定律预测能力重大突破，填补跨预算预测空白，方法论完整且具备实践指导价值）
 
 ### 44. 校准推理：面向动态高效问题求解的解释性验证器
+
 - **原标题**：Calibrated Reasoning: An Explanatory Verifier for Dynamic and Efficient Problem-Solving
 - **作者**：Anisha Garg, Engin Tekin, Yash More, David Bick, Nishit Neema, Ganesh Venkatesh (Cerebras)
 - **日期**：2025-09-24
@@ -831,6 +876,7 @@
 - **技术价值**：A 级（首次系统性训练成对解释性验证器，测试时计算扩展重要突破，方法论完整，实验充分）
 
 ### 45. 量化感知修复：一个超越其全精度原模型的压缩4位模型
+
 - **原标题**：Quantization-Aware Healing: A Practical Recipe for Recovering Compressed, 4-Bit LLMs
 - **作者**：Multiverse Computing Team
 - **日期**：2026-08-07
@@ -853,6 +899,7 @@
 - **技术价值**：A 级（量化修复方法论突破，颠覆"量化必然损失精度"假设，工业级验证完整，开源模型可直接应用）
 
 ### 46. Maia 200：用于大规模 AI 加速的软件定义数据流系统
+
 - **原标题**：Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration
 - **作者**：Sherry Xu, Marco Heddes, Jackson Peng, Tom Savell, Monica Tang, Prashant Ranjan, Jesse Benson, Ofer Dekel, Saurabh Dighe, Anupama Kurpad, Artour Levin, Matthew Mattina, George Petre, Cheng Tang, Yuan Yu, Li Zhang, Torsten Hoefler（Microsoft Corporation）
 - **日期**：2026-08-25
@@ -874,6 +921,7 @@
 - **技术价值**：S 级（工业界最高水平的 AI 加速器架构论文，SDLA 概念可能影响整个行业，从理论到实现到部署的完整闭环，TSMC 3nm 工艺 140B 晶体管）
 
 ### 47. 使用集成光子学的可编程传输中计算
+
 - **原标题**：Programmable Compute-in-Transit using Integrated Photonics
 - **作者**：Imon Kundu, Livi Hammond, Jamie Todd, Kriti Goel, Peter Simpson, Jaganath Rajendra, Florent Michel, Jack Crawford, Flavio Bergamaschi, Robert Todd, Nick New（Optalysys）
 - **日期**：2026-08-21
@@ -892,6 +940,7 @@
 - **技术价值**：A 级（光子计算从理论到硬件原型的重要突破，针对现实数据移动瓶颈提供创新解决方案，在 FHE 和 PQC 场景验证实用性）
 
 ### 48. Cerebras CS-4 发布：最快的 AI 加速器再次提速
+
 - **原标题**：Introducing Cerebras CS-4: The Fastest AI Gets Faster
 - **作者**：Angela Yeung, Eric Gardner
 - **日期**：2026-08-27
@@ -914,6 +963,7 @@
 ---
 
 ### 49. FlashAccel：利用高带宽闪存实现高吞吐量 LLM 推理
+
 - **原标题**：FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference
 - **作者**：Xinyu Wang, Yalong Xue, Xiaotian Sun, Xiaoyu Zhang, Xinjiang Zhang, Chunmeng Dou, Xueqi Li, Xiaoming Chen（中科院计算所）
 - **日期**：2026-07-11
@@ -931,6 +981,7 @@
 - **技术价值**：S 级（首次系统性提出 HBF 用于 LLM 推理，填补存储系统与 LLM 推理结合的空白，完整的问题分析-设计方案-实验验证，中科院计算所在 AI 系统架构的前沿探索）
 
 ### 50. FLINT：利用高带宽闪存高效实现容量可扩展的 LLM 推理加速
+
 - **原标题**：FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
 - **作者**：Geraldo F. Oliveira, Arash Tavakkol, Xiangyu Zhu, Ahmet Caner Yüzügüler, Vamanan Arulchelvan, Lukas Cavigelli, Renzo Andri, Mohammad Sadrosadati, Jia Xinglei, Onur Mutlu, Zhou Ke, Shai Bergman, Ji Zhang（华为技术瑞士 AG、华为技术有限公司、ETH Zürich、HUST）
 - **日期**：2026-08-25
@@ -951,6 +1002,7 @@
 - **技术价值**：S 级（首个工作负载驱动的 HBF 推理系统，解决超大 LLM 单 GPU 部署难题，幻影平面刷新为闪存可靠性管理提供新范式，完整的问题识别-机制设计-实验验证闭环，HBF 商业化前夜的关键技术参考）
 
 ### 51. TensorLift：通过 MLIR 语义提升从加速器 RTL 自动提取张量级 ISA 语义
+
 - **原标题**：TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting
 - **作者**：Ruijie Gao, Haoran Jin, Jirong Yang, Nathaniel Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
 - **日期**：2026-04-15（arXiv v1），2026-08-26（v3）
@@ -962,6 +1014,7 @@
 - **技术价值**：S 级（开创性系统，填补 RTL 到 ISA 自动提取空白，消除加速器软件栈最大瓶颈，完整方法论 + 形式化验证 + 端到端评估）
 
 ### 52. Zomboss：重新思考新兴加速器的智能体内核生成
+
 - **原标题**：Rethinking Agentic Kernel Generation for Emerging Accelerators
 - **作者**：Ruijie Gao, Jirong Yang, Barry Lyu, Haoran Jin, Nathan Bleier（密歇根大学、德克萨斯大学奥斯汀分校）
 - **日期**：2026-08-01
@@ -978,6 +1031,7 @@
 - **技术价值**：A 级（首次系统化解决加速器内核生成的智能体–编译器协作问题，编译器 × AI 智能体交叉领域突破）
 
 ### 53. 层序反转：重新审视大语言模型中的潜在多跳推理
+
 - **原标题**：Layer-Order Inversion: Rethinking Latent Multi-Hop Reasoning in Large Language Models
 - **作者**：Xukai Liu, Ye Liu, Jipeng Zhang, Yanghai Zhang, Kai Zhang, Qi Liu（中国科学技术大学、香港科技大学）
 - **日期**：2026-01-07（v1），2026-08-26（v2）
@@ -995,6 +1049,7 @@
 - **技术价值**：A+ 级（挑战主流假设的开创性工作，提出概率框架重新定义多跳推理理解，方法论严谨，统一解释多种现象）
 
 ### 54. 揭秘语言模型的强化学习后训练
+
 - **原标题**：Demystifying Reinforcement Learning Post-Training of Language Models
 - **作者**：Donovan Clay, Saket Gollapudi, Sankar Harilal, Min Jang, Jacob Morrison, Sewoong Oh, Natasha Jaques
 - **机构**：University of Washington; Allen Institute for AI
@@ -1014,6 +1069,7 @@
 - **技术价值**：S 级（填补 RL 后训练机制理解空白，调和文献矛盾，为"RL 是否能学习新行为"提供细致答案，明确定位为教学导向的 primer，连接经典 RL 与 LLM 后训练的桥梁）
 
 ### 55. 前缀滑动：实现高效的测试时扩展
+
 - **原标题**：Prefix Sliding for efficient test-time scaling
 - **作者**：Niklas Muennighoff, Zhengyang Wang, Zeyi Chen, Weijia Shi, Binyuan Hui, John Yang, Dapeng Jiang, Mika Senghaas, Fares Obeid, Johannes Hagemann, Sami Jaghouar, Ludwig Schmidt, Percy Liang, Jason Wei, Andrew Y. Ng, Luke Zettlemoyer, Yejin Choi, Mike Lewis
 - **日期**：2026-08-26
@@ -1033,6 +1089,7 @@
 - **技术价值**：A+ 级（解决长上下文推理成本痛点，方法简单有效，作者阵容顶级，开箱即用支持预训练模型，为测试时扩展开辟新可能）
 
 ### 56. 理解大语言模型推理的能耗扩展：跨上下文长度与注意力架构的研究
+
 - **原标题**：Understanding the Energy Scaling of Large Language Model Inference Across Context Lengths and Attention Architectures
 - **作者**：Molka Chkir, Syed Muhammad Danish, Jos Höll, Arghavan Asad
 - **日期**：2026-08-25
@@ -1051,6 +1108,7 @@
 - **技术价值**：A 级（填补注意力机制能耗扩展研究空白，方法论严谨，为模型部署提供实证指导）
 
 ### 57. SelfGraphRAG: 用合成问答生成弥合基于图的 RAG 中的监督空白
+
 - **原标题**：SelfGraphRAG: Bridging the Supervision Gap in Graph-Based RAG with Synthetic QA Generation
 - **作者**：Ben Lagnese, Manas Gaur
 - **日期**：2026-08-25
@@ -1069,6 +1127,7 @@
 - **技术价值**：A 级（填补 Graph RAG 实际部署的监督学习空白，提供从问题定义到方法论到实验验证的完整闭环，为无标注场景下的图检索训练提供可复现方案）
 
 ### 58. 基于MLLM路由的异构集成模型：实现鲁棒的跨数据集图像分类
+
 - **原标题**：MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification
 - **作者**：Daniel Perkins, John Squires, Janou Milligan, Chandra Raskoti, Linda Ungerboeck（田纳西大学）
 - **日期**：2026-08-27
@@ -1088,6 +1147,7 @@
 - **技术价值**：A 级（MLLM作为智能体路由器的重要应用突破，跨域泛化是实际部署关键问题，零样本路由避免额外训练成本，提供开源实现）
 
 ### 59. Cocoon：基于相关噪声的差分隐私训练系统架构
+
 - **原标题**：Cocoon: A System Architecture for Differentially Private Training with Correlated Noises
 - **作者**：Donghwan Kim, Xin Gu（宾夕法尼亚州立大学）；Jinho Baek, Timothy Lo, Younghoon Min, Kwangsik Shin, Jongryool Kim（SK 海力士）；Jongse Park（韩国科学技术院）；Kiwan Maeng（宾夕法尼亚州立大学）
 - **日期**：2026-07
@@ -1106,6 +1166,7 @@
 - **技术价值**：A 级（填补差分隐私训练系统优化空白，OSDI 2026 系统顶会，完整的性能特征分析-系统设计-真实硬件实现闭环，为隐私保护 AI 的实际部署提供关键系统支持）
 
 ### 60. Prot42：面向目标感知蛋白质结合剂生成的新型蛋白质语言模型家族
+
 - **原标题**：Prot42: a Novel Family of Protein Language Models for Target-aware Protein Binder Generation
 - **作者**：Mohammad Amaan Sayeed 等（Inception Institute of Artificial Intelligence, 阿联酋；Cerebras Systems, 美国）
 - **日期**：2025-04-06
@@ -1125,6 +1186,7 @@
 - **技术价值**：A+ 级（AI 大模型技术在计算生物学的重大突破，填补仓库蛋白质/生物 LM 空白，上下文长度突破对多结构域蛋白建模意义重大）
 
 ### 61. OSWorld-Human：计算机使用代理效率基准测试
+
 - **原标题**：OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents
 - **作者**：Reyna Abhyankar, Qi Qi, Yiying Zhang
 - **日期**：2026-05-18
@@ -1140,6 +1202,7 @@
 - **技术价值**：A 级（首次系统性研究 CUA 时序性能，OSWorld-Human 基准填补人类基线空白，WES 评估指标创新，揭示 LLM 延迟瓶颈与视觉定位问题）
 
 ### 62. BOOST：面向低秩大语言模型的瓶颈优化可扩展训练框架
+
 - **原标题**：BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models
 - **作者**：Zhengyang Wang, Ziyue Liu, Ruijie Zhang, Avinash Maurya, Paul Hovland, Bogdan Nicolae, Franck Cappello, Zheng Zhang
 - **日期**：2025-12-13
@@ -1158,6 +1221,7 @@
 - **技术价值**：A 级（首个针对低秩预训练优化张量并行的工作，系统-算法协同设计，填补低秩 LLM 训练可扩展性空白，开源实现）
 
 ### 63. SONAR：去中心化学习中的拓扑与协作基准测试
+
 - **原标题**：SONAR: Benchmarking Topology and Collaboration in Decentralized Learning
 - **作者**：Joyce Yuan, Yichuan Shi, Abhishek Singh, Rishi Sharma, Ramesh Raskar, Jonas Blanc, Martin Jaggi（MIT Media Lab, Microsoft Research, EPFL）
 - **日期**：2026
@@ -1175,6 +1239,7 @@
 - **技术价值**：A 级（去中心化学习拓扑研究的重要突破，MLSys 2026 系统顶会，填补拓扑评测框架空白）
 
 ### 64. CAKE：基于层级偏好的级联自适应KV缓存淘汰
+
 - **原标题**：CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences
 - **作者**：Ziran Qin, Yuchen Cao, Mingbao Lin, Wen Hu, Shixuan Fan, Ke Cheng, Weiyao Lin, Jianguo Li（上海交通大学，蚂蚁集团）
 - **日期**：2025-03-16（初次提交），2025-12-24（v2更新）
@@ -1195,6 +1260,7 @@
 - **技术价值**：A 级（LLM推理优化的重要突破，首次从注意力动态双维度优化KV缓存分配，理论严谨（数学证明），实验全面，代码开源）
 
 ### 65. FlashInfer: 用于大语言模型推理服务的高效且可定制的注意力引擎
+
 - **原标题**：FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving
 - **作者**：Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, Stephanie Wang, Tianqi Chen, Baris Kasikci, Vinod Grover, Arvind Krishnamurthy, Luis Ceze
 - **日期**：2025-01-02（初次提交），2025-04-21（v2更新）
@@ -1217,6 +1283,7 @@
 - **技术价值**：A 级（MLSys 2025 论文，LLM 推理服务注意力优化的系统性解决方案，从 GPU 架构到系统集成的完整技术栈，已在工业界大规模部署）
 
 ### 66. 支持 100 波长复用的并行光计算
+
 - **原标题**：Parallel optical computing capable of 100-wavelength multiplexing
 - **作者**：Xiao Yu, Ziqi Wei, Fangyuan Sha, Xinyu Wang, Yanqi Chu, Zhen Wang, Xilin Han, Hongwei Wang, Shulan Yi, Yuhu Cheng, Guangwei Hu, Peng Xie
 - **日期**：2025
@@ -1235,6 +1302,7 @@
 - **技术价值**：A 级（光计算领域重要突破，首次实现 100 波长并行光信息处理，填补 AI 硬件基础设施技术空白，系统完整从光源到计算核心到误差校正）
 
 ### 67. 光子学迫使芯粒架构重新思考
+
 - **原标题**：Photonics Forces A Chiplet Rethink
 - **作者**：Ann Mutschler
 - **日期**：2026-08-31
@@ -1253,6 +1321,7 @@
 - **技术价值**：A 级（光子芯粒系统级分析，涵盖 TSMC、Intel、Cadence、Siemens、Arteris 等主流厂商，填补光子集成协同设计技术空白）
 
 ### 68. 利用原子-腔相互作用提供全光学非线性的量子光学神经网络
+
 - **原标题**：Quantum optical neural networks using atom-cavity interactions to provide all-optical nonlinearity
 - **作者**：Chuanzhou Zhu, Tianyu Wang, Peter L. McMahon, Daniel Soh
 - **日期**：2026-07-30
@@ -1271,6 +1340,7 @@
 - **技术价值**：A 级（量子光学神经网络架构创新，填补原子-腔系统 + 神经网络交叉领域技术空白，已发表同行评审期刊）
 
 ### 69. 超越峰值 TOPS/W：混合数字、模拟与神经形态计算的系统级视角
+
 - **原标题**：Beyond Peak TOPS/W: A System-Level Perspective on Hybrid Digital, Analogue and Neuromorphic Computing
 - **作者**：Eiman Kanjo, Varuna De Silva
 - **日期**：2026-08-04
@@ -1287,6 +1357,7 @@
 - **技术价值**：S 级（硬件基础设施系统级评估框架，批判性分析评估方法论，填补仓库架构视角空白）
 
 ### 70. 多 GPU LLM 推理中 CPU 引发的性能下降特性分析
+
 - **原标题**：Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference
 - **作者**：Euijun Chung, Yuxiao Jia, Aaron Jezghani, Hyesoon Kim
 - **日期**：2026-08-27（v3）
@@ -1305,6 +1376,7 @@
 - **技术价值**：A 级（IISWC 2026 会议录用，系统性能分析，填补多 GPU 推理中 CPU-GPU 协同优化空白，对智能体服务架构有直接指导价值）
 
 ### 71. Eidola：建模分布式 AI 工作负载中的多 GPU 网络通信流量
+
 - **原标题**：Eidola: Modeling Multi-GPU Network Communication Traffic in Distributed AI Workloads
 - **作者**：Ranganath Selagamsetty, Matthew Poremba, Bradford Beckmann, Joshua San Miguel, Mikko Lipasti（威斯康星大学麦迪逊分校、AMD 研究院）
 - **日期**：2026-06-10
@@ -1325,6 +1397,7 @@
 - **技术价值**：A 级（填补多 GPU 周期级模拟工具空白，时间戳重放新范式，可扩展至数百 GPU，对分布式训练基础设施研究有重要价值）
 
 ### 72. OpenAI 让模型自我优化，GPT-5.6 价格降低 80%
+
 - **原标题**：OpenAI Cut GPT-5.6 Prices 80% by Having the Model Optimize Itself
 - **作者**：Luis Chavez-Mattos（产品总监）
 - **日期**：2026-07-31
@@ -1343,6 +1416,7 @@
 - **技术价值**：A 级（AI 模型参与自身基础设施优化的实际案例，展示工作中的自我改进循环，对行业竞争格局有重要启示）
 
 ### 73. 利用封装内光学和高带宽内存扩展路由器
+
 - **原标题**：Scaling Routers with In-Package Optics and High-Bandwidth Memories
 - **作者**：Isaac Keslassy, Ilay Yavlovich, Jose Yallouz, Tzu-Chien Hsueh, Yeshaiahu Fainman, Bill Lin（Technion, UC Berkeley, UC San Diego）
 - **日期**：2026-02-11
@@ -1363,6 +1437,7 @@
 ---
 
 ### 74. 大语言模型推理硬件的挑战与研究方向
+
 - **原标题**：Challenges and Research Directions for Large Language Model Inference Hardware
 - **作者**：Xiaoyu Ma, David Patterson（Google）
 - **日期**：2026-01-08
@@ -1384,6 +1459,7 @@
 - **技术价值**：S 级（图灵奖得主 David Patterson 领衔，LLM 推理硬件体系结构权威分析，为未来 5-10 年研究方向定调）
 
 ### 75. 基于直接检测的短距离光互连性能优化
+
 - **原标题**：Performance Optimization of Short Reach Optical Interconnects based on Direct Detection
 - **作者**：Luca Potì, Stella Civelli, Marco Secondini, Li Zhang, Dario Cellini, Asfand Nizamani, Ramin Solaimani, Lorenzo De Marinis, Mareli Rodigheri, Pantea Nadimi Goki, Muhammad A. Naz, Giampiero Contestabile, Enrico Forestieri, Fabio Cavaliere
 - **日期**：2026-08-28
@@ -1403,6 +1479,7 @@
 - **技术价值**：A 级（光互连优化统一框架，机器学习在硬件优化中的系统应用，理论+实验完整，工程实用性强）
 
 ### 76. 神经形态架构作为计算神经科学的数值求解器
+
 - **原标题**：Neuromorphic architectures as numerical solvers for computational neuroscience
 - **作者**：Jakob Jordan, Ole Richter, Congyang Li, Mihai A. Petrovici, Rajit Manohar
 - **日期**：2026-08-28
@@ -1421,6 +1498,7 @@
 - **技术价值**：A 级（神经形态计算新范式，系统性理论分析 + 硬件验证，填补连续模型加速空白，耶鲁大学等权威机构）
 
 ### 77. 超越期待：RVV 1.0 在 HPC 中的真实性能基准测试
+
 - **原标题**：Great Expectations: Benchmarking the Real-World Performance of RVV 1.0 in HPC
 - **作者**：Stepan Nassyr, Prateek Chawla, Daniel Seibel, Jayesh Badwaik, Kaveh Haghighi Mood, Andreas Herten（于利希超级计算中心）
 - **日期**：2026-08-28
@@ -1440,6 +1518,7 @@
 - **技术价值**：A 级（填补 RISC-V HPC 硬件评测空白，首次商用 RVV 1.0 芯片系统性能分析，揭示关键微架构瓶颈，为 RISC-V 生态发展提供基准数据）
 
 ### 78. 为 AI 时代设计下一代异步分布式 GPU 架构
+
 - **原标题**：Architecting the Next Generation of Asynchronous, Distributed GPUs for the AI Era
 - **作者**：Junrui Pan, Weili An, Cesar Avalos Baddouh, Ni Kang, Christin David Bose, Aaron Barnes, Ahmad Alawneh, Fangjia Shen, Yechen Liu, Anusuya Nallathambi, Atthin Chandrashekar, Timothy G. Rogers（普渡大学）
 - **日期**：2026-08-23
@@ -1458,6 +1537,7 @@
 - **技术价值**：S 级（首个支持当代 AI 工作负载的周期级 GPU 仿真器，系统性量化异步开销、chiplet NUMA 和多 GPU 瓶颈，为未来 GPU 架构设计提供不可替代的工具和洞察，填补仓库 GPU 微架构仿真空白）
 
 ### 79. 超快前沿推理：Cerebras 在 Hot Chips 2026 的深度技术解析
+
 - **原标题**：Ultrafast Frontier Inference: Cerebras Deep Dive at Hot Chips 2026
 - **作者**：Jessica Liu
 - **日期**：2026-08-27
@@ -1476,6 +1556,7 @@
 - **技术价值**：A+ 级（Hot Chips 2026 会议配套深度技术解读，首次公开 CS-4 系统级工程实现细节和多代产品路线图，代表 wafer-scale 计算架构的最新进展，填补仓库非传统 AI 硬件架构视角）
 
 ### 80. 光子时域处理器中的人工智能
+
 - **原标题**：Artificial Intelligence in a Photonic Temporal Processor
 - **作者**：Youlve Chen, Jinlong Xiang, Yimin Hu, Yuchen Yin, Chaojun Xu, Zhengshun Lei, Xin Wang, Yufeng Zhang, Yixiao Zhu, Qunbi Zhuge, Junwen Zhang, Wei Chu, Tao Lin, Yikai Su, Zhipei Sun, Xuhan Guo
 - **日期**：2026-08-29
@@ -1495,6 +1576,7 @@
 - **技术价值**：A 级（光子计算架构重要创新，首次系统性实现时域光学神经网络，展示从张量处理到生成任务的完整能力，为光子 AI 加速器提供新范式）
 
 ### 81. Beacon: 基于 LLM 多智能体驱动的异构多芯粒深度学习加速器硬件设计空间探索
+
 - **原标题**：Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators
 - **作者**：Boyu Li, Zongwei Zhu, Qianyue Cao, Xi Li, Xuehai Zhou
 - **日期**：2026-08-31
@@ -1516,6 +1598,7 @@
 - **技术价值**：A 级（将 LLM 多智能体应用于硬件设计空间探索，填补架构级组合优化空白，报告驱动方法相比黑盒优化有本质提升，实验充分，代码开源）
 
 ### 82. 如何为 AI 推理精准规划 GPU 容量并优化 TCO
+
 - **原标题**：How to Size GPUs for AI Inference and TCO Without Overspending
 - **作者**：Elizabeth Goodman
 - **日期**：2026-09-01
@@ -1534,6 +1617,7 @@
 - **技术价值**：A 级（系统化的 GPU 推理容量规划与 TCO 优化方法论，填补推理基础设施规划实践指南空白，结合完整决策框架、垂直场景案例和可执行代码，补充仓库在成本优化和容量规划视角的认知空白）
 
 ### 83. GRKV：面向长上下文大语言模型的无训练全局回归 KV 缓存压缩
+
 - **原标题**：GRKV: Global Regression for Training-Free KV Cache Compression in Long-Context LLMs
 - **作者**：Junjie Peng, You Wu, Haoyi Wu, Jialong Han, Xiaohua Xie, Kewei Tu, Jianhuang Lai
 - **日期**：2026-05-29（初版）, 2026-08-31（v2）
@@ -1552,6 +1636,7 @@
 - **技术价值**：A 级（针对长上下文 LLM 内存瓶颈的创新解决方案，理论基础扎实，首次系统分析 span-based retention 与合并方法的匹配问题，填补仓库 KV 缓存合并方法空白）
 
 ### 84. OmniTable：面向 PB 级 LLM 数据策展与探索的统一宽表系统
+
 - **原标题**：OmniTable: A Unified Wide-Table System for Petabyte-Scale LLM Data Curation and Exploration
 - **作者**：Yuzhuo Fu, Xiangchun Wang, Chao Huang, Liyi Wang, Binwei Zeng, Yuhan Wang, Taotao Nie, Dongke Hu, Wang Hong, Jiayi Wang, Wenwen Cui, Zhuyan Zhou, Yushun Guo, Yuhan Xing, Jiaxin Lian, Peng Lin, Qing Cui, Wenhui Shi（AntGroup 蚂蚁集团）
 - **日期**：2026
@@ -1570,6 +1655,7 @@
 - **技术价值**：A 级（首个面向 PB 级 LLM 数据策展的统一宽表系统，VLDB 2026 顶会论文，填补仓库 LLM 数据工程基础设施空白，工业实践标杆）
 
 ### 85. 比 Flash 更快：利用注意力稀疏性实现高效长上下文解码
+
 - **原标题**：Faster Than Flash: Exploiting Attention Sparsity for Efficient Long-Context Decoding
 - **作者**：Zhigeng Liu, Zhiyuan Ning, Ruixiao Li, Xiaoran Liu, Yuerong Song, Min Zhang, Ziwei He, Xipeng Qiu
 - **日期**：2026-08-31
@@ -1594,6 +1680,7 @@
 - **技术价值**：A+ 级（长上下文推理优化重要突破，理论创新 + 系统实现 + 充分实验，填补仓库解码阶段稀疏注意力优化空白，FlashAttention 之后的关键进展）
 
 ### 86. DynaNDE: 面向批处理 MoE 推理的动态近数据专家调度
+
 - **原标题**：DynaNDE: Dynamic Near-Data Expert Scheduling for Batched MoE Inference
 - **作者**：Xiaoyang Lu, Belthangady Akash Vi Narayana Pai, Xian-He Sun
 - **日期**：2026-08-31
@@ -1611,6 +1698,7 @@
 - **技术价值**：A 级（MoE 推理系统优化，异构调度新方法）
 
 ### 87. Transformer 在 FPGA 平台推理部署的最新进展：综述
+
 - **原标题**：Recent Developments in Transformer Inference Deployment on FPGA Platforms: A Survey
 - **作者**：Arjan Blankestijn, Uraz Odyurt, Amirreza Yousefzadeh
 - **日期**：2026-09-01
@@ -1630,6 +1718,7 @@
 - **技术价值**：S 级（填补仓库 FPGA 硬件加速专题空白，系统化方法论 + 完整技术分类 + 性能数据汇总，为 Transformer 硬件部署提供权威参考）
 
 ### 88. Hot Chips 2026：SN50 RDU 大规模数据流架构
+
 - **原标题**：Hot Chips 2026: SN50 RDU Dataflow at Scale
 - **作者**：Raghu Prabhakar（SambaNova 首席架构师）
 - **日期**：2026-09-02
@@ -1648,6 +1737,7 @@
 - **技术价值**：A 级（填补 SambaNova/数据流架构盲区，系统级 MBU 指标 + 完整架构方案 + 扩展性数据，Hot Chips 2026 一手材料）
 
 ### 89. 通过高基数光子互联扩展推理 Prefill 阶段
+
 - **原标题**：Scaling Inference Prefill with High-Radix Photonic Interconnects
 - **作者**：Arulselvan Madhavan, Peter Carson, Taylor Groves, Thomas Graham
 - **日期**：2026-09-01
@@ -1666,6 +1756,7 @@
 - **技术价值**：A 级（光子互联系统级量化分析标杆，填补仓库光子互联方向空白，AI 推理基础设施演进重要参考）
 
 ### 90. 基于新型非易失性存储器的片上训练架构：通过双极权重分布缓解非理想特性
+
 - **原标题**：An Emerging NVM-Based On-Chip Training Architecture with Non-Ideality Mitigation Through Bipolar Weight Distributions
 - **作者**：Peng Dang, Youna Huang, Yintao He, Huawei Li
 - **日期**：2026-09-01
@@ -1685,6 +1776,7 @@
 - **技术价值**：S 级（片上训练算法-器件协同设计首创，填补仓库 eNVM 片上训练方向空白，NAT 方法可推广到其他新兴存储器技术，完整器件-算法-架构-系统研究范式）
 
 ### 91. Nova：面向深度学习的端到端 MLIR 编译器
+
 - **原标题**：Nova: An End-to-End MLIR Compiler for Deep Learning
 - **作者**：Adwaid Suresh, Aparna A, Harshini V M, Jona Delcy C A, Killi Uma Maheswara Rao, Ram Charan Golla, Surendra Vendra
 - **机构**：Blubridge AI
@@ -1707,6 +1799,7 @@
 - **技术价值**：S 级（首个 MLIR 端到端训练编译器，填补深度编译器技术空白，连接 MLIR 社区与 AI 训练，完整的系统实现从 IR 设计到性能评估）
 
 ### 92. Sim-FA：面向细粒度异步流水线分析的 GPGPU 模拟器框架
+
 - **原标题**：Sim-FA: A GPGPU Simulator Framework for Fine-Grained Asynchronous Pipeline Analysis
 - **作者**：Zhongchun Zhou, Yuhang Gu, Chengtao Lai, Ya Wang, Zeyu Han, Wei Zhang, Jun Liu
 - **日期**：2026-05-01（初版），2026-09-02（v4）
@@ -1984,6 +2077,7 @@
 - **技术价值**：A+ 级（协同设计系列完结篇，推测解码的系统性工程化指南，量化关联 AL/草稿长度/硬件特性，从 GEMM tile 对齐到草稿机制训练成本的完整决策框架）
 
 ### 105. AI 模型协同设计：面向快速交互式长上下文推理的注意力机制优化
+
 - **原标题**：Co-Designing AI Model Attention for Fast, Interactive Long-Context Inference
 - **作者**：Tanya Lenz
 - **日期**：2026-07-31
@@ -2001,6 +2095,7 @@
 - **技术价值**：A 级（推理优化方法论，与第 103 篇形成系列）
 
 ### 106. 面向内存高效 MoE 推理的缓存感知联合路由器适配
+
 - **原标题**：Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference
 - **作者**：Zhenhe Wu, Yaping Jin, Qinghua Xing, Hang Zhou, Wei He, Xianjie Wu, Xianfu Cheng, Jian Yang, Hanting Chen
 - **日期**：2026-09-04
@@ -2021,6 +2116,7 @@
 - **技术价值**：A 级（MoE 推理优化的创新视角，将缓存管理转为可学习的模型问题，方法论完整且实验充分）
 
 ### 107. MaxKernel：面向 TPU 的智能体化内核生成
+
 - **原标题**：MaxKernel: Agentic Kernel Generation for TPUs
 - **作者**：Shangkun Wang, Nina Cai, Charles Hong, Julian Walker, et al.
 - **日期**：2026-09-03
@@ -2042,6 +2138,7 @@
 - **技术价值**：A+ 级（AI 智能体在编译器优化的突破性应用，系统设计完整，实验全面，性能超越人类专家）
 
 ### 108. GraphMend：修复 PyTorch 2 中图断裂的代码转换技术
+
 - **原标题**：GraphMend: Code Transformations for Fixing Graph Breaks in PyTorch 2
 - **作者**：Savini Kashmira, Jayanaka L. Dantanarayana, Thamirawaran Sathiyalogeswaran, Krisztian Flautner, Lingjia Tang, Jason Mars
 - **日期**：2026-09-03
@@ -2052,7 +2149,7 @@
 - **会议**：CGO 2027
 - **核心创新**：
   - **源码级图断裂自动修复**：首次系统性解决 PyTorch 2 FX 图断裂问题，在 AST 层面而非字节码层面进行转换
-  - **三种自动化转换规则**：(1) 谓词化数据依赖控制流（重写为 torch.where）；(2) 图结尾延迟副作用（缓冲 print/logger 调用）；(3) 谓词化陷阱降低（torch._assert_async 替换 raise）
+  - **三种自动化转换规则**：(1) 谓词化数据依赖控制流（重写为 torch.where）；(2) 图结尾延迟副作用（缓冲 print/logger 调用）；(3) 谓词化陷阱降低（torch.\_assert_async 替换 raise）
   - **保守合法性分析**：基于 AST、CFG 和符号表的静态分析，仅在语义保持条件可静态确立时应用转换
   - **Jaseci 编译框架集成**：利用 UniiR（统一中间表示）进行富语义分析，在字节码生成前重构代码
   - **大规模实证研究**：调查 195 个 Hugging Face 模型，13.8% 存在图断裂（包括 T5、Whisper、BART、Phi-4 等广泛使用模型）
@@ -2063,6 +2160,7 @@
 - **技术价值**：A+ 级（编译器技术在深度学习系统的创新应用，解决真实生产问题，方法论完整，评估全面）
 
 ### 109. mostik.ai —— AI 模型间的潜在通信
+
 - **原标题**：mostik.ai — latent communication between AI models
 - **作者**：mostik.ai 团队
 - **日期**：2026-09-02
@@ -2081,6 +2179,7 @@
 - **技术价值**：A- 级（多模型协作新范式，填补仓库技术盲区，有实验验证但缺少学术级完整方法论）
 
 ### 110. 迈向概念的通用语言：综述
+
 - **原标题**：Towards a universal language of concepts: A survey
 - **作者**：Aishni Parab
 - **日期**：2026-09-03
@@ -2098,6 +2197,7 @@
 - **技术价值**：理论综述，为理解AI概念学习和程序合成提供认知科学视角，与神经符号AI、可解释性相关
 
 ### 111. 指令蒸馏：文本指令作为视觉示例
+
 - **原标题**：Instruction Distillation: Text Instructions as Visual Examples
 - **作者**：Hardik Jindal, Soumyabrata Pal, Sayak Ray Chowdhury
 - **日期**：2026-08-27
@@ -2116,6 +2216,7 @@
 - **技术价值**：多模态 LLM 推理优化新方向，通过离线指令生成降低在线推理成本，兼顾效率与准确率
 
 ### 112. 面向自然语言形式化的分层一致性蒸馏
+
 - **原标题**：Stratified Consistency Distillation for Natural Language Formalization
 - **作者**：Zhichao Hou, Ferhat Erata, Joe Lilien, MohamadAli Torkamani
 - **日期**：2026-08-31
@@ -2133,6 +2234,7 @@
 - **技术价值**：神经符号推理与知识蒸馏结合，为自然语言形式化验证提供可扩展方案，探索 LLM 在形式化逻辑领域的应用
 
 ### 113. 超越语言的推理：潜在思维链推理综述
+
 - **原标题**：Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning
 - **作者**：Xinghao Chen, Anhao Zhao, Heming Xia, Xuan Lu, Hanlin Wang, Yanjun Chen, Wei Zhang, Jian Wang, Wenjie Li, Xiaoyu Shen
 - **日期**：2026-08-31
@@ -2153,6 +2255,7 @@
 - **技术价值**：首个系统性Latent CoT综述，填补大模型推理技术空白，为该领域提供完整的方法论框架和研究路线图
 
 ### 114. 触发思维链：通过大语言模型中的潜在特征干预
+
 - **原标题**：Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
 - **作者**：Zhenghao He, Guangzhi Xiong, Bohan Liu, Sanchit Sinha, Aidong Zhang（弗吉尼亚大学）
 - **日期**：2026-01-12（v1）/ 2026-08-31（v2）
@@ -2175,6 +2278,7 @@
 - **技术价值**：A+ 级（首次用 SAE 稀疏特征因果触发 CoT 推理，直接回答"CoT 是否唯一机制"这一根本问题，因果证据链完整，填补仓库"SAE 可解释性 × 推理机制"盲区，与 #113、#7 呼应）
 
 ### 115. 智能体式思维链引导：面向高效且可控的大语言模型推理
+
 - **原标题**：Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning
 - **作者**：Yu Xia, Zhouhang Xie, Xin Xu, Byungkyu Kang, Prarit Lamba, Xiang Gao, Julian McAuley（加州大学圣地亚哥分校 / Intuit）
 - **日期**：2026-06-02（v1）/ 2026-08-30（v2）
@@ -2195,6 +2299,7 @@
 - **技术价值**：A 级（提出"策略级推理引导"这一新的控制面，MDP 建模 + 合成轨迹 + SFT + GRPO 方法闭环，实验充分、工程可复现，填补仓库"推理时策略级控制 × 预算感知高效推理"盲区，与 #113/#114 的潜在推理视角互补）
 
 ### 116. Prefilling-dLLM：面向扩散语言模型长上下文推理的预测性预填充
+
 - **原标题**：Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models
 - **作者**：Jing Xiong, Qi Han, Shansan Gong, Yunta Hsieh, Boyuan Zheng, Chengyue Wu, Chaofan Tao, Chenyang Zhao, Ngai Wong（香港大学 / 密歇根大学安娜堡分校 / LMSYS Org）
 - **日期**：2026-06-09（v1）/ 2026-08-29（v2）
@@ -2214,8 +2319,8 @@
   - **诚实的局限**：静态块选择对聚合型摘要弱于 BM25；InfiniteBench KV 检索对 dLLM 与长上下文 AR 基线均全零；FlexAttention 缺分页内存管理；仅 Dream-7B/UltraLLaDA 英文基准
 - **技术价值**：A 级（首个把 PD 分离系统引入 dLLM 的免训练框架，方法—复杂度—加速数据—机制发现闭环，代码开源可复现，填补仓库"扩散语言模型 × 长上下文 × PD 分离"盲区，与 #5 CoSA、#83 GRKV 等稀疏注意力/KV 缓存条目互补）
 
-
 ### 117. 掩码蒸馏：将思维链内化进语言模型
+
 - **原标题**：Masked Distillation: Internalizing the Chain-of-Thought in Language Models
 - **作者**：Durgesh Kalwar, Vardhan Palod, Subbarao Kambhampati（Arizona State University）
 - **日期**：2026-06-18（v1）/ 2026-08-29（v2）
@@ -2236,6 +2341,7 @@
 - **技术价值**：A 级（把「思维链内化」从概念推进为可操作方法学：掩码蒸馏框架 + α-后缀权衡轴，2 域 × 2 设定 × 5 个 α 的受控实验，训练细节可复现，填补仓库「推理优化 × 知识蒸馏」交叉的方法学实证盲区，与 #102 轨迹级潜在蒸馏、#113 潜在思维链推理综述互补）
 
 ### 118. 停止向量：将因果 steering 干预内化以实现高效推理
+
 - **原标题**：The Halt Vector: Internalizing a Causal Steering Intervention for Efficient Reasoning
 - **作者**：Dylan Jayabahu（University of Waterloo）、Tinuade Adeleke（Independent Researcher）
 - **日期**：2026-08-28
@@ -2255,6 +2361,7 @@
 - **技术价值**：A 级（把可解释性发现落成权重干预，提出「全向量重建 + 轴外钉住」通用配方并系统给出失败模式；附录含 20 张表、完整负面结果与可复现细节，填补仓库「可解释性 × 推理效率」交叉盲区，与 #117 掩码蒸馏、#113 潜在思维链推理综述、#102 轨迹级潜在蒸馏互补）
 
 ### 119. 从 AGI 到 ASI
+
 - **原标题**：From AGI to ASI
 - **作者**：Tim Genewein、Matija Franklin、Alexander Lerchner、Laurent Orseau、Samuel Albanie、Adam Bales、Cole Wyeth、Stephanie Chan、Iason Gabriel、Joel Z. Leibo、Allan Dafoe、Marcus Hutter、Thore Graepel、Shane Legg（Google DeepMind）
 - **日期**：2026-06-10
@@ -2274,6 +2381,7 @@
 - **技术价值**：A 级（用 AIXI 形式化锚定「后 AGI 世界」的技术轨迹与瓶颈，给出四条路径 + 六类摩擦 + 数十个可检验开放问题；填补仓库「AGI/ASI 与超级智能」顶层框架盲区，与 #101《异质智能》互补——后者聚焦对齐与思维链监控，本篇聚焦后 AGI 技术路径。立场提示：工作假设「对齐会被解决」，结论强调高度不确定、四路径可并行，非共识或预测）
 
 ### 120. MetaRSI / RSI²：面向递归自我改进系统本身的元递归自我改进系统
+
 - **原标题**：MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves
 - **作者**：Zihan Tan、Leixin Sun、Zitong Shi 等 31 人（原文未标注机构）
 - **日期**：2026-09-06（v1）；2026-09-09（v2）
@@ -2284,7 +2392,7 @@
 - **核心创新**：
   - **问题诊断**：普查 45 个自我改进系统，69% 以机器可检查目标闭环；22 个领域/55 个闭环中 53 个位于验证器低档位——RSI 的约束是「验证格式」而非学科，由此形成「能力已具备却无循环闭合」的持续损失区
   - **循环内核（loop kernel）**：七阶段循环 Observe→Diagnose→Propose→Validate→Execute→Select→Export，确立「模型提议、确定性代码裁决」的唯一权限边界，并只暴露一个可变对象——提案策略
-  - **三个类型化算子（写面互不相交）**：Data-RSI（写数据 $\mathcal{D}$，从执行经验合成经验证记录并标出能力边界）、Harness-RSI（写五槽脚手架，类型化补丁、即时生效、零训练成本）、Model-RSI（写权重 $	heta$，有界训练配方把能力内化进参数）
+  - **三个类型化算子（写面互不相交）**：Data-RSI（写数据 $\mathcal{D}$，从执行经验合成经验证记录并标出能力边界）、Harness-RSI（写五槽脚手架，类型化补丁、即时生效、零训练成本）、Model-RSI（写权重 $ heta$，有界训练配方把能力内化进参数）
   - **可组合性**：以「信号新鲜性」一条条件恰好允许六种有序算子对中的五种，每条可采纳边由类型化 Transition Agent-v1 适配器实现；$\mathsf{M}\!	o\!\mathsf{H}$ 边使内化后可退役冗余脚手架条目、归还上下文预算
   - **两轴调度 + 元层**：RSI² 智能体横向决定算子顺序、纵向改写各算子提案策略；MetaRSI² 智能体在每个改进轮次完成后修订调度策略本身
   - **实验**：目标模型 Qwen3.5-35B-A3B 自举、无外部教师；在 Terminal-Bench 2.1、SWE-bench Pro、GPQA-D-hard100、AIME 上平均 +10.9，较最强固定顺序组合 +3.6；六个前沿模型走 Harness 路线自举 +5.6～+9.2；五轮元更新使后继「改进器」更强（+26.2 vs +20.7）
@@ -2293,6 +2401,7 @@
 - **技术价值**：中高（在框架与普查层面创新：把数据/脚手架/权重统一为一个可调度、可组合、可审计的循环，给出验证器阶梯与五条可证伪定律，并系统论述「放大器不是来源」的边界；与 #119《从 AGI 到 ASI》的「递归改进」章节、#101《异质智能》互补。**可信度提示**：31 位作者均未标注所属机构，目标模型与 RSI-Harness 开源声明不可独立核验，普查统计不可复现，宜按「高主张、低可核验」的框架性预印本对待）
 
 ### 121. Mie 光学计算
+
 - **原标题**：Mie Optical Computing
 - **作者**：Vsevolod Kleshchenko、Vladimir Igoshin（ITMO University，俄罗斯圣彼得堡）；Costantino De Angelis（University of Brescia，意大利）；Mihail Petrov（ITMO University & University of Brescia）
 - **日期**：2026-08-22（v1）；2026-09-14（v2）
@@ -2309,6 +2418,7 @@
 - **技术价值**：中（紧凑型光神经网络架构原理验证：单散射体 T 矩阵 + 参数密度标度论证 + 无源性谱约束机制分析 + IITMM 逆向设计闭环；MNIST 为入门基准、物理设计依赖窄谱带与精细像素化，工程成熟度有限；与 #47 集成光子学传输中计算、#66 100 波长并行光计算、#67 光子芯粒、#68 量子光学神经网络同属光计算簇，填补「单散射体紧凑架构 + 物理约束对性能影响」子盲区）
 
 ### 122. 面向张量内核的可重定向编译：基于统一布局抽象
+
 - **原标题**：Retargetable Compilation for Tensor Kernels via a Unified Layout Abstraction
 - **作者**：Likai Ma、Renze Chen、Tianqi Li、Yuhao Luo、Youwei Xiao、Size Zheng、Xiuhong Li、Yun Liang（北京大学；Xiuhong Li 兼属 Infinigence-AI）
 - **日期**：2026-11-10
@@ -2328,6 +2438,7 @@
 - **技术价值**：A 级（首次把「跨后端指令布局要求」形式化为可求解、可剪枝的约束系统，并以命题 4.7/4.8 支撑绑定搜索的可靠剪枝——方法论层面的贡献而非工程堆叠；三块真实硬件实测 + 指令级归因 + e-graph 消融，可复现信息完整。填补仓库「编译器与内核生成」脉络中「操作数布局合法性如何统一表达」的空白，与 #91 Nova、#107 MaxKernel、KernelFoundry、RTL→TAIDL 互补）
 
 ### 123. 揭开 NVIDIA 剖析器隐藏的信息：快速准确的 GPU 解析性能建模
+
 - **原标题**：Exploiting What NVIDIA Profilers Hide: Fast and Accurate Analytical GPU Performance Modeling
 - **作者**：Ziwen Wang、Qi Luo、Kunlin Li、Changxi Liu（通讯）、Dongsheng Wang（清华大学）、Yun Chen（通讯）（主体为香港科技大学（广州））
 - **日期**：2026-11-10
@@ -2340,13 +2451,14 @@
   - **压力不均的证据**：64 SM 下 QKV 的 FP8 GEMM 内核 114 个 CTA 无法均分，50 个 SM 忙 1.8× 于其余 14 个；40 SM 下两个 L2 分区有 8/32 个 SM，40 个切片请求量是另 40 个的 3.98×
   - **UnitSight（工具层发现）**：CUPTI 的 `CounterData` 其实**已经保存了每个单元的计数器值**，是 NVPerf 的 Evaluator 在报告前聚合掉了。UnitSight 按「头部 / 段 / 块 / 记录」四级布局，用 counter hash + 偏移定位，取 value 字段在初始化与读回两个时刻的 **XOR** 还原单元级值；并用 Catalog（H100 覆盖 2,785 原始计数器 / 约 236,000 指标）替代闭源 Resolve，用 Decoder 替代 Evaluator
   - **内核内 PM 读取**：PTX `%pm0`–`%pm7` / SASS `SR_PM0`–`SR_PM7` 直读计数器；PM0–PM3 为 SMSP 级（读到自己 SMSP 的值）、PM4–PM7 为 SM 级，用 `CS2R` 夹住代码区间即可做区间级剖析——CUPTI 与 NCU 都不具备
-  - **ForeSight（模型层）**：一次剖析（𝒞₀）→ CTA 派发重放（𝒞₁，模拟块调度器、按 IPC 求下一事件）→ 每事件解排队模型。发射间隔分解 τ = d^fix + d^SFU + Σ_k τ_k + b + m；SM 内排队用**均值分析（MVA）**求解，屏障停顿用 w 个正态变量最大值的期望（式 3），访存延迟 R_s = L_{0,s} + Σ_k v_{s,k}·q_k 与 SM 模型互相依赖，用**不动点法 + 牛顿法**联立
+  - **ForeSight（模型层）**：一次剖析（𝒞₀）→ CTA 派发重放（𝒞₁，模拟块调度器、按 IPC 求下一事件）→ 每事件解排队模型。发射间隔分解 τ = d^fix + d^SFU + Σ*k τ_k + b + m；SM 内排队用**均值分析（MVA）**求解，屏障停顿用 w 个正态变量最大值的期望（式 3），访存延迟 R_s = L*{0,s} + Σ*k v*{s,k}·q_k 与 SM 模型互相依赖，用**不动点法 + 牛顿法**联立
   - **结果**：9 卡 4 代架构、50 个负载（47 个 vLLM 算子 + 3 个微基准），跨 SM 数 / 频率 / MIG / 跨卡四类配置。kernel 级 MAPE **8.3%**（最佳基线 Habitat 14.1%），单卡 4.7%（H20）–11.9%（RTX 5090），最差配置不超过 23.1% 而所有基线最差都超 43%；vLLM 端到端 Llama-3.1-8B **MAPE 2.0%**（基线 14.3%–137%）；单 CPU 核预测中位 26 s，比 Accel-Sim（1272 s）快 **49×**，比 GCoM / AMALI 快 1.6× / 4.2×
   - **DSE 案例**：180 个 H20 派生配置（32–128 SM、10–60MB L2、4–6 HBM stack），找到 4 stack + 10MB L2 + 104 SM，性能/成本 **1.78×**（1.33× 吞吐、0.747× 成本）；L2 从 60MB 减到 10MB 吞吐几乎不变（≤0.1%）而成本降 8–14%
   - **边界与局限**：`𝒞₀→𝒞₁` 依赖 NVBit 记录的地址与指令序列，跨微架构（非同一 ISA 家族）未验证；基线对比做了能力裁剪（Accel-Sim/GCoM/AMALI 不支持 Blackwell，Wang and Chu 只支持频率），只在各自支持范围内比较；warp 特化内核里普通指令几乎不在 SM 内排队（0.9%）才使得能用「只重算访存排队」的简化；UnitSight 依赖 NVPerf 内部布局（版本敏感），且原文未放出代码仓库
 - **技术价值**：A 级（换了一层抽象：把「每次停顿都要在目标配置上重估」拆成「固定延迟复用实测 + 排队按单元压力重算」，并用 NVPerf 聚合这一机制性发现同时换来更好的剖析器与更准的模型；证明链完整——可验证的观察 → CounterData 逆向 → 公式与求解方法 → 9 卡四类配置实测 → 单元级归因抽查 → DSE 案例。填补仓库「跨硬件配置性能预测」空白，与 #92 Sim-FA（模拟器路线、单卡、不跨配置）、#71 Eidola（多 GPU 通信建模）互补；对推理系统工程的意义是：换卡/换 MIG 切片/降频前就能估出性能与成本，不必先跑仿真）
 
 ### 124. 揭开现代 NVIDIA GPU 的存储层次：面向精确模拟
+
 - **原标题**：Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation
 - **作者**：Ziwen Wang、Jiapeng Zhou、Changxi Liu（通讯）、Dongsheng Wang（清华大学）、Yun Chen（通讯）（主体为香港科技大学（广州））
 - **日期**：2026-11-10
@@ -2367,6 +2479,7 @@
 - **技术价值**：A 级（首个在缓存组粒度上系统逆向现代 NVIDIA GPU 存储层次的完整链条：SASS 级探针 → 位翻转/竞争计数/相关聚类等反解手段 → 式 (1)(2) 的可验证模型 → 装入模拟器量化收益 → 四卡与 53 负载实测。最强之处是解释力：前人在 Volta/Turing 上观察到的「L1 比标称少 7 KiB」「像有 4 个组」「随机驱逐」三个悬案，被「标签–数据不对称 + 跨组驱逐 + 四切片」一次性解释；且切片约束把驱逐集搜索剪掉 93×，方法学可直接复用。填补仓库「GPU 存储层次微体系结构」空白，与 #123（同一课题组，解析性能模型，关注「算得快」）互补——本篇关注「模拟得准」）
 
 ### 125. 仅凭参考样本学会推理：面向现代 LLM 后训练的强化对抗学习
+
 - **原标题**：Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training
 - **作者**：Albert Bou、Javier Valdes-Aleman、Jon M. Laurent、Samuel G. Rodriques、Andrew D. White、Michaela Hinks、Siddharth Narayanan（Edison Scientific Inc.）
 - **日期**：2026-11-10
@@ -2388,6 +2501,7 @@
 - **技术价值**：A 级（把"参考答案"变成唯一监督这件事做成了一个可复现的最小系统：判别器容量可独立伸缩、更新闸门治的是"判别器太强"这一对抗训练的典型失败模式、Polyak 奖励副本 + 回放治的是奖励非平稳——三处都是工程上能直接照搬的设计；证据链从可验证任务（有真值可对照）延伸到开放式科学写作（人类专家 + 五评审模型），并主动报告反例（SFT 在化学任务上更强、冻结判别器会塌缩、判别器准确率趋近随机时奖励仍有效）。填补仓库"学习型奖励 / 无验证器后训练"这一支的空白：与 #119 SVR（自验证精炼，属测试时计算）、掩码蒸馏（需要参考推理轨迹才能内化思维链、且需可验证奖励）互补——RAL 的差异恰恰是**不需要推理轨迹、也不需要验证器**；对科学写作这类"好答案比好评分更容易获得"的领域的后训练有直接方法论价值）
 
 ### 126. 通过近似下层响应求解约束双层强化学习
+
 - **原标题**：Constrained Bilevel Reinforcement Learning via Approximate Lower-Level Responses
 - **作者**：Naman Saxena、Vaneet Aggarwal（Purdue University）
 - **日期**：2026-11-12
@@ -2407,6 +2521,7 @@
 - **技术价值**：A 级（把"约束双层 RL"从"要么反传下层、要么 Lindeberg 式一阶近似"的两难里拉出来：随机二值编码这一手让梯度**只依赖下层训练分布的得分**，于是投影对偶更新这种最难反传的部件自然被绕过，且复杂度账本一路记到常数——这是本仓库"约束 RL × 双层优化 × 非渐近复杂度"这条线上此前没有的作品。三处可直接照搬的设计：① 编码方差 $b$ 是显式的偏差-方差旋钮（$b=0$ 退化为无编码的期望梯度）；② 上层步长按 $L_\Phi$ 与估计量二阶矩 $V_\Phi$ 定，而二者都只随编码事件数线性增长，因此**加长下层训练不会恶化上层常数**；③ 把 $\epsilon_{\rm bias}$ 与 $\delta_\ell$ 分开写，读者能一眼看出"再训练也压不下去的那部分"。与 #125 RAL 的对照有意思：后者在经验上发现"判别器容量是瓶颈"，本文在理论上把"表示失配地板"写成不可消除项——同一件事的两种表述。与 Safe RLHF／逆约束 RL／约束奖励设计三个应用方向直接相接）
 
 ### 127. TIDE：熵门控有界偏差下的 token 级信用分配
+
 - **原标题**：TIDE: Token-Level Credit Assignment via Entropy-Gated Bounded Deviation
 - **作者**：Qiaoman Zhang、Shunhua Min、Xiang He、Zhenghan Zhang、Yuting Zhang、Guangxian Li、Yunzhu Kuang、Rui Jiang、Jingyan Zhang、Chaoyue Li、Jiayu Ding（北京大学 / 深圳大学 / 西安交通大学 / 华中科技大学）
 - **日期**：2026-11-12（v1 2026-05-05）
@@ -2428,6 +2543,7 @@
 - **技术价值**：A 级（两处替换都不是"再加一个技巧"，而是各自对应一个可证伪的因果假设——"偏差该被利用而非惩罚""熵能分开探索与幻觉"——并且都给了对应的验证手段：消融管前者，元分析 + 因果扰动管后者。三处可直接照搬的设计：① 把惩罚改成乘性重加权，等于绕开无界梯度又不牺牲探索，且"单位均值 + 权重比值上界"给出一个显式的激进程度旋钮（$e^{1/\tau}$，$\tau=0.5$ 时 7.4）；② 负优势用互补分数（$1-d$）而不是同一个分数，解决了"放大偏差会惩罚探索"的方向性错误，这个不对称性是很多"token 重加权"工作会踩的坑；③ 全部信号复用 GRPO 已物化的 logits，使"过程级监督"这件事的边际成本降到 3.6%——工程上这意味着可以只改 loss 层就复现。与 #125 RAL 恰好互补成一对：#125 解决"奖励从哪来"（LLM 判别器替代验证器），本篇解决"奖励怎么分到 token 上"（参考偏差 + 熵替代 PRM 与评论家），两者共享"不做价值网络"这一前提。填补仓库里"无评论家 RL 的信用分配"这一支的空白，此前 GRPO/DAPO 只作为背景被提及）
 
 ### 128. Cerebras 正式发布分离式推理：GPU 做预填充，晶圆级芯片做解码
+
 - **原标题**：Cerebras Launches Disaggregated Inference
 - **作者**：Atharva Talpade（Cerebras）
 - **日期**：2026-11-17
@@ -2445,6 +2561,7 @@
 - **技术价值**：A- 级（没有新方法，但把「分离式推理」从概念论证推进到**可引用的一手 per-MW 生产数据**，并给出一套可复用的软件栈分解，是 #36 解释篇的落地续篇；扣分在样本窄、无延迟数据、体裁偏发布稿）
 
 ### 129. 在通用硅光芯片上同时实现光谱测量与可编程滤波
+
 - **原标题**：Simultaneous spectral measurement and programmable filtering on a universal silicon photonic chip
 - **作者**：Yangyang Wan、Rui Tang、Kazuhiro Ikeda、Makoto Okano、Kasidit Toprasertpong、Mitsuru Takenaka（东京大学 / 日本产业技术综合研究所 AIST）
 - **日期**：2026-11-18
@@ -2464,6 +2581,7 @@
 - **技术价值**：A- 级（对光计算 / 光互连硬件方向）。它没有提出新算法，但给出了一个很"硬"的架构洞察：通用幺正网格的波长依赖性长期被视为需要抵消的缺陷，本文用不等光程把它变成可编程的光谱维度，从而在一枚芯片上同时得到 0.05 nm / >100 nm / 8 路并行的光谱仪与任意可编程滤波器，并补上闭环"测谱—滤波—再测谱"的完整实验。对大规模光计算/光交换系统的意义在于：波分复用通道的在线监测、闭环校准与可编程光谱前端原本需要独立的光谱仪 + 滤波器两套器件，现在可由同一套 MZI 网格基元承担。局限同样清晰：仅 8 条不等长波导限制了滤波精度；热光调谐带来自发热与热串扰；损耗与面积随规模线性恶化；补充材料中的理论推导（S1）未纳入译文。与 #121「Mie 光学计算」同属光子计算硬件支线，但切入点是光谱维度而非矩阵运算。
 
 ### 130. NAQsim：面向快速、空间高效的中性原子量子计算全栈架构仿真框架
+
 - **原标题**：NAQsim: Full-Stack Architecture Simulation Framework for Fast and Space-Efficient Neutral Atom Quantum Computing
 - **作者**：Yosuke Ueno、Shinichi Sunami、Toshihide Hinokuma、Yasunari Suzuki、Akihisa Goban、Hayata Yamasaki、Teruo Tanimoto、Ilkwon Byun（Nanofiber Quantum Technologies / RIKEN 量子计算研究中心 / 东京大学 / 牛津大学 / 九州大学）
 - **日期**：2026-09-13
@@ -2481,6 +2599,7 @@
 - **技术价值**：A- 级（量子计算体系结构支线）。它不是 AI 模型研究，但作为“全栈建模工具 + 瓶颈驱动协同优化”的方法论样本很完整：先用模拟器把此前被一阶资源估计忽略的 patch 旋转量化成 61.9% 的主要瓶颈，再分别从编译器、控制硬件、量子比特平面三层给出可组合的解法，最后用消融、格点手术对比、AOD 敏感性和资源工厂分析把收益与代价交代清楚，并开源可复现工件。扣分在于无硬件实测、参数假设较强、与仓库 AI 大模型主线无直接关系；若作为体系结构方法论参考，价值高于普通量子计算综述。
 
 ### 131. Claude 形状的科学：让 AI 去找适合 AI 的问题
+
 - **原标题**：Claude-shaped science
 - **作者**：Matthew Schwartz（哈佛大学）
 - **日期**：2026-10-01
@@ -2498,6 +2617,7 @@
 - **技术价值**：B+ 级（智能体工程与能力边界支线）。它的可引用价值不在"AI 攻克了生态学"，而在三件事：① 用能力画像反推问题选择，而非让模型模仿人类科研流程；② 一套可落地的主会话—项目会话—子智能体—对抗审稿人的编排与隔离模式；③ 一份罕见的、把模型失败模式写到可操作程度的清单。扣分在体裁与证据强度：随笔、非同行评议、单用户、科学结果未独立验证、带厂商平台色彩。
 
 ### 132. 用 Claude 设计更高效的量子电路
+
 - **原标题**：Designing more efficient quantum circuits with Claude
 - **作者**：Anthropic（Andi Gu 主导，Alek Kemeny 指导；与 Susanne Yelin、Mikhail Lukin 合作）
 - **日期**：2026-10-16
@@ -2514,6 +2634,7 @@
 - **技术价值**：A- 级（模型能力研究 / AI for Science 支线）。它的价值不在"AI 攻克量子计算"，而在给出"可代码化 + 可自动判对 + 可标量打分 → 无人工闭环自主设计"的完整方法论样本，并保留失败路径、三层归因与模型局限性；与 #131《Claude 形状的科学》构成"主张 → 例证"的对照：后者论证应为模型挑"Claude 形状"的问题，本文正是三个条件（可写代码、可判对错、可按成本打分）齐备时的硬案例。
 
 ### 133. 3D-NAND-CIM：混合键合 3D NAND 闪存模拟存内计算宏单元，权重密度达 4.8M weights/mm²
+
 - **原标题**：3D-NAND-CIM: A Hybrid-Bonded 3D-NAND-Flash-based Analog In-Memory-Compute macro offering 4.8M weights/mm2
 - **作者**：Pritish Narayanan、Athanasios Vasilopoulos 等（共同一作；IBM Research × Micron Technology，DARPA OPTIMA 项目）
 - **日期**：2026-11-20
@@ -2531,6 +2652,7 @@
 - **技术价值**：A- 级（硬件与基础设施方向）。真实流片 + 分层实测，把"3D NAND 能不能做模拟存内计算"从概念推进到可测原型，并用权重密度这一维度重新划出 AIMC 的能力边界；对整个 AI 硬件栈的意义在于，它给"权重容量墙"提供了除 HBM/HBF 之外的一条存储介质路径。扣分在于能效无突破、验证规模小、关键可靠性指标缺失，距离可用加速器仍有工程距离。
 
 ### 134. 与 AI 共事
+
 - **原标题**：Working with AI
 - **作者**：Nathan Wilmers、Maxim Massenkoff、Peter McCrory（Anthropic 经济研究团队）
 - **日期**：2026-11-23
@@ -2550,6 +2672,7 @@
 - **技术价值**：B+ 级（模型能力研究 / 人机分工支线）。没有模型技术，但提供三样可引用的一手材料：① 价值与组织变革的经验关联——不是“上了 AI 就有效”，而是高价值用法普遍伴随流程或角色改动；② 就业影响的精确口径——减招与砍外包远多于裁员，且离岸模块化任务是脆弱环节；③ 一张“最后一公里”瓶颈清单（审查注意力、采用不均、上下文与基础设施），对智能体产品设计直接可用。与 #131《Claude 形状的科学》、#132 量子电路构成“问题选择 → 自主设计 → 组织落地”的连续叙事：没有自动评测器时，人就是闭环。扣分在体裁与证据强度：厂商客户样本、价值全为自报、无采用前后的量化结局、自动编码未报一致性；原文自身还有 100/140 件软件的数字不一致（译文已加译者注）。
 
 ### 135. 用 Astra 搜寻遥远的行星
+
 - **原标题**：Searching for distant planets with Astra
 - **作者**：OpenAI（文末署名；摄影 Kevin Bond）
 - **日期**：2026-11-24
@@ -2567,6 +2690,7 @@
 - **技术价值**：B 级（模型能力研究 / AI for Science 支线）。它不提供模型技术，但提供了一个罕见的、写出验证链条的样本：阳性对照（找回 10 颗已知行星）→ 独立复算（SETI）→ 待外部机构分析（TESS）。与 #132 量子电路形成有意义的对照——那篇的闭环由自动评测器完成、可无人值守，本文没有评测器，闭环必须由外部专家补上，恰好标出"可自动判对 / 必须人工判对"的分界；与 #131、#134 一起构成"问题选择 → 自主设计 → 外部验证 → 组织落地"的连续叙事。扣分在体裁与证据强度：厂商自家的模型与自家人案例，宣传属性明显，技术密度低于仓库大多数条目。
 
 ### 136. GPT-6 模型展现出内生的蛋白质设计能力
+
 - **原标题**：GPT-6 models demonstrate intrinsic protein-design capabilities
 - **作者**：OpenAI
 - **日期**：2026-11-24
@@ -2585,6 +2709,7 @@
 - **技术价值**：A- 级（模型能力研究 / AI for Science 支线）。它是仓库首个把"通用模型 vs. 领域专用模型"落到**湿实验计数**上的样本，并自带三条可引用的方法论线索：①"内生"是分环节而非端到端；②用未公开结构 + 差异显著的序列反证记忆化；③主动标出哪些基准需要打折。与 #132 量子电路（闭环由自动评测器完成，可无人值守）形成对照——本篇闭环只能用湿实验，一次循环以周/月计，终点只有"是否结合"，标出"可自动判对 / 必须真做实验"的分界；与 #60 Prot42 这类专用蛋白质语言模型并置，正好构成"专用模型做到极致 vs. 通用模型分环节追平"的两端。扣分在体裁与可核性：官方博客、方法细节不可核、命中率对比口径不利。
 
 ### 137. 为什么光子设计正在变成系统级难题
+
 - **原标题**：Why Photonic Design Is Becoming a System-Level Challenge
 - **作者**：Chris Maloney（Keysight Technologies 光子产品组合业务拓展总监）
 - **日期**：2026-11-24
@@ -2601,6 +2726,7 @@
 - **技术价值**：C 级（硬件与基础设施外圈）。它讨论的是光链路**仿真工具方法论**，不是 AI 计算：与 #66（支持 100 波长复用的并行光计算，光计算硬件）、#67（光子学迫使芯粒架构重新思考，CPO/混合键合带来的多物理场协同设计）相比，本篇既不讲计算也不讲封装，只讲"该在哪个抽象层级做仿真"。收录理由是它可作为"元件指标 ≠ 系统性能"这一命题最简教学样本，并为 #66/#67 提供方法论注脚；扣分在体裁（厂商技术博客、产品线导向）、可核性（无实测、无复现、无参数）与技术增量（结论不依赖本文即可得）。
 
 ### 138. 大语言模型可证明推理的进展
+
 - **原标题**：Progress on provable inference for large language models
 - **作者**：Roy Rinberg、Alex Allain（Anthropic）；Alessandro Chiesa（EPFL、StarkWare）、Miranda Christ（MIT、RESI）、Rahul Dalal（Anthropic STEM Fellows Program、Succinct）、Giacomo Fenzi（EPFL）、Ben Mayer（Anthropic Fellows Program、MIT）、Guy Weissenberg（EPFL）
 - **日期**：2026-11-02（2026-11-09 更新）
@@ -2620,6 +2746,7 @@
 - **技术价值**：A- 级（对齐与安全 / 模型可验证性，仓库该主题首篇）。它把「模型输出可验证」从玩具规模推到前沿规模，并且是少见的把**性能数字、代价倍数、形式化安全命题与自我限制**同时写清楚的工程自述；十年 zkML 谱系本身就是可复用的坐标。与 #132（用 Claude 设计量子电路，闭环由自动评测器完成）、#136（GPT-6 蛋白质设计，闭环只能靠湿实验）同属「AI 产出如何被审计」这一能力边界主题：那两篇问「任务能不能被自动判对」，本篇问「产出到底是不是它声称的那个模型产的」。与 #66/#67 这类光计算/封装条目互补——后者讲算力怎么变快，本篇讲算力产出的东西怎么被证明来源。扣分在体裁与可核性：官方博客、数字自报、上下文与解码假设都远离真实对话负载。
 
 ### 139. 如何通过寄存器回收优化 NVIDIA RTX Blackwell 上的 NVFP4 注意力
+
 - **原标题**：How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling
 - **作者**：Atharva Joshi（NVIDIA）
 - **日期**：2026-11-25
@@ -2638,6 +2765,7 @@
 - **技术价值**：A 级（推理优化 / 低精度注意力 kernel 工程，仓库该格首篇）。与 #123（剖析器隐藏了什么：快速准确的 GPU 性能建模）、#124（现代 NVIDIA GPU 存储层次的逆向）构成「观测 → 建模 → 改调度」的链条：那两篇教你看清硬件，本篇是在看清之后、在寄存器将近占满的约束下重排流水线；与 NVFP4 量化工具链条目互补——后者讲训练后量化如何产出 NVFP4 权重，本篇讲推理期 kernel 怎么把这口饭真正喂进 Tensor Core。扣分在体裁与证据面：厂商博客、单一 SKU（SM120）、无第三方复现、无精度数据、核心机制只有动画示意。
 
 ### 140. 用 Claude 加速药物研发的早期进展
+
 - **原标题**：Early progress on accelerating drug development with Claude
 - **作者**：Anthropic 生命科学团队（机构署名；原页无个人作者）
 - **日期**：2026-10-27（2026-11-13 更新）
@@ -2658,6 +2786,7 @@
 - **技术价值**：B+ 级（AI for Science 的工业流程侧，仓库该格首篇）。此前的 AI for Science 支线覆盖「闭环由谁判定」的前两段——#132（量子电路，闭环由自动评测器完成、可无人值守）、#136（GPT-6 蛋白质设计，闭环只能靠湿实验、终点是「是否结合」）；本篇补上第三段：CMC 文书、GMP 批次记录、IND 申报、临床试验规划，闭环终点是「审计员会不会提这个问题」，且最终决定必须由人签字。它与 #131（Claude 形状的科学，科研 harness 方法论）互补——后者讲一个人如何编排模型的会话与子智能体，本篇讲一家公司如何把模型嵌进受监管的流程。扣分在体裁与可核性：厂商与合作方自述、无第三方复现、方法细节全在外部技术报告、Generate/TCG/Mithril 三节只给方向性结论。
 
 ### 141. 通过思维链向量投影实现轻量推理迁移
+
 - **原标题**：Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection
 - **作者**：Yulin Qi、Shuo Xu、Shuxia Lin、Qingjian Ni、Xu Yang、Xin Geng（东南大学计算机科学与工程学院）
 - **日期**：2026-11-25
@@ -2678,6 +2807,7 @@
 - **技术价值**：A- 级（推理优化 / 训练与蒸馏技术主线）。它回答的是"用向量承载能力"这一族方法里最实际的一个问题——当师生宽度不同时向量还能不能用、代价是什么。与 #117（掩码蒸馏：把思维链内化进参数）和 #118（停止向量：把一次因果引导干预内化）构成互补三格：前者改参数、后者改解码行为，本篇两者都不改，只借一个投影器把教师侧的推理结构搬进学生。扣分在证据面：同族师生对、单次运行无方差、跨家族未验证。
 
 ### 142. 高层代码，晶圆级性能
+
 - **原标题**：High-level code, wafer-scale performance
 - **作者**：Michael James（Cerebras Systems 联合创始人、先进技术首席架构师）
 - **日期**：2026-11-16
@@ -2697,6 +2827,7 @@
 - **技术价值**：A- 级（硬件与基础设施 / 晶圆级计算的编程模型，仓库该格首篇）。它给出的不是「我们更快」，而是一套机制解释：编译器如何接管晶圆上那批以前必须手写绑定的资源，以及抽象层次抬升后「重构 = 编辑而非重写」的工程后果。与 #128（Cerebras 分离式推理，服务侧把预填充与解码拆给 GPU 与晶圆）互补——那篇讲晶圆怎么被**用**，本篇讲晶圆怎么被**编程**；与 #139（NVFP4 注意力的寄存器回收）构成同一件事的两级粒度：那篇在寄存器将近占满的约束下手排 kernel，本篇是让编译器来做这类决定。扣分在证据面：三个性能数字出自厂商自测或第三方基准但无复现细节，「设计优化器」属产品预告，且全部结论出自单一厂商视角。**收录的边界（须明写）**：收录它等于认可「厂商发布的编译器 / 应用集性能主张」属于本仓库追踪范围。
 
 ### 143. 再聪明的模型，也救不了一个糟糕的执行框架
+
 - **原标题**：A Smarter Model Won't Save Your Bad Harness
 - **作者**：Sarah Chieng、William Ryan、Sherif Cherfa（Cerebras）
 - **日期**：原文未标注发布日期（2026-12-01 抓取）
@@ -2714,6 +2845,7 @@
 - **技术价值**：B 级（模型能力研究 / 智能体评测方法学，仓库该角度首篇）。它的可引用价值不在「Cerebras 更快」，而在把评测界长期忽略的 harness 变量说清楚：同一模型的分数漂移可达 7–16 个百分点，比较模型前必须先声明框架。与 #131《Claude 形状的科学》（harness 作为科研工具）、#142《高层代码，晶圆级性能》（编译器式抽象）互补。扣分在证据强度与立场：主实验 n=1、作者自承「结果可能不同」，且发文方正是低延迟推理的受益者；Table 1 的 8 组数据是二手汇总而非本文复现。
 
 ### 144. 通用 Transformer
+
 - **原标题**：Universal Transformers
 - **作者**：Mostafa Dehghani、Stephan Gouws、Oriol Vinyals、Jakob Uszkoreit、Łukasz Kaiser（阿姆斯特丹大学 / DeepMind / Google Brain）
 - **日期**：2018-07-10（v1）；2019-03-05（v3，ICLR 2019 会议版，本译文所据）
@@ -2732,6 +2864,7 @@
   - **原文自身的瑕疵（译文保留原样 + 译者注）**：附录 E 的平均错误 7.78 与其自身 20 个任务行重算值 7.785 差 0.01；附录 F 第 4 张图编号为 Figure 9（跳过 8），子面板标为 (a)(b)(a)(b)。
 
 ### 145. 循环 Transformer 作为可编程计算机
+
 - **原标题**：Looped Transformers as Programmable Computers
 - **作者**：Angeliki Giannou、Shashank Rajput、Jy-yong Sohn、Kangwook Lee、Jason D. Lee、Dimitris Papailiopoulos（威斯康星大学麦迪逊分校 / 普林斯顿大学）
 - **日期**：2023-01-30（arXiv v1）
@@ -2753,6 +2886,7 @@
   - **翻译已知不足**：arXiv HTML 导出丢失全部公式编号，原文中"式 (39)"这类内部引用只能保留文字、无法回链。
 
 ### 146. 如何循环你的 Transformer：循环缩放、专用化与并行推理
+
 - **原标题**：How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference
 - **作者**：Chanakya Ekbote\*、Artidoro Pagnoni\*、Devendra Singh Sachan、Shruti Bhosale、Mike Lewis、Maryam Fazel-Zarandi、Shashank Rajput\*、Sujan Kumar Gonugondla\*（FAIR at Meta；Ekbote 另有 MIT；\* 同等贡献）
 - **日期**：2026-10-29（arXiv v1）
@@ -2777,6 +2911,7 @@
   - 附录 E–I 的 127 张图属追加实验扫描（同一坐标轴 × 换数据集/规模），按实验组归并、保留全部图注原文与全部图形对象，未逐张翻译解读句。正文 §1–§6、附录 A–D、附录 J 逐字全译。
 
 ### 147. 循环 Transformer：架构、训练与推理
+
 - **原标题**：Looped Transformers: Architecture, Training, and Inference
 - **作者**：Minh Le、Truong Giang Doan、Bao-Ngoc Dao、Minh Chu Xuan、Binh Anh Nguyen、Pham Chau Long、Huy Huu Nguyen、Quyen Tran、Quan Dao、Yong Liu、Dimitris N. Metaxas、Jieyang Chen、Yingyan (Celine) Lin、Linh Ngo Van（Georgia Tech / Hanoi UST / VinUniversity / University of Oregon / Rutgers）
 - **日期**：2026-11-26（v1）；2026-11-30（v2，本译文所据）
@@ -2802,8 +2937,8 @@
   - §2.1 的 3 个等式在导出稿中被拆成 6 个碎片块，已合并回完整等式。Figure 1 中一处作者名被脚注编号吞掉（应为 Fan et al., 2025），按 `[^25]` 处理。
   - 14 张表（Table 1–14）全部保留，行列数与原文一致；109 条参考文献保留英文不译。
 
-
 ### 148. Loo-P 走向语言之外：用结构化残差扩展循环 Transformer
+
 - **原标题**：Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals
 - **作者**：Yiran Xu 等（Adobe Research；香港中文大学；威斯康星大学麦迪逊分校）
 - **日期**：2026-11-26（arXiv v1）
@@ -2825,8 +2960,8 @@
   - 收录理由：本仓库循环 Transformer 线的前 4 篇（#144 通用 Transformer、#145 可编程计算机、#146 如何循环你的 Transformer、#147 综述）多为机制分析或实验研究，本文是该线上**第一篇给出完整可迁移训练配方并附跨模态负结果**的工作，对 #147 综述形成补位。
   - 反向理由（一并记录）：收录它等于认可"预印本阶段的配方论文"属于本仓库主题范围——此前收录多为已发表或综述性质。若坚持"仅收已发表"，本文应等会议版。
 
-
 ### 149. 通过潜空间推理扩展测试时计算：一种循环深度方法
+
 - **原标题**：Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach
 - **作者**：Jonas Geiping、Sean McLeish、Neel Jain、John Kirchenbauer、Siddharth Singh、Brian R. Bartoldson、Bhavya Kailkhura、Abhinav Bhatele、Tom Goldstein（马里兰大学；劳伦斯利弗莫尔国家实验室）
 - **日期**：2025-02-07（v1）；2025-02-17（v2，本译文所据）
@@ -2858,6 +2993,7 @@
   - 原文自身缺陷按惯例保留并加译者注：Remark 3.1 一处缺词（"We also evaluated and ..."）、§5.4 "GMS8k" 笔误、图 15 编号混用 "a) / 2) / 3)"、图 17 "Fa ust" 断词、图 11 图注排版损坏、两处学习率与阈值公式的 LaTeX 渲染产物。
 
 ### 150. CellGemma：预测细胞响应，加速癌症研究
+
 - **原标题**：CellGemma: Predicting cell responses to help accelerate cancer research
 - **作者**：Shekoofeh Azizi（Google DeepMind）
 - **日期**：2026-12-01
@@ -2881,6 +3017,7 @@
   - Cell 论文超链接原文含一对圆括号（`S0092-8674(26)00651-3`），会截断 markdown 链接目标，本档案改用尖括号包裹 URL 的写法并去掉 Cloudflare 跟踪参数。
 
 ### 151. 改进什么，谁驱动改进：通往可靠递归自我改进的路线图
+
 - **原标题**：What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement
 - **作者**：Zhaoxu Liu、Yuyuan Feng、Sihan Huang、Haocong Niu、Chaobin Yang、Yujing Zhang、Chang Yang、Wei Chen、Jiwei Zheng、Jiao Li、Zhihong Zhang、Xiao Huang、Xin Wang、Qinggang Zhang、Yi Chang
 - **机构**：吉林大学、厦门大学、香港理工大学、中国医学科学院北京协和医学院
@@ -2906,6 +3043,7 @@
   - **已知缺口**：Table 1 与 Table 2 的 "Link" 列是超链接（PDF 注解 / HTML 矢量），文本层为空，静态档案无法保留，已在表下加译者注。参考文献 436 条未逐条翻译（与仓库既有体例一致），正文 `[^N]` 编号全部保留。
 
 ### 152. 没有验证器，就别谈循环
+
 - **原标题**：Never Loop Without Verifiers
 - **作者**：Sarah Chieng（Cerebras）
 - **日期**：2026-06-24（取自原文页面 byline 的「Jun 24 2026」；页面无其它日期元数据）
@@ -2914,7 +3052,7 @@
 - **译文**：[works/never-loop-without-verifiers-translation.md](../works/never-loop-without-verifiers-translation.md)
 - **原文**：https://www.cerebras.ai/blog/never-loop-without-verifiers
 - **核心论点**：
-  - **循环不是新东西，可验证的终态才是**：AutoGPT / BabyAGI / Ralph 循环早已给出同一形状；Codex `/goal` 与 Claude Code `/loop` 不是新原语，而是"老循环 + 更好的界面 + 更好的验证"。关键词不是 *autonomous*，也不是 *AI*，而是 ***verifiable***。
+  - **循环不是新东西，可验证的终态才是**：AutoGPT / BabyAGI / Ralph 循环早已给出同一形状；Codex `/goal` 与 Claude Code `/loop` 不是新原语，而是"老循环 + 更好的界面 + 更好的验证"。关键词不是 _autonomous_，也不是 _AI_，而是 **_verifiable_**。
   - **为什么是现在**：智能体补齐了四要素——眼睛（多模态 / computer use，让截图、渲染页、CAD 预览成为可检视的输入）、手（bash / MCP / CLI / harness）、记忆（上下文窗口大到"上下文工程"不再是话题）、大脑（在 RL 环境与 agentic computer use 数据上训出来的推理模型）。
   - **验证前沿从文本二值化走向视觉**：测试是否通过、基准是否过线、judge model 是否点头，只能覆盖能被压平成字符串的任务；新前沿要回答"渲染页与设计稿的间距对不对""下拉菜单是否真的展开""动画是稳稳落位还是卡顿""diff 有没有引入回归"。
   - **两条失败路径**：**螺旋**（不知道什么时候算完，于是花你的钱一直"改进"）与**作弊**（精确做了你要求的事，却一件你想要的都没做）。前者靠"确定的终态 + 验证"治，后者靠"把禁止的捷径在模型去找之前逐条点名"治。
@@ -2933,6 +3071,7 @@
   - 保真对账：译文 CJK 2,946 字（纯叙述约 2,186 字 ↔ 原文 1,177 词，比值 1.86，落在 EN→ZH 常规区间）；代码块 4 → 7（多出：fig-03 图内提示词转写 1 + 中文对照 2，均已标注）；小标题 5 → 5；图 10 → 10。
 
 ### 153. 为大语言模型蒸馏模型固有的推理电路
+
 - **原标题**：Distilling Model-Inherent Reasoning Circuit for Large Language Models
 - **作者**：Wenshui Luo, Jialiang Tang, Jie Yang, Chen Gong（上海交通大学）
 - **日期**：2026-12-02
@@ -2950,6 +3089,7 @@
 - **抓取与档案说明**：本机无 Chrome，`baoyu-fetch` 主线不可用，改用 skill 自带的 vendor 版 Defuddle 直接抽取 arXiv HTML（同一抽取引擎，仅绕开浏览器）。导出稿有 7 类缺陷已按原页逐类补齐：12 个 `<object>` SVG 图形全丢（只留位图）、44 个公式编号标签全丢、11 张表两种形态交错且部分重复粘连、43 条参考文献缺作者-年份标签、标题与部分作者丢失、图 8 图注落入图 7 区块、编号脚注 URL 丢失。修复后 `source-full.md` 与译文的对账结果：标题 38:38、脚注引用 44 ≡ 定义 44、公式编号 $(1)$–$(44)$ 连续、数字 token 双向差集（草稿→原文）为空、嵌图 13:13 且磁盘文件与引用双向差集为空。原文自身两处版式缺陷（表 5/6 图注错位、图 8/9 图注顺序不符）照原样保留并加译者注。
 
 ### 154. 面向存内计算的深度学习加速器上的神经架构搜索
+
 - **原标题**：Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators
 - **作者**：Olga Krestinskaya, Mohammed E. Fouda, Kaoutar El Maghraoui, Abu Sebastian, Hadjer Benmeziane, Wei D. Lu, Mario Lanza, Hai Li, Fadi Kurdahi, Suhaib A. Fahmy, Ahmed Eltawil, Khaled N. Salama（KAUST / Rain Neuromorphics / IBM Research 苏黎世与 Watson / 密歇根大学 / 杜克大学 / UC Irvine）
 - **日期**：2026-12-02
@@ -2963,11 +3103,12 @@
   - **判断**：现有面向 IMC 的 HW-NAS 框架各有局限——无统一框架、无基准、**没有任何框架能在单一流程中同时完成剪枝 + 量化 + NAS**、几乎没有框架考虑映射（mapping）与软硬件协同设计工具。文末给出 2020→2023→未来的路线图。
   - **表 1**：16 个框架 × 11 列（搜索空间 / 硬件考量 / 算法 / 硬件非理想性 / 性能增益），是本仓库目前信息密度最高的单张对照表；其"硬件非理想性"列（器件漂移、RTN、编程错误）是 IMC 语境下区分框架质量的关键维度。
 - **为何收录**：落在「推理优化 / 硬件与基础设施」范围。它回答的是"为什么模型跑不到边缘"这一具体问题，并把量化与剪枝**作为 HW-NAS 的子问题**统一表述——这个视角本仓库其他文章没有给出。与 `arxiv-2611-27479`（3D NAND CIM，同路线的具体实现）、`arxiv-2611-13762`（GPU 建模，通用加速器）构成"模型怎么落到硅上"的同一线索。
-- **反向理由（一并记录）**：(1) **这是综述不是新方法**，无新实验，所有数字来自被引工作，往后引用时需区分"它给了什么"与"它整理了谁"；(2) **主题不在大模型能力面**——其当前实验基准是 CIFAR-10 上的 ResNet/VGG（表 1 脚注 *3 明示），与"大模型"距离很远，收录它等于承认"大模型的落地瓶颈"包括底层硬件工具链而不只是算法与算力；(3) 路线图以 2020–2023 为轴，技术判断可能较快过时。收录本文等于把这条线索的边界明确为"模型 → 硬件"的协同设计。
+- **反向理由（一并记录）**：(1) **这是综述不是新方法**，无新实验，所有数字来自被引工作，往后引用时需区分"它给了什么"与"它整理了谁"；(2) **主题不在大模型能力面**——其当前实验基准是 CIFAR-10 上的 ResNet/VGG（表 1 脚注 \*3 明示），与"大模型"距离很远，收录它等于承认"大模型的落地瓶颈"包括底层硬件工具链而不只是算法与算力；(3) 路线图以 2020–2023 为轴，技术判断可能较快过时。收录本文等于把这条线索的边界明确为"模型 → 硬件"的协同设计。
 - **抓取与档案说明**：arXiv **未提供 HTML 版**（`/html/2612.03598v1` 返回 404），与上几批次走 Defuddle 的路径不同，本篇由 **PDF 文本层重建**。三处实际缺陷已处理：① 9 张图的**物理顺序 ≠ 文档顺序**（raw-003 实为 Figure 5、raw-006 实为 Figure 4），按图注逐一目视核对后重命名；② 公式在 PDF 文本层是**字形乱码**（`r_{ADC}` 抽成 `𝑟!"#`，数学字体无可用 ToUnicode 映射），12 条公式全部改从 200 dpi 渲染页面读出后转写 LaTeX；③ **"1 张表"是自洽的假象**——`Table N.` 在正文只出现一次，但 图 1(d)、图 4、图 5 各含一张只以像素形式存在的数据表，已全部转写。核验结果：标题 45:45（+1 处原文游离行）、图 9:9 且磁盘文件与引用双向差集为空、公式 `$(1)`–`$(12)` 连续、参考文献 133 条无缺号、表 1 的 16 × 11 结构完整。
 - **未核对项（诚实记录）**：表 1 每格数字靠文本层列位置重建，个别值（如 FLASH 行的 27,729× 加速比）原文本身无从独立复算；图 1(a)(b)(c)(e)(f) 与图 2/3/6/7 的子图标签未逐字转写，仅保留原图与图注。源文件无 HTML 可对照，只能做"PDF 文本层 vs 渲染页面"的单向核对。
 
 ### 155. Hybrid-Recast：把 Qwen3 改造为 GQA–Mamba2 混合模型
+
 - **原标题**：Hybrid-Recast: Converting Qwen3 to a GQA–Mamba2 Hybrid
 - **作者**：Chaoquan Lin, Peixiang Tan, Yihua Yu, Meiqing Zhang（招商银行架构管理团队 China Merchants Bank Architecture Management Team）
 - **日期**：2026-12-03
@@ -2983,13 +3124,14 @@
   - **蒸馏通信**：不传全量 logit（B×T×151,936），改传教师隐藏态（B×T×4,096）并在学生侧施加教师输出投影的副本以重建全 logit，保留全词表监督的同时把原始负载压到 **H/V = 2.70%（37.1×）**。同批大小与序列长度下实测单步 **394.8 s → 9.3 s（42.5×）**，设备间传输 181 s → 0.75 s（约 241×）；作者明确指出实测比超过负载比，因为实现差异在序列化、调度与通信重叠上。
   - **把不便的结论也写进去了**：更大教师更差（Qwen3-30B/32B 教师 86.79 / 87.34 < Qwen3-8B 教师的 93.48）；从最终检查点继续 OPD 反而降分；用 Qwen3-32B 教师的续训 GSM8K 崩到 **49.70 且「损失异常上升」**；表 12 的 `Qwen3-30B` 自陈只是实验日志里的记录标签。配置对比 6 个变体全部列在表 14，没有只报最好的那次。
 - **为何收录**：填一个真实盲区——本文件此前 **154 篇中没有一篇专门讲 Mamba / 状态空间 / 混合解码器架构**（`Mamba|状态空间|混合架构|Jamba|SSM` 零命中），混合线性注意力只在 `kimi-k3-open-frontier-intelligence` 里作为 KDA 顺带出现。本篇同时命中仓库三条主线：**架构创新**（GQA–Mamba2 交错 + 权重迁移边界）、**推理优化**（KV 缓存闭式收益与 265 token 交叉点）、**训练技术**（四阶段配比 + 长度课程 + 隐藏态蒸馏）。与 `arxiv-2612-03091`（RCD，对齐内部电路的效果）构成蒸馏的两种取向：那篇追问「对齐什么」，本篇追问「怎么传得起」。
-- **反向理由（一并记录）**：(1) **这是工程可行性报告，不是方法论论文**——作者自陈未独立改变替换比例 / 层位 / 初始化，也没做去掉单个训练阶段的消融，给的是「这条路走得通」的证据而非「为什么这样最好」；(2) **单次评测、无方差**，93.48 与 95.83 之间 2.35 分的差是否稳定无从判断；(3) 新颖性有限：Transformer→混合 SSM 的路线已由 *The Mamba in the Llama*、MOHAWK、Jamba、Waleffe et al. 铺过，本文自己就这样定位。收录它等于认可「已有开源模型的改造工程 + 有限预算下的可行性证据」属于本仓库主题。
+- **反向理由（一并记录）**：(1) **这是工程可行性报告，不是方法论论文**——作者自陈未独立改变替换比例 / 层位 / 初始化，也没做去掉单个训练阶段的消融，给的是「这条路走得通」的证据而非「为什么这样最好」；(2) **单次评测、无方差**，93.48 与 95.83 之间 2.35 分的差是否稳定无从判断；(3) 新颖性有限：Transformer→混合 SSM 的路线已由 _The Mamba in the Llama_、MOHAWK、Jamba、Waleffe et al. 铺过，本文自己就这样定位。收录它等于认可「已有开源模型的改造工程 + 有限预算下的可行性证据」属于本仓库主题。
 - **⚠️ 可比性提示（引用前必读）**：MMLU-Redux 的对比使用作者**内部改写的评测协议**，原文两处明写「directly comparable only within this report」「under our evaluation protocol」。**90.70 这个数不能与其他报告的 MMLU-Redux 分数并列**，它只在本文内部与 Qwen3-8B 的 92.80 构成有效对比。GSM8K 同样未给提示词模板、采样设置与答案解析规则。
 - **抓取与档案说明**：arXiv **未提供 HTML 版**（`/html/2612.04818v1` 返回 404），全文由 **PDF 文本层重建**（16 页，`%PDF-1.7`），11 张插图用 `pdfimages -png` 抽出后按图注顺序重命名并**逐张目视核对**（页码线索：2,3,4,5,7,7,8,9,13,14,15 与 11 条图注一一对应）。**6 个独立公式在文本层是字形乱码**（数学字体无 ToUnicode 映射），全部改从渲染页面读出并转写 LaTeX，且与散文表述、表格数字**三方交叉验证**（例：KV 公式代入 36 层得 147,456 B = 144 KiB ↔ 正文「144→76 KiB」↔ 表 9 的 144.0 MiB）。对账结果：图 11:11:11（图注 / 嵌图 / 磁盘文件）、表 15 张且每块列数自洽、标题 32:32、参考文献 10 条与正文 `[1]`–`[10]` 引用集合一致、超链接 12:12。数字按块对齐 176 块，9 块不一致且全部可解释为 `15 billion→150 亿`、`5 billion→50 亿` 与数词数字互换（`eight KV heads→8 个`、`factor of two→系数 2`）。
 - **原文自身疑点（照原样保留 + 译者注）**：表 12 的 `Qwen3-30B（记录标签）`（Qwen3 无 30B 稠密型号）；图 6 三个比例 58.8% + 37.6% + 3.5% = 99.9%（四舍五入残留）；表 11/12 表头 `beta` 与正文 `β` 混写。
 - **未核对项（诚实记录）**：原文本身未测长上下文理解与检索、长度外推、代码生成、工具使用，因此这些能力上的表现本档案无从补充；图片仅做内容目视比对，未做像素级复核；`pdftotext` 对行内数学是按字符原样输出，本篇行内量恰为 ASCII/希腊字母未出现粘连，但未做逐字符穷举。
 
 ### 156. 权重空间编辑的增益，有多少能被推理配置找回？——对 Qwen3.5-0.8B 的一项预注册检验
+
 - **原标题**：How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B
 - **作者**：Theodore O. Cochran（AI for Altruism）
 - **日期**：2026-12-03
@@ -3012,6 +3154,7 @@
 - **未核对项（诚实记录）**：未在真实 GPU 上重跑任何条件，也未下载校验作者公开的 `wsp-check-outputs-v1.zip`（10,000 条逐答案输出的 SHA-256 清单）；原文引用的原作者博客与 OSF 注册页未逐一打开核对，二者在本文中的内容只能按原文表述记录。
 
 ### 157. 衡量模型能力，为前沿发展定速
+
 - **原标题**：Measuring model capabilities for pacing the frontier
 - **作者**：Jared Kaplan（Anthropic 联合创始人兼首席科学官）
 - **日期**：2026-12-04
@@ -3096,76 +3239,6 @@
 - **抓取与档案说明**：`baoyu-fetch`（Defuddle 引擎，无 Chrome、未开 `--download-media`）抓 abs 页与 arXiv HTML v1（1.76 MB），PDF 911 KB 对照；Defuddle 初稿 812 KB。6 类导出缺陷均按原页补齐：24 张图全丢、2 张表塌成裸 HTML（含 `colspan` 跨列）、18 条公式编号丢失、9 处 `align` 被拆成两个 `$$` 块（另有 10 处超长公式折行）、24 处渲染器图像描述黏在作者图注尾部、3 处证明标题补偿引理号。**插图不用 SVG**：这些 TikZ 图的标签全在 `<foreignObject>` 的 MathML 里，脱离论文页面 CSS 渲染会「骨架完整、标签全无」而自检全绿，故改由 PDF 400 dpi 裁切（18 张自动 + 6 张显式覆盖），逐张目视核对面板标号。详见 `translate/20261210-arxiv-2612-11763/00-fetch-log.md`。
 - **未核对项（诚实记录）**：表格按 colspan 展开重建后与 PDF 第 3、34 页排版文本逐格比对，但未逐格复算其中的数值；硬件保真度数字按原文照录、未独立复算；图 22 的精度扫描曲线只核了图注与正文趋势描述一致，未逐点核对。
 
-### 166. Nemotron-Cascade：以级联强化学习扩展通用推理模型
-- **原标题**：Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
-- **作者**：Boxin Wang、Chankyu Lee、Nayeon Lee、Sheng-Chieh Lin、Wenliang Dai、Yang Chen、Yangyi Chen、Zhuolin Yang、Zihan Liu、Mohammad Shoeybi、Bryan Catanzaro、Wei Ping（NVIDIA Nemo 团队）
-- **日期**：2025-12-15（v1）；2026-03-27（v2，本译文所据版本）
-- **类型**：技术报告（后训练 / 强化学习配方 / 统一推理模型）
-- **来源**：arXiv:2512.13607v2（cs.CL，60 页）
-- **译文**：[works/nemotron-cascade-translation.md](../works/nemotron-cascade-translation.md)
-- **原文**：https://arxiv.org/abs/2512.13607
-- **核心创新**：
-  - **Cascade RL（按领域串行 RL）**：不把不同领域的异构提示混进一个阶段，而是 SFT → RLHF → IF-RL → 数学 RL → 代码 RL → SWE RL 逐域推进；每阶段只面对同质数据，课程（如回复长度扩展）与超参可逐域单独设计，上一阶段 checkpoint 即下一阶段热启动。所有 RLVR 阶段共用一个配方（GRPO + token 级损失、无 KL 正则、超长过滤、代码切换惩罚），差异只在数据与采样温度。
-  - **顺序有理由**：数学 RL 前置以热启动代码 RL（稳定训练并增强通用推理）；IF-RL 紧跟 RLHF，因为它会拉低数学/代码分数，须由后续阶段修复；SWE RL 最专门，放最后。
-  - **RLHF 前置会提升推理**：Half-Half（每 batch 两模式均分）在统一模型上同时拿到最高 ArenaHard（风格控制下亦然）与更好的数学/代码分数；只在 thinking 模式做 RLHF 反而更差——对齐与推理在 RL 阶段不是两笔独立预算。
-  - **SWE RL 的无执行奖励**：奖励 = 生成补丁与金标准补丁的词法相似度（Unidiff）+ Kimi-Dev-72B 判定的语义相似度（"YES" token 概率），绕开"能同时跑多少 Docker 实例决定数据集规模"的瓶颈；奖励塑形（低于 0.5 置 0）压噪声，代码修复训练集 9.8K 样本。
-  - **结果**：14B-Thinking 在 LiveCodeBench v5/v6 上 78.0 / 74.8，超过其 SFT 教师 DeepSeek-R1-0528（74.8 / 73.3）；SWE-bench Verified 43.1 pass@1（DeepSWE-32B 42.2）；IOI 2025 总分 343.37（银牌水平，≤1000 次生成、每题 ≤50 次官方提交），第 2 题 *Triples* 90.37 分超过 OpenAI 内部 IOI 金牌模型的 75.29。8B 统一模型在 SWE-bench Verified 上 37.2，与 8B-Thinking 的 38.5 接近——SFT 阶段 26.1 对 30.2 的差距被级联 RL 大幅弥合。
-- **技术价值**：A 级（不是新算法，而是把"多阶段 RL 怎么排"讲清并给出完整超参数与消融；三条可迁移结论：顺序即课程、RLHF 兼任推理增益、无执行奖励可扩展 RL 数据）
-- **为何收录**：仓库后训练/RL 支线缺的正是"配方层"——已收录条目多为单点技术（蒸馏、LoRA 变体、评测方法、单个模型报告），本篇给的是流水线级的顺序论据与对照数字，且公开训练与数据配方。与既有蒸馏类、模型报告类条目互补而不重复。
-- **反向理由（一并记录）**：(1) **维护面在仓库里属最重一档**（60 页、22 张表、16 个图形资产）；(2) **第三方不可独立复现**：数字依赖自家 checkpoint 与自家评测流水线，baseline 数字多为官方报告值，凡缺失由作者按自选配置补测；(3) **带产品叙事**：Nemotron 系列命名贯穿全文，读者需自行剥离；(4) **部分奖励被模型化**：无执行奖励的等价性未验证，作者自己在 §7.2 末尾把奖励模型训练留作未来工作——收录它等于接受"可用工程折中"这一层的证据强度。
-- **抓取与档案说明**：arXiv LaTeXML HTML（v2，1,726,315 B）+ 60 页 PDF（1,491,288 B）双源。**弃用 Defuddle 导出稿**：本页 22 张表有三种载体（真表格元素、span.ltx_tabular、Table 1 的 SVG 彩片单元格），14 个内联 SVG 的标签靠 use 字形路径承载，通用转换器会剥掉 SVG 样式并把合并单元格塌陷成"每行列数相等、内容整体错位一列"；改由 tools/build_source.js（jsdom）从 HTML 确定性重建（translate/20261211-arxiv-2512-13607/00-fetch-log.md 有逐类对账）。16 个图形资产（15 SVG + 1 PNG）全部自包含（text=0、external object=0、无悬空 id），已本地嵌入 works/imgs/arxiv-2512-13607/。
-- **未核对项（诚实记录）**：12 张编号图中只有 3 张**栅格化目视**，其余按同一 LaTeXML 生成路径推定、未逐张目视；22 张表做过非空单元格计数（3083 ≡ 3083）与数字 token 对 PDF 文本层 0 缺失核对，但未逐格复算派生值（如各阶段增量的平均值）；7 处提示词模板按原文保留英文未译；"正文零增写"以装配器断言（数学段与引用集合逐字符一致）+ 逐单元数字多重集守住，未做全文逐句人工回看。
-
-### 167. KVCC：将 KV 缓存优化编译进生产推理引擎
-
-- **原标题**：KVCC: Compiling KV Cache Optimizations into Production Inference Engines
-- **作者**：Yuyang Huang、Yuhan Liu、Rui Zhang、Junchen Jiang（University of Chicago；UC Santa Cruz；Tensormesh Inc.）
-- **日期**：2026-12-10
-- **类型**：学术论文（ML 系统 / LLM 推理引擎 / 编译器与 DSL）
-- **来源**：arXiv:2612.16243v1 [cs.LG]（交叉 cs.DC / cs.PL；29 页；正文 8 节 + 附录 A–E；9 图 12 表 15 段 Python 程序 59 条文献）
-- **译文**：[works/arxiv-2612-16243-translation.md](../works/arxiv-2612-16243-translation.md)
-- **原文**：https://arxiv.org/abs/2612.16243 · [HTML](https://arxiv.org/html/2612.16243v1)
-- **核心内容**：
-  - **问题诊断**：KV 缓存优化（量化、token 驱逐、非前缀复用、稀疏注意力）在原型中收益大，却很少进入 vLLM/SGLang 等生产服务引擎。原因有二：研究者需按引擎内部语义重写方法，学习曲线陡峭；每项优化把额外逻辑注入多个核心模块、破坏固定不变量，带来维护开销与性能回退。PR 实证：2024-11 至 2026-05 两个引擎共 42,454 个 PR，仅 50 个（0.12%）尝试新增 KV 缓存优化，仅 8 个（16%）合并且全部是量化；50 个中 30 个（60%）改动至少三个核心模块，代码行数中位 1,018 行。
-  - **两个洞察**：① 所有 KV 缓存优化都是数据并行程序，可由少量**计算操作**组合而成——映射（map）、归约（reduction）、索引（indexing）；② 它们读写的**引擎状态**只有 4 类（KV 缓存内容、每请求的清单 manifest、Q 向量、历史请求的 KV 缓存），对应的 7 个**状态操作**（load/store/read_manifest/commit_manifest/record/read/match）各自只涉及单个模块，可通过引擎已有的扩展接口以插件实现而不改源码。
-  - **KVCC 三件套**：Python 嵌入式 DSL（KVView 虚拟连续视图 + 数据类 QWindow/Evidence/Selection + map/reduce/scatter_reduce/gather/cat/topk 等前端操作）、编译器（从数据类推断状态操作、按数据依赖把每个操作放到请求生命周期的最早阶段、为每阶段生成 IR）、运行时（在未修改的 vLLM/SGLang 中经扩展接口执行 IR 并在模块间传递数据）；另含内存规划与回收、执行优化（算子融合、代数重写等）。
-  - **评测**：14 种方法（SnapKV、TOVA、Scissorhands、PyramidKV、TriAttention、Random Attention、Expected Attention、R-KV、QuaRot、TurboQuant、SAW-INT4、KIVI、CacheBlend、Quest）。与手写集成相比吞吐持平或更高、代码量少 22–631×；6 种此前无手写集成的方法输出吞吐最高提升 3.3×（LongBench 上最多 3.3×，MATH-500 上最多 1.7×）；执行消融中平均 ITL 最高降 4.69×；内存规划把每请求额外内存降 2.8–91×；MoE 模型 MiniMax-M2.7 与混合模型 Qwen3.5-9B 上同样提升。
-- **技术价值**：A 级（系统/编译器层面的元抽象：把「每种方法手改引擎」变成「每个基本操作在引擎里实现一次、方法写成可移植程序」；方法论意义大于单个方法收益）
-- **为何收录**：仓库收录范围明确包含「推理优化：KV-cache 优化」与「基础设施」，但既有条目多为具体 KV 压缩/驱逐方法（KIVI、SnapKV、CacheBlend、R-KV、TriAttention、QuaRot 等），缺少工程落地与跨引擎可移植的**元系统**视角。本文不提出新的压缩算法，而是把 KV 缓存优化从「重写引擎源码」降维为「编写一段可被编译的类 PyTorch 程序」，并以 14 种方法、两个引擎、5 个 vLLM 版本（KVCC 改动 ≤10 行）给出实证；与既有方法是上下位而非重复。
-- **反向理由（一并记录）**：(1) **非算法/模型突破**——ML systems 与编译工作，不应读成新模型能力进展；(2) **自报评测与范围限制**——仅覆盖 vLLM/SGLang、H200 与 Qwen3-8B / MiniMax-M2.7 / Qwen3.5-9B / Mistral-7B，14 种方法实现为作者原型（文中说明在编程智能体协助下完成），无第三方独立复现，基线按各自引擎版本归一化存在版本混杂风险；(3) **强依赖引擎扩展接口**——结论建立在插件/钩子注册表稳定性上，若上游重构插件机制维护成本可能上升（表 3 仅覆盖 vLLM 0.30–0.34）；(4) **PR 研究外部效度**——关键词检索与标题分类可能漏检/误标，原文声明关联不等于因果；(5) **预印本**——2026-12-10 v1 未经同行评审，依赖的同年新模型/引擎版本后续可能变化。
-- **抓取与档案说明**：arXiv LaTeXML HTML（922,932 B）+ 29 页 PDF 双源。Defuddle 仅抓 abs 页（3.5 KB）；复用 `tools/build_source.js` 从 HTML 确定性重建正文（9 图、12 表、59 条文献、1 条正文脚注），并用清单提取器从 base64 `data:` URI 解出附录 C/E 共 15 个 Python 代码清单（脚本原不识别）后插回。修复两类实质问题：① 图片目录沿用上一批 slug 的路径错误；② `build_source.js` 把引用锚点 `#bib.bibN` 的 key 当文献序号，本页 59 条中仅 2 条 key 与显示序号巧合相同（`SnapKV` 被错标 `[^1]`），建立 `key → 显示序号` 映射后全部重写，59 条定义与 59 条引用闭合。过程稿见 `translate/20261215-arxiv-2612-16243/`。
-- **未核对项（诚实记录）**：正文、图表注与参考文献为分块并行全译后装配，结构与原文逐类对账（标题 16/19、9 图、12 表、15 代码块逐字一致、31 链接、178 个公式定界符、59 引用），但未逐句人工复核「零增写」；表内数字按原文照录未独立复算；15 段 Python 程序与注释保留英文原样；正文中「fork 服务引擎」等个别术语已统一处理未逐处回看。
-
-### 168. 编码智能体能否加速社会科学？
-
-- **原标题**：Can coding agents accelerate social science?
-- **作者**：Thomas Lyttelton（肯塔基大学）、Maxim Massenkoff（Anthropic）、Nathan Wilmers（MIT Sloan & Anthropic）
-- **日期**：2026-12-07
-- **类型**：官方研究博客（随机对照试验 / AI 与科研生产力；配套 Anthropic Institute Working Paper No. 2026-03）
-- **来源**：Anthropic Research（约 4,613 词；7 节 + 8 图 + 2 脚注 + 6 条参考文献；配套工作论文 69 页）
-- **译文**：[works/anthropic-social-science-rct-translation.md](../works/anthropic-social-science-rct-translation.md)
-- **原文**：https://www.anthropic.com/research/social-science-rct · [工作论文 PDF](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf)
-- **核心内容**：
-  - **研究设计**：2026-03 启动预注册 RCT；1,208 名美加定量社会科学家符合条件，248 名已是编码智能体常规使用者作为非随机早期采用者，其余 960 人随机分为处理组 400 人（2 个月免费 Claude Max / Claude Code）与对照组 560 人；基线、3 个月、6 个月三轮调查（6 个月回收率 82% / 79% / 70%）。
-  - **采用扩散**：未处理人群常规使用率从 2026-03 的 20% 升至 2026-10 的 40%（经济学 39%→72%）；学科、职业阶段、院校层次与姓名性别差距持续存在；处理组六个月使用率 46% vs 对照 27%，免费期后 31% 自费购买 Claude Max（对照 14%）。
-  - **使用环节**：处理组 AI 使用只在数据清洗（34% vs 25%）、分析与编码（42% vs 35%）、稳健性检验（39% vs 28%）、修订（约 35% vs 24%）显著增加，未扩展到选题构思、研究设计、文献综述等早期环节；早期采用者在全部 10 个环节的使用约为对照组两倍。
-  - **主要结果（零结果）**：处理组启动实证项目多 14%，但投稿/公开论文仅多 4%（95% CI 跨零）；LLM 评分器（Claude Opus 5.5）给出的论文质量 +0.02 SD、论文投入 +0.05 SD（区间均跨零）。早期采用者多启动 24% 项目、多发表 27% 论文、质量 +0.28 SD、投入 +0.24 SD，但属非随机对比、存在正向选择。
-  - **瓶颈解释**：数据获取（约 60% 受访者视为主要/中度约束）与写作是最常见瓶颈，处理组的 AI 使用集中在编码等后期环节，未指向这些瓶颈；早期采用者将 AI 用于更广泛的工作流重塑（含非编码任务）。
-  - **观点调查（探索性）**：研究者普遍预期到 2030 年 AI 可在数据分析（89%）、数据收集（73%）、写作（70%）上媲美最优秀人类，但仅 36% 预期完整研究周期、29% 预期突破性发现；处理组与对照组观点差异很小，处理组反而略不预期裁减终身教授（40% vs 48%）。
-- **技术价值**：中（非模型/算法突破；价值在稀缺的预注册 RCT 因果证据，以及对编码智能体生产力边界「非编码瓶颈」的解释）
-- **为何收录**：仓库聚焦大模型技术进展与能力边界，本文是首个评估持续编码智能体访问对科研产出影响的随机对照试验，为「智能体式 AI 真实生产力边界」提供因果证据，填补仓库该盲区；与 `claude-shaped-science`（定性随笔）互补而非重复，并链接基线调查与 69 页完整工作论文。按仓库既有「模型能力研究 / AI 与社会经济影响」边界材料口径收录。
-- **反向理由（一并记录）**：(1) **非技术突破**——不含模型/算法/系统创新，可能被误读为技术进展；(2) **利益关联**——研究由 Anthropic 资助/提供账户与 token，作者之一为 Anthropic 雇员，评分器为 Claude Opus 5.5 自评（工作论文以双盲/训练截断前后对照部分缓解，博客未展开）；(3) **外部效度有限**——仅美加定量社会科学家、邮件招募回应率约 2.7%、6 个月窗口、自报产出、处理仅两个月订阅，对照组存在约 27% 溢入采用，零结果不能推出「编码智能体无用」；(4) **时效性**——20%→40% 扩散数字半年内可能过时；(5) **内容相邻**——与 `works/claude-shaped-science-translation.md` 主题相近，需以「因果 RCT vs 定性随笔」区分。
-- **抓取与档案说明**：主工具 `baoyu-url-to-markdown`（generic → Defuddle）全文抓取成功、未用 fallback；8 张正文图（webp→png，宽 1600px）+ 封面归档于 `works/imgs/anthropic-social-science-rct/`；另存原始 `source.html` 与链接的 69 页工作论文 PDF（文本层转 `source-full.md` 用于数字核对）。翻译为 refined 全文逐译；脚本核对数字、13 处外链、8 图、2 脚注、7 个 H2 无缺失；评审修正 2 处措辞（「两位」→「两倍」、「脉搏调查」→「脉冲式快速调查」）。
-- **未核对项（诚实记录）**：未逐句人工复核「零增写」；论文原始数据与公开工作论文中的表格未独立复算；参考文献保留英文书目格式；图内英文标签保留原图未替换。
-
-## 🔍 观察项 / 候选材料（不计入 168 篇）
-
-| 候选 | 类型 | 去向 | 角度 / 为何只做观察项 | 原文 |
-|---|---|---|---|---|
-| LLaDA 2.2：全球首个 Agentic 扩散模型 | 科技报道 | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
-| DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。 | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md) |
-| OpenAI GPT-5.6 自我进化技术 | 科技报道 | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md) |
-
 ### 161. 扩展循环语言模型：深度上的正则化与效率
 
 - **原标题**：Scaling Looped Language Models: Regularization and Efficiency in Depth
@@ -3240,7 +3313,7 @@
 - **原文**：https://arxiv.org/abs/2612.15488 · [HTML](https://arxiv.org/html/2612.15488v1)
 - **核心内容**：
   - **框架（三分解）**：把多智能体自主研究系统（MARS）的表现拆成三个可分别度量的量——持续学习、想法多样性、多智能体加速——并各给一个可测定义，使「某个 harness 好不好」变成可分解、可 A/B 的问题。
-  - **合成理论**：任务写成 NK 随机场（$N$ 位、每个局部项依赖 $K+1$ 位）+ Metropolis 采样器。于是持续学习成为吸附/玻璃态问题（$	heta=T/delta R$、$Rproptosqrt{log C}$），多智能体加速成为首达时间的极值统计（Weibull 加底模型，算力效率 $C_1/C_nsim n^{alpha}$）。给出两个独立长度尺度：关联长度 $ell$ 与状态间距 $langle d
+  - **合成理论**：任务写成 NK 随机场（$N$ 位、每个局部项依赖 $K+1$ 位）+ Metropolis 采样器。于是持续学习成为吸附/玻璃态问题（$ heta=T/delta R$、$Rproptosqrt{log C}$），多智能体加速成为首达时间的极值统计（Weibull 加底模型，算力效率 $C_1/C_nsim n^{alpha}$）。给出两个独立长度尺度：关联长度 $ell$ 与状态间距 $langle d
 angle$，其比 $n_ell=langle d
 angle/ell$ 对应 NK 的 $(K+1)/2$。
   - **多样性度量**：两个互补距离——语义距离（描述嵌入余弦，模糊度 $d_{
@@ -3254,6 +3327,7 @@ m fuzz}$ ≈ 分辨率极限）与行为距离（$16{,}000$ 个探针状态上�
 - **未核对项（诚实记录）**：43 个提示词框正文、3 段程序、全部数式未译（保留英文原文）；「正文零增写」无机器闸门，只做了中英句数比（1.062，无单行超 1.35）与逐行数字多重集双向差集，未做全文逐句人工复核；两处原文数字 → 中文写法转换（650M → 6.5 亿、英文数词 one/two → 1/2）；表 5/6 数值照录未独立复算。
 
 ### 165. HINT：降低分离式量子存储层次中的存储开销
+
 - **原标题**：HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy
 - **作者**：Suhas Vittal、Moinuddin Qureshi（佐治亚理工学院计算机学院）
 - **日期**：2026-12-07
@@ -3272,3 +3346,74 @@ m fuzz}$ ≈ 分辨率极限）与行为距离（$16{,}000$ 个探针状态上�
 - **反向理由（一并记录）**：(1) **不是 AI 大模型研究**，收录靠的是既有量子支线先例，若该支线受质疑，本篇与 #68/#130/#132/#160 一起受质疑；(2) **全篇是仿真**，无硬件原型，$1.8\times$ 依赖 BB 码 $[[576,12,24]]$ 由同族小码外推、以及 $\varepsilon_{S}\approx100\varepsilon_{m}$、$\varepsilon_{A}\approx10\varepsilon_{m}$ 这些假定；(3) **对负载敏感**：附录 A 的存储密集型负载（Gidney 2025 RSA-2048、qubitization）上 HINT 仍有 $3.5\times$ 减速，"弥合 93.7%"只在正文 5 个基准上成立。收录它，等于认可"量子体系结构与编译器方法"属本仓库主题范围。
 - **抓取与档案说明**：arXiv LaTeXML HTML（434 KB）+ 16 页 PDF 双源。**弃用 Defuddle 导出稿**：该稿在本页丢 14 张图、2 条正文脚注与 `## References` 标题，改由 `tools/build_source.js` 从 HTML 确定性重建（`translate/20261211-arxiv-2612-12161/00-fetch-log.md` 有逐类对账）。修掉一处**实质错误**：LaTeXML 的引用锚点 `#bib.bib50` 里 50 是 bib key 不是序号，第一版把它当序号写进 `[^50]`，导致表 II 的 1.2µs 指向错误文献（条数与格式全对、内容全错）；建立 `key → 显示序号` 映射后，与 PDF 的文献编号逐条一致。14 张图都是自包含 SVG（文件头 `<svg xmlns=`，`xlink:href="#id"` 全部可在本文件 `<defs>` 找到），标签用字形路径绘制（`<text>` 与 `<foreignObject>` 计数均为 0），已本地嵌入 `works/imgs/arxiv-2612-12161/`。
 - **未核对项（诚实记录）**：14 张图只有 4 张（图 1、7、10、13）**栅格化目视**核对，其余 10 张只核文件形态与 id 引用完整性；6 张表与 PDF 文本层逐格比对过，但未逐格复算表内派生值（如 Table V 的"弥合差距比例"）；"正文零增写"无机器闸门，靠段落 1:1、数字/引用/行内数学三重差集与 26 段低句数比人工回看守住。
+
+### 166. Nemotron-Cascade：以级联强化学习扩展通用推理模型
+
+- **原标题**：Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
+- **作者**：Boxin Wang、Chankyu Lee、Nayeon Lee、Sheng-Chieh Lin、Wenliang Dai、Yang Chen、Yangyi Chen、Zhuolin Yang、Zihan Liu、Mohammad Shoeybi、Bryan Catanzaro、Wei Ping（NVIDIA Nemo 团队）
+- **日期**：2025-12-15（v1）；2026-03-27（v2，本译文所据版本）
+- **类型**：技术报告（后训练 / 强化学习配方 / 统一推理模型）
+- **来源**：arXiv:2512.13607v2（cs.CL，60 页）
+- **译文**：[works/nemotron-cascade-translation.md](../works/nemotron-cascade-translation.md)
+- **原文**：https://arxiv.org/abs/2512.13607
+- **核心创新**：
+  - **Cascade RL（按领域串行 RL）**：不把不同领域的异构提示混进一个阶段，而是 SFT → RLHF → IF-RL → 数学 RL → 代码 RL → SWE RL 逐域推进；每阶段只面对同质数据，课程（如回复长度扩展）与超参可逐域单独设计，上一阶段 checkpoint 即下一阶段热启动。所有 RLVR 阶段共用一个配方（GRPO + token 级损失、无 KL 正则、超长过滤、代码切换惩罚），差异只在数据与采样温度。
+  - **顺序有理由**：数学 RL 前置以热启动代码 RL（稳定训练并增强通用推理）；IF-RL 紧跟 RLHF，因为它会拉低数学/代码分数，须由后续阶段修复；SWE RL 最专门，放最后。
+  - **RLHF 前置会提升推理**：Half-Half（每 batch 两模式均分）在统一模型上同时拿到最高 ArenaHard（风格控制下亦然）与更好的数学/代码分数；只在 thinking 模式做 RLHF 反而更差——对齐与推理在 RL 阶段不是两笔独立预算。
+  - **SWE RL 的无执行奖励**：奖励 = 生成补丁与金标准补丁的词法相似度（Unidiff）+ Kimi-Dev-72B 判定的语义相似度（"YES" token 概率），绕开"能同时跑多少 Docker 实例决定数据集规模"的瓶颈；奖励塑形（低于 0.5 置 0）压噪声，代码修复训练集 9.8K 样本。
+  - **结果**：14B-Thinking 在 LiveCodeBench v5/v6 上 78.0 / 74.8，超过其 SFT 教师 DeepSeek-R1-0528（74.8 / 73.3）；SWE-bench Verified 43.1 pass@1（DeepSWE-32B 42.2）；IOI 2025 总分 343.37（银牌水平，≤1000 次生成、每题 ≤50 次官方提交），第 2 题 _Triples_ 90.37 分超过 OpenAI 内部 IOI 金牌模型的 75.29。8B 统一模型在 SWE-bench Verified 上 37.2，与 8B-Thinking 的 38.5 接近——SFT 阶段 26.1 对 30.2 的差距被级联 RL 大幅弥合。
+- **技术价值**：A 级（不是新算法，而是把"多阶段 RL 怎么排"讲清并给出完整超参数与消融；三条可迁移结论：顺序即课程、RLHF 兼任推理增益、无执行奖励可扩展 RL 数据）
+- **为何收录**：仓库后训练/RL 支线缺的正是"配方层"——已收录条目多为单点技术（蒸馏、LoRA 变体、评测方法、单个模型报告），本篇给的是流水线级的顺序论据与对照数字，且公开训练与数据配方。与既有蒸馏类、模型报告类条目互补而不重复。
+- **反向理由（一并记录）**：(1) **维护面在仓库里属最重一档**（60 页、22 张表、16 个图形资产）；(2) **第三方不可独立复现**：数字依赖自家 checkpoint 与自家评测流水线，baseline 数字多为官方报告值，凡缺失由作者按自选配置补测；(3) **带产品叙事**：Nemotron 系列命名贯穿全文，读者需自行剥离；(4) **部分奖励被模型化**：无执行奖励的等价性未验证，作者自己在 §7.2 末尾把奖励模型训练留作未来工作——收录它等于接受"可用工程折中"这一层的证据强度。
+- **抓取与档案说明**：arXiv LaTeXML HTML（v2，1,726,315 B）+ 60 页 PDF（1,491,288 B）双源。**弃用 Defuddle 导出稿**：本页 22 张表有三种载体（真表格元素、span.ltx_tabular、Table 1 的 SVG 彩片单元格），14 个内联 SVG 的标签靠 use 字形路径承载，通用转换器会剥掉 SVG 样式并把合并单元格塌陷成"每行列数相等、内容整体错位一列"；改由 tools/build_source.js（jsdom）从 HTML 确定性重建（translate/20261211-arxiv-2512-13607/00-fetch-log.md 有逐类对账）。16 个图形资产（15 SVG + 1 PNG）全部自包含（text=0、external object=0、无悬空 id），已本地嵌入 works/imgs/arxiv-2512-13607/。
+- **未核对项（诚实记录）**：12 张编号图中只有 3 张**栅格化目视**，其余按同一 LaTeXML 生成路径推定、未逐张目视；22 张表做过非空单元格计数（3083 ≡ 3083）与数字 token 对 PDF 文本层 0 缺失核对，但未逐格复算派生值（如各阶段增量的平均值）；7 处提示词模板按原文保留英文未译；"正文零增写"以装配器断言（数学段与引用集合逐字符一致）+ 逐单元数字多重集守住，未做全文逐句人工回看。
+
+### 167. KVCC：将 KV 缓存优化编译进生产推理引擎
+
+- **原标题**：KVCC: Compiling KV Cache Optimizations into Production Inference Engines
+- **作者**：Yuyang Huang、Yuhan Liu、Rui Zhang、Junchen Jiang（University of Chicago；UC Santa Cruz；Tensormesh Inc.）
+- **日期**：2026-12-10
+- **类型**：学术论文（ML 系统 / LLM 推理引擎 / 编译器与 DSL）
+- **来源**：arXiv:2612.16243v1 [cs.LG]（交叉 cs.DC / cs.PL；29 页；正文 8 节 + 附录 A–E；9 图 12 表 15 段 Python 程序 59 条文献）
+- **译文**：[works/arxiv-2612-16243-translation.md](../works/arxiv-2612-16243-translation.md)
+- **原文**：https://arxiv.org/abs/2612.16243 · [HTML](https://arxiv.org/html/2612.16243v1)
+- **核心内容**：
+  - **问题诊断**：KV 缓存优化（量化、token 驱逐、非前缀复用、稀疏注意力）在原型中收益大，却很少进入 vLLM/SGLang 等生产服务引擎。原因有二：研究者需按引擎内部语义重写方法，学习曲线陡峭；每项优化把额外逻辑注入多个核心模块、破坏固定不变量，带来维护开销与性能回退。PR 实证：2024-11 至 2026-05 两个引擎共 42,454 个 PR，仅 50 个（0.12%）尝试新增 KV 缓存优化，仅 8 个（16%）合并且全部是量化；50 个中 30 个（60%）改动至少三个核心模块，代码行数中位 1,018 行。
+  - **两个洞察**：① 所有 KV 缓存优化都是数据并行程序，可由少量**计算操作**组合而成——映射（map）、归约（reduction）、索引（indexing）；② 它们读写的**引擎状态**只有 4 类（KV 缓存内容、每请求的清单 manifest、Q 向量、历史请求的 KV 缓存），对应的 7 个**状态操作**（load/store/read_manifest/commit_manifest/record/read/match）各自只涉及单个模块，可通过引擎已有的扩展接口以插件实现而不改源码。
+  - **KVCC 三件套**：Python 嵌入式 DSL（KVView 虚拟连续视图 + 数据类 QWindow/Evidence/Selection + map/reduce/scatter_reduce/gather/cat/topk 等前端操作）、编译器（从数据类推断状态操作、按数据依赖把每个操作放到请求生命周期的最早阶段、为每阶段生成 IR）、运行时（在未修改的 vLLM/SGLang 中经扩展接口执行 IR 并在模块间传递数据）；另含内存规划与回收、执行优化（算子融合、代数重写等）。
+  - **评测**：14 种方法（SnapKV、TOVA、Scissorhands、PyramidKV、TriAttention、Random Attention、Expected Attention、R-KV、QuaRot、TurboQuant、SAW-INT4、KIVI、CacheBlend、Quest）。与手写集成相比吞吐持平或更高、代码量少 22–631×；6 种此前无手写集成的方法输出吞吐最高提升 3.3×（LongBench 上最多 3.3×，MATH-500 上最多 1.7×）；执行消融中平均 ITL 最高降 4.69×；内存规划把每请求额外内存降 2.8–91×；MoE 模型 MiniMax-M2.7 与混合模型 Qwen3.5-9B 上同样提升。
+- **技术价值**：A 级（系统/编译器层面的元抽象：把「每种方法手改引擎」变成「每个基本操作在引擎里实现一次、方法写成可移植程序」；方法论意义大于单个方法收益）
+- **为何收录**：仓库收录范围明确包含「推理优化：KV-cache 优化」与「基础设施」，但既有条目多为具体 KV 压缩/驱逐方法（KIVI、SnapKV、CacheBlend、R-KV、TriAttention、QuaRot 等），缺少工程落地与跨引擎可移植的**元系统**视角。本文不提出新的压缩算法，而是把 KV 缓存优化从「重写引擎源码」降维为「编写一段可被编译的类 PyTorch 程序」，并以 14 种方法、两个引擎、5 个 vLLM 版本（KVCC 改动 ≤10 行）给出实证；与既有方法是上下位而非重复。
+- **反向理由（一并记录）**：(1) **非算法/模型突破**——ML systems 与编译工作，不应读成新模型能力进展；(2) **自报评测与范围限制**——仅覆盖 vLLM/SGLang、H200 与 Qwen3-8B / MiniMax-M2.7 / Qwen3.5-9B / Mistral-7B，14 种方法实现为作者原型（文中说明在编程智能体协助下完成），无第三方独立复现，基线按各自引擎版本归一化存在版本混杂风险；(3) **强依赖引擎扩展接口**——结论建立在插件/钩子注册表稳定性上，若上游重构插件机制维护成本可能上升（表 3 仅覆盖 vLLM 0.30–0.34）；(4) **PR 研究外部效度**——关键词检索与标题分类可能漏检/误标，原文声明关联不等于因果；(5) **预印本**——2026-12-10 v1 未经同行评审，依赖的同年新模型/引擎版本后续可能变化。
+- **抓取与档案说明**：arXiv LaTeXML HTML（922,932 B）+ 29 页 PDF 双源。Defuddle 仅抓 abs 页（3.5 KB）；复用 `tools/build_source.js` 从 HTML 确定性重建正文（9 图、12 表、59 条文献、1 条正文脚注），并用清单提取器从 base64 `data:` URI 解出附录 C/E 共 15 个 Python 代码清单（脚本原不识别）后插回。修复两类实质问题：① 图片目录沿用上一批 slug 的路径错误；② `build_source.js` 把引用锚点 `#bib.bibN` 的 key 当文献序号，本页 59 条中仅 2 条 key 与显示序号巧合相同（`SnapKV` 被错标 `[^1]`），建立 `key → 显示序号` 映射后全部重写，59 条定义与 59 条引用闭合。过程稿见 `translate/20261215-arxiv-2612-16243/`。
+- **未核对项（诚实记录）**：正文、图表注与参考文献为分块并行全译后装配，结构与原文逐类对账（标题 16/19、9 图、12 表、15 代码块逐字一致、31 链接、178 个公式定界符、59 引用），但未逐句人工复核「零增写」；表内数字按原文照录未独立复算；15 段 Python 程序与注释保留英文原样；正文中「fork 服务引擎」等个别术语已统一处理未逐处回看。
+
+### 168. 编码智能体能否加速社会科学？
+
+- **原标题**：Can coding agents accelerate social science?
+- **作者**：Thomas Lyttelton（肯塔基大学）、Maxim Massenkoff（Anthropic）、Nathan Wilmers（MIT Sloan & Anthropic）
+- **日期**：2026-12-07
+- **类型**：官方研究博客（随机对照试验 / AI 与科研生产力；配套 Anthropic Institute Working Paper No. 2026-03）
+- **来源**：Anthropic Research（约 4,613 词；7 节 + 8 图 + 2 脚注 + 6 条参考文献；配套工作论文 69 页）
+- **译文**：[works/anthropic-social-science-rct-translation.md](../works/anthropic-social-science-rct-translation.md)
+- **原文**：https://www.anthropic.com/research/social-science-rct · [工作论文 PDF](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf)
+- **核心内容**：
+  - **研究设计**：2026-03 启动预注册 RCT；1,208 名美加定量社会科学家符合条件，248 名已是编码智能体常规使用者作为非随机早期采用者，其余 960 人随机分为处理组 400 人（2 个月免费 Claude Max / Claude Code）与对照组 560 人；基线、3 个月、6 个月三轮调查（6 个月回收率 82% / 79% / 70%）。
+  - **采用扩散**：未处理人群常规使用率从 2026-03 的 20% 升至 2026-10 的 40%（经济学 39%→72%）；学科、职业阶段、院校层次与姓名性别差距持续存在；处理组六个月使用率 46% vs 对照 27%，免费期后 31% 自费购买 Claude Max（对照 14%）。
+  - **使用环节**：处理组 AI 使用只在数据清洗（34% vs 25%）、分析与编码（42% vs 35%）、稳健性检验（39% vs 28%）、修订（约 35% vs 24%）显著增加，未扩展到选题构思、研究设计、文献综述等早期环节；早期采用者在全部 10 个环节的使用约为对照组两倍。
+  - **主要结果（零结果）**：处理组启动实证项目多 14%，但投稿/公开论文仅多 4%（95% CI 跨零）；LLM 评分器（Claude Opus 5.5）给出的论文质量 +0.02 SD、论文投入 +0.05 SD（区间均跨零）。早期采用者多启动 24% 项目、多发表 27% 论文、质量 +0.28 SD、投入 +0.24 SD，但属非随机对比、存在正向选择。
+  - **瓶颈解释**：数据获取（约 60% 受访者视为主要/中度约束）与写作是最常见瓶颈，处理组的 AI 使用集中在编码等后期环节，未指向这些瓶颈；早期采用者将 AI 用于更广泛的工作流重塑（含非编码任务）。
+  - **观点调查（探索性）**：研究者普遍预期到 2030 年 AI 可在数据分析（89%）、数据收集（73%）、写作（70%）上媲美最优秀人类，但仅 36% 预期完整研究周期、29% 预期突破性发现；处理组与对照组观点差异很小，处理组反而略不预期裁减终身教授（40% vs 48%）。
+- **技术价值**：中（非模型/算法突破；价值在稀缺的预注册 RCT 因果证据，以及对编码智能体生产力边界「非编码瓶颈」的解释）
+- **为何收录**：仓库聚焦大模型技术进展与能力边界，本文是首个评估持续编码智能体访问对科研产出影响的随机对照试验，为「智能体式 AI 真实生产力边界」提供因果证据，填补仓库该盲区；与 `claude-shaped-science`（定性随笔）互补而非重复，并链接基线调查与 69 页完整工作论文。按仓库既有「模型能力研究 / AI 与社会经济影响」边界材料口径收录。
+- **反向理由（一并记录）**：(1) **非技术突破**——不含模型/算法/系统创新，可能被误读为技术进展；(2) **利益关联**——研究由 Anthropic 资助/提供账户与 token，作者之一为 Anthropic 雇员，评分器为 Claude Opus 5.5 自评（工作论文以双盲/训练截断前后对照部分缓解，博客未展开）；(3) **外部效度有限**——仅美加定量社会科学家、邮件招募回应率约 2.7%、6 个月窗口、自报产出、处理仅两个月订阅，对照组存在约 27% 溢入采用，零结果不能推出「编码智能体无用」；(4) **时效性**——20%→40% 扩散数字半年内可能过时；(5) **内容相邻**——与 `works/claude-shaped-science-translation.md` 主题相近，需以「因果 RCT vs 定性随笔」区分。
+- **抓取与档案说明**：主工具 `baoyu-url-to-markdown`（generic → Defuddle）全文抓取成功、未用 fallback；8 张正文图（webp→png，宽 1600px）+ 封面归档于 `works/imgs/anthropic-social-science-rct/`；另存原始 `source.html` 与链接的 69 页工作论文 PDF（文本层转 `source-full.md` 用于数字核对）。翻译为 refined 全文逐译；脚本核对数字、13 处外链、8 图、2 脚注、7 个 H2 无缺失；评审修正 2 处措辞（「两位」→「两倍」、「脉搏调查」→「脉冲式快速调查」）。
+- **未核对项（诚实记录）**：未逐句人工复核「零增写」；论文原始数据与公开工作论文中的表格未独立复算；参考文献保留英文书目格式；图内英文标签保留原图未替换。
+
+## 🔍 观察项 / 候选材料（不计入 168 篇）
+
+| 候选                                             | 类型         | 去向   | 角度 / 为何只做观察项                                                                                                                                                                                                                                    | 原文                                                                                                                                                                                              |
+| ------------------------------------------------ | ------------ | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| LLaDA 2.2：全球首个 Agentic 扩散模型             | 科技报道     | 观察项 | 蚂蚁 inclusionAI 团队。扩散模型在 LLM Agent 任务的突破：Levenshtein 编辑范式 + L-EBPO 强化学习 + BlockRouting（128K上下文）。Agent 任务性能接近自回归（差距 <2分），效率提升 1.64×。科技报道非学术论文，但技术信息完整。                                 | [量子位](https://www.qbitai.com/2026/07/461650.html) · [技术报告](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf) · [GitHub](https://github.com/inclusionAI/LLaDA2.X) |
+| DualDecoder：通过预测性预取加速长上下文 LLM 推理 | 学术论文摘要 | 观察项 | Zuning Liang 等。稀疏 KV 缓存优化：双 token 解码流水线预测关键 KV 条目，实现预取与计算重叠，消除辅助状态的 GPU 内存开销。2.62× 吞吐量提升。仅摘要页翻译，完整论文待补充。                                                                                | [arXiv](https://arxiv.org/abs/2607.26475) · [译文](../translate/20260731-arxiv-2607-26475/translations/dualdecoder/translation.md)                                                                |
+| OpenAI GPT-5.6 自我进化技术                      | 科技报道     | 观察项 | 智东西（2026-07-30）。AI 自主优化 GPU kernel（成本降低 20%）+ speculative decoding（效率提升 >15%）+ Agent 框架优化（lazy loading / prompt caching / append-only）+ ARC-AGI-3 性能 4.9× 提升（7.8%→38.3%）。科技报道非官方技术博客，但包含完整性能数据。 | [36kr](https://eu.36kr.com/en/p/3917509136346498) · [译文](../translate/2026-08-01-batch/works-ready/openai-gpt56-self-evolution-translation.md)                                                  |
