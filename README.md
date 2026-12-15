@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（166 篇）
+### 翻译作品（167 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 教 AI 构建科学模型 | 官方研究博客（AI for Science 方法论随笔；边界材料） | 2026-11-06 | [works/anthropic-teaching-ai-build-scientific-models-translation.md](works/anthropic-teaching-ai-build-scientific-models-translation.md) |
 | 编码智能体能否加速社会科学？ | 官方研究博客（预注册 RCT / AI 与科研生产力；边界材料） | 2026-12-07 | [works/anthropic-social-science-rct-translation.md](works/anthropic-social-science-rct-translation.md) |
 | KVCC：将 KV 缓存优化编译进生产推理引擎 | 学术论文（ML 系统 / LLM 推理引擎 / 编译器与 DSL；KV 缓存优化插件化） | 2026-12-10 | [works/arxiv-2612-16243-translation.md](works/arxiv-2612-16243-translation.md) |
 | Nemotron-Cascade：以级联强化学习扩展通用推理模型 | 技术报告（后训练 / 级联 RL 配方 / 统一推理模型 / 竞技编程与软件工程） | 2025-12-15 | [works/nemotron-cascade-translation.md](works/nemotron-cascade-translation.md) |
