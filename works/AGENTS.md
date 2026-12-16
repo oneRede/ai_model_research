@@ -36,6 +36,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
 | arxiv-2612-19921-translation.md | Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models | arXiv:2612.19921 | 稀疏自编码器 / 机制可解释性 / 时序基础模型 / JEPA 潜空间预测目标 / 特征吸收与稀疏探测 |
+| arxiv-2606-31819-translation.md | Creating Intelligence: A Computational Foundation for AGI | arXiv:2606.31819 | 超维计算 / 稀疏分布式表示 / 集合论 / 拓扑联想记忆 / kWTA 子集匹配 / 存内硬件（单作者理论预印本，非 LLM 突破） |
 | ibm-rad-tfm-translation.md | Building Robust and Domain-Adapted Tabular Foundation Models | Hugging Face 博客 · IBM Research（配套 NeurIPS 2026 论文 arXiv:2611.10230v1） | 表格基础模型 / 合成数据预训练 / 分布鲁棒优化 / 领域自适应 / 最优性差距 / 上下文学习 / 数值依赖型缺失 |
 | anthropic-teaching-ai-build-scientific-models-translation.md | Teaching AI to build scientific models | Anthropic Research（AI for Science 客座文章） | AI for Science 方法论 / 科学建模三步 / 基于模拟的推断 / 模型分布与解释 / 模型能力边界（方法论随笔，非技术突破） |
 | anthropic-social-science-rct-translation.md | Can coding agents accelerate social science? | Anthropic Research（RCT；配套 Anthropic Institute WP 2026-03） | 编码智能体 / 预注册 RCT / 科研生产力 / 非编码瓶颈 / 模型能力边界（与 claude-shaped-science 互补） |

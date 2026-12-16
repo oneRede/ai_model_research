@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（169 篇）
+### 翻译作品（170 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 创造智能：AGI 的计算基础 | 理论预印本（超维计算 / 集合论 / 拓扑联想记忆；非 LLM 突破） | 2026-12-13 | [works/arxiv-2606-31819-translation.md](works/arxiv-2606-31819-translation.md) |
 | 预测式稀疏自编码器：面向时序基础模型机制可解释性的 JEPA 目标 | 学术论文（机制可解释性 / 时序基础模型 / SAE 与 JEPA 目标） | 2026-12-12 | [works/arxiv-2612-19921-translation.md](works/arxiv-2612-19921-translation.md) |
 | 构建稳健且领域自适应的表格基础模型 | 企业研究博客（NeurIPS 2026 论文解读 / 表格基础模型） | 2026-12-15 | [works/ibm-rad-tfm-translation.md](works/ibm-rad-tfm-translation.md) |
 | 教 AI 构建科学模型 | 官方研究博客（AI for Science 方法论随笔；边界材料） | 2026-11-06 | [works/anthropic-teaching-ai-build-scientific-models-translation.md](works/anthropic-teaching-ai-build-scientific-models-translation.md) |
