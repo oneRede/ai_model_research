@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-17137-translation.md | Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU | arXiv:2612.17137 | 高带宽闪存 HBF / HBM-HBF 异构内存 / MoE 推理 / 专家迁移引擎 / copy list / 干扰感知内存调度（模拟研究） |
 | arxiv-2612-14096-translation.md | WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation | arXiv:2612.14096 | 晶圆级空间架构 / Cerebras WSE-2 / 并行 RTL 仿真 / FPGA 布局布线复用 VPR / 硬件验证（模拟研究） |
 | arxiv-2611-40538-translation.md | Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory | arXiv:2611.40538 | 2.5D chiplet / 2T GainCell 短保留存储器 / SRAM 缓存层次替代 / 热-能耗联合设计空间探索 / LLM 推理加速（模拟研究） |
 | arxiv-2612-19921-translation.md | Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models | arXiv:2612.19921 | 稀疏自编码器 / 机制可解释性 / 时序基础模型 / JEPA 潜空间预测目标 / 特征吸收与稀疏探测 |
