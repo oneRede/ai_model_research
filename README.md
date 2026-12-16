@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（168 篇）
+### 翻译作品（169 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 预测式稀疏自编码器：面向时序基础模型机制可解释性的 JEPA 目标 | 学术论文（机制可解释性 / 时序基础模型 / SAE 与 JEPA 目标） | 2026-12-12 | [works/arxiv-2612-19921-translation.md](works/arxiv-2612-19921-translation.md) |
 | 构建稳健且领域自适应的表格基础模型 | 企业研究博客（NeurIPS 2026 论文解读 / 表格基础模型） | 2026-12-15 | [works/ibm-rad-tfm-translation.md](works/ibm-rad-tfm-translation.md) |
 | 教 AI 构建科学模型 | 官方研究博客（AI for Science 方法论随笔；边界材料） | 2026-11-06 | [works/anthropic-teaching-ai-build-scientific-models-translation.md](works/anthropic-teaching-ai-build-scientific-models-translation.md) |
 | 编码智能体能否加速社会科学？ | 官方研究博客（预注册 RCT / AI 与科研生产力；边界材料） | 2026-12-07 | [works/anthropic-social-science-rct-translation.md](works/anthropic-social-science-rct-translation.md) |
