@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（171 篇）
+### 翻译作品（172 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| WaferSim：利用晶圆级空间架构实现大规模并行 RTL 仿真 | 学术论文（晶圆级空间架构 / Cerebras WSE-2 / 并行 RTL 仿真 / 复用 VPR；硬件 EDA） | 2026-12-08 | [works/arxiv-2612-14096-translation.md](works/arxiv-2612-14096-translation.md) |
 | Let2Gain：基于 2T 增益单元存储器的 2.5D Chiplet 架构高效 LLM 推理 | 学术论文（2.5D chiplet / 2T GainCell 缓存层次 / LLM 推理加速；模拟研究） | 2026-11-30 | [works/arxiv-2611-40538-translation.md](works/arxiv-2611-40538-translation.md) |
 | 创造智能：AGI 的计算基础 | 理论预印本（超维计算 / 集合论 / 拓扑联想记忆；非 LLM 突破） | 2026-12-13 | [works/arxiv-2606-31819-translation.md](works/arxiv-2606-31819-translation.md) |
 | 预测式稀疏自编码器：面向时序基础模型机制可解释性的 JEPA 目标 | 学术论文（机制可解释性 / 时序基础模型 / SAE 与 JEPA 目标） | 2026-12-12 | [works/arxiv-2612-19921-translation.md](works/arxiv-2612-19921-translation.md) |
