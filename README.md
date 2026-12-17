@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（173 篇）
+### 翻译作品（174 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| PolyPUM：基于动态数制选择的高性能 DRAM 内计算 | 学术论文（存内计算 / Processing-Using-DRAM / 动态数制选择 / 编译期 ILP 全局优化 / 硬件转换单元；模拟研究） | 2026-12-08 | [works/arxiv-2612-12989-translation.md](works/arxiv-2612-12989-translation.md) |
 | 面向单 GPU 容量密集型 LLM 推理的高带宽闪存延迟容忍集成 | 学术论文（高带宽闪存 / HBF-HBM 异构内存 / MoE 推理 / 专家迁移引擎 / 干扰感知调度；模拟研究） | 2026-12-10 | [works/arxiv-2612-17137-translation.md](works/arxiv-2612-17137-translation.md) |
 | WaferSim：利用晶圆级空间架构实现大规模并行 RTL 仿真 | 学术论文（晶圆级空间架构 / Cerebras WSE-2 / 并行 RTL 仿真 / 复用 VPR；硬件 EDA） | 2026-12-08 | [works/arxiv-2612-14096-translation.md](works/arxiv-2612-14096-translation.md) |
 | Let2Gain：基于 2T 增益单元存储器的 2.5D Chiplet 架构高效 LLM 推理 | 学术论文（2.5D chiplet / 2T GainCell 缓存层次 / LLM 推理加速；模拟研究） | 2026-11-30 | [works/arxiv-2611-40538-translation.md](works/arxiv-2611-40538-translation.md) |
