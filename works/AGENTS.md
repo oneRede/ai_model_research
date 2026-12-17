@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| nature-low-k-boron-nitride-translation.md | Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon | Nature Communications（DOI: 10.1038/s41467-026-80097-4） | 半导体材料 / BEOL 先进互连 low-κ 介电薄膜 / 非晶氮化硼 / 室温等离子体增强生长 / 环硼氮烷 / MIM 电容器（实验研究） |
 | arxiv-2612-12989-translation.md | PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection | arXiv:2612.12989 | 存内计算 PUD / 动态数制选择 / 整数线性规划 ILP / 规则表 / 硬件转换单元 / 体系结构（模拟研究） |
 | arxiv-2612-17137-translation.md | Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU | arXiv:2612.17137 | 高带宽闪存 HBF / HBM-HBF 异构内存 / MoE 推理 / 专家迁移引擎 / copy list / 干扰感知内存调度（模拟研究） |
 | arxiv-2612-14096-translation.md | WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation | arXiv:2612.14096 | 晶圆级空间架构 / Cerebras WSE-2 / 并行 RTL 仿真 / FPGA 布局布线复用 VPR / 硬件验证（模拟研究） |
