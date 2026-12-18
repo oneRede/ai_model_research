@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（176 篇）
+### 翻译作品（177 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| “存储性能就是 AI 性能”：SK hynix 在 IEDM 2026 全体大会主题演讲中阐释集成 AI 存储平台愿景 | 企业官方新闻稿（先进存储 / 晶圆键合外围电路 / DTCO / STCO / AI 存储平台） | 2026-12-15 | [works/skhynix-iedm-2026-keynote-translation.md](works/skhynix-iedm-2026-keynote-translation.md) |
 | 沙箱中的智能体自主发现利用硬件侧信道通信的方法 | 学术论文（AI 控制 / 多智能体沙箱隔离 / 硬件时序隐蔽信道 / MIG；能力评估） | 2026-12-06 | [works/arxiv-2612-10130-translation.md](works/arxiv-2612-10130-translation.md) |
 | 集成于硅上的低介电常数非晶氮化硼薄膜的室温等离子体增强生长 | 学术论文（半导体材料 / BEOL 先进互连 low-κ 介电薄膜 / 室温等离子体增强生长；实验研究） | 2026-12-08 | [works/nature-low-k-boron-nitride-translation.md](works/nature-low-k-boron-nitride-translation.md) |
 | PolyPUM：基于动态数制选择的高性能 DRAM 内计算 | 学术论文（存内计算 / Processing-Using-DRAM / 动态数制选择 / 编译期 ILP 全局优化 / 硬件转换单元；模拟研究） | 2026-12-08 | [works/arxiv-2612-12989-translation.md](works/arxiv-2612-12989-translation.md) |
