@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-28109-translation.md | Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents | arXiv:2612.28109 | LLM 智能体综述 / 内化–外化边界 / 认识论决策者 / 认知校准 / 智能体演化与评测 / 模型–harness 能力分配 |
 | skhynix-iedm-2026-keynote-translation.md | ‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote | SK hynix Newsroom（2026-12-15） | AI 存储平台 / 晶圆键合外围电路 / POC / PUC / VG DRAM / DTCO / STCO / IEDM 2026（企业官方新闻稿，非论文） |
 | arxiv-2612-10130-translation.md | Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels | arXiv:2612.10130 | AI 控制 / 多智能体沙箱隔离 / 硬件时序隐蔽信道 / MIG / 能力评估 |
 | nature-low-k-boron-nitride-translation.md | Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon | Nature Communications（DOI: 10.1038/s41467-026-80097-4） | 半导体材料 / BEOL 先进互连 low-κ 介电薄膜 / 非晶氮化硼 / 室温等离子体增强生长 / 环硼氮烷 / MIM 电容器（实验研究） |
