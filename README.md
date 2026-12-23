@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（178 篇）
+### 翻译作品（179 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 递归自我改进与 AI 进展的速度 | 工作论文（AI 经济学 / 递归自我改进理论建模 / AECI 能力测度 / 算力弹性与弱链接 / 放慢前沿政策模拟） | 2026-12-10 | [works/anthropic-rsi-pace-translation.md](works/anthropic-rsi-pace-translation.md) |
 | 智能体理论：面向 LLM 智能体的内化与外化科学 | 学术综述 / 立场论文（内化–外化轴 / 认知校准 / 智能体评测） | 2026-09-03 | [works/arxiv-2612-28109-translation.md](works/arxiv-2612-28109-translation.md) |
 | “存储性能就是 AI 性能”：SK hynix 在 IEDM 2026 全体大会主题演讲中阐释集成 AI 存储平台愿景 | 企业官方新闻稿（先进存储 / 晶圆键合外围电路 / DTCO / STCO / AI 存储平台） | 2026-12-15 | [works/skhynix-iedm-2026-keynote-translation.md](works/skhynix-iedm-2026-keynote-translation.md) |
 | 沙箱中的智能体自主发现利用硬件侧信道通信的方法 | 学术论文（AI 控制 / 多智能体沙箱隔离 / 硬件时序隐蔽信道 / MIG；能力评估） | 2026-12-06 | [works/arxiv-2612-10130-translation.md](works/arxiv-2612-10130-translation.md) |
