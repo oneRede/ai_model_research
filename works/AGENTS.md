@@ -36,6 +36,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
 | anthropic-rsi-pace-translation.md | Recursive Self-Improvement and the Pace of AI Progress | The Anthropic Institute Working Paper 2026-04（2026-12-10） | 递归自我改进 RSI / 智能爆炸与半内生增长 / AECI 能力测度 / 算力弹性 / 弱链接 / 放慢前沿政策模拟（经济学工作论文） |
+| arxiv-2612-19555-translation.md | A Multi-Agent Prover–Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing | arXiv:2612.19555 | 多智能体系统 / 证明者–验证者 / 确定性统计验证 / 根因分析 / 半导体制造 / 合成基准（外部统计验证器 + 三态驳回） |
 | arxiv-2612-28109-translation.md | Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents | arXiv:2612.28109 | LLM 智能体综述 / 内化–外化边界 / 认识论决策者 / 认知校准 / 智能体演化与评测 / 模型–harness 能力分配 |
 | skhynix-iedm-2026-keynote-translation.md | ‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote | SK hynix Newsroom（2026-12-15） | AI 存储平台 / 晶圆键合外围电路 / POC / PUC / VG DRAM / DTCO / STCO / IEDM 2026（企业官方新闻稿，非论文） |
 | arxiv-2612-10130-translation.md | Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels | arXiv:2612.10130 | AI 控制 / 多智能体沙箱隔离 / 硬件时序隐蔽信道 / MIG / 能力评估 |
