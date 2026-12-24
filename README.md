@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（180 篇）
+### 翻译作品（181 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 流水线化循环格：循环语言模型的精确块级推测解码 | 学术论文（循环语言模型 / 块级推测解码 / 流水线调度 / 负载感知解码） | 2026-12-20 | [works/arxiv-2612-33353-translation.md](works/arxiv-2612-33353-translation.md) |
 | 半导体制造根因分析的多智能体证明者–验证者框架 | 学术论文（多智能体系统 / 证明者–验证者 / 确定性统计验证 / 根因分析 / 合成基准） | 2026-12-12 | [works/arxiv-2612-19555-translation.md](works/arxiv-2612-19555-translation.md) |
 | 递归自我改进与 AI 进展的速度 | 工作论文（AI 经济学 / 递归自我改进理论建模 / AECI 能力测度 / 算力弹性与弱链接 / 放慢前沿政策模拟） | 2026-12-10 | [works/anthropic-rsi-pace-translation.md](works/anthropic-rsi-pace-translation.md) |
 | 智能体理论：面向 LLM 智能体的内化与外化科学 | 学术综述 / 立场论文（内化–外化轴 / 认知校准 / 智能体评测） | 2026-09-03 | [works/arxiv-2612-28109-translation.md](works/arxiv-2612-28109-translation.md) |

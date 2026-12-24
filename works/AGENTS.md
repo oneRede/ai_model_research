@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-33353-translation.md | Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models | arXiv:2612.33353 | 循环语言模型 / 块级推测解码 / 流水线调度 / 置信门控与备用块 / 负载感知控制器 / KV 缓存 / 推理加速 |
 | anthropic-rsi-pace-translation.md | Recursive Self-Improvement and the Pace of AI Progress | The Anthropic Institute Working Paper 2026-04（2026-12-10） | 递归自我改进 RSI / 智能爆炸与半内生增长 / AECI 能力测度 / 算力弹性 / 弱链接 / 放慢前沿政策模拟（经济学工作论文） |
 | arxiv-2612-19555-translation.md | A Multi-Agent Prover–Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing | arXiv:2612.19555 | 多智能体系统 / 证明者–验证者 / 确定性统计验证 / 根因分析 / 半导体制造 / 合成基准（外部统计验证器 + 三态驳回） |
 | arxiv-2612-28109-translation.md | Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents | arXiv:2612.28109 | LLM 智能体综述 / 内化–外化边界 / 认识论决策者 / 认知校准 / 智能体演化与评测 / 模型–harness 能力分配 |
