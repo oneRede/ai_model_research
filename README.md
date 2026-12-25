@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（183 篇）
+### 翻译作品（184 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 面向 MLIR 编译器优化的多智能体强化学习 | 学术论文（MLIR 编译器自动调优 / 协作多智能体强化学习 / 图神经网络代价模型 / 瓦片配置预测） | 2026-12-19 | [works/arxiv-2612-32670-translation.md](works/arxiv-2612-32670-translation.md) |
 | 以大语言模型生命周期为中心的数据视角 | 学术综述（数据中心化 LLM 全生命周期 / 数据基底-创建选择-摄入策略 / 合成数据 / 智能体环境） | 2026-12-21 | [works/arxiv-2612-34128-translation.md](works/arxiv-2612-34128-translation.md) |
 | 一种面向大语言模型推理的可扩展光计算架构 | 学术论文（光计算 / 多芯片 WDM / LLM 推理加速 / 读出校准与系统建模；仿真） | 2026-12-20 | [works/arxiv-2612-33469-translation.md](works/arxiv-2612-33469-translation.md) |
 | 流水线化循环格：循环语言模型的精确块级推测解码 | 学术论文（循环语言模型 / 块级推测解码 / 流水线调度 / 负载感知解码） | 2026-12-20 | [works/arxiv-2612-33353-translation.md](works/arxiv-2612-33353-translation.md) |

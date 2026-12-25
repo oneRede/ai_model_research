@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-32670-translation.md | Multi-Agent Reinforcement Learning for MLIR Compiler Optimization | arXiv:2612.32670 | MLIR 编译器自动调优 / 协作多智能体强化学习 / CTDE 共享评论家 / 图神经网络代价模型 / IREE 瓦片配置预测 |
 | arxiv-2612-34128-translation.md | A Data-Centric Perspective on the Lifecycle of Large Language Models | arXiv:2612.34128 | 数据中心化 LLM 全生命周期综述 / 数据基底 / 数据创建与选择 / 数据摄入策略 / 合成数据 / 智能体环境（ACM TIST 接收） |
 | arxiv-2612-33469-translation.md | A Scalable Optical Computing Architecture for Large Language Model Inference | arXiv:2612.33469 | 光计算 / 多芯片波分复用 WDM / 共享激活调制 / 带符号矩阵–向量乘 / 逐投影读出校准 / LLM 推理时序与噪声建模（仿真） |
 | arxiv-2612-33353-translation.md | Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models | arXiv:2612.33353 | 循环语言模型 / 块级推测解码 / 流水线调度 / 置信门控与备用块 / 负载感知控制器 / KV 缓存 / 推理加速 |
