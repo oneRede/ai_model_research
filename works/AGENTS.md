@@ -35,6 +35,7 @@ pipelineSource:    # 对应 translate/<batch>/works-ready/<file>；存量手工�
 
 | 文件 | 原文 | 来源 | 领域 |
 |------|------|------|------|
+| arxiv-2612-31869-translation.md | Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory | arXiv:2612.31869 | bank 级存内计算 PIM / 分组查询注意力 GQA / 混合专家 MoE / 数据映射与 tiling 编译 / K/V 头并行阈值 / LLM 推理加速（命令级仿真） |
 | anthropic-ai-changing-ai-research-translation.md | How AI is changing AI research | Anthropic Research（2026-12-21） | AI 研发自动化 / 自动化等级 AL4 / 内部 AI 使用度量 / 人类监督位置 / 风险缓解投入 / 递归自我改进节奏（机构自报数据） |
 | arxiv-2612-32670-translation.md | Multi-Agent Reinforcement Learning for MLIR Compiler Optimization | arXiv:2612.32670 | MLIR 编译器自动调优 / 协作多智能体强化学习 / CTDE 共享评论家 / 图神经网络代价模型 / IREE 瓦片配置预测 |
 | arxiv-2612-34128-translation.md | A Data-Centric Perspective on the Lifecycle of Large Language Models | arXiv:2612.34128 | 数据中心化 LLM 全生命周期综述 / 数据基底 / 数据创建与选择 / 数据摄入策略 / 合成数据 / 智能体环境（ACM TIST 接收） |

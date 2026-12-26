@@ -10,7 +10,7 @@
 > **下游引用都是本文的冗余缓存：** 根 `README.md` / `README.en.md` 的 badge、`prompts/deep-research-tracker.md` 的去重清单、`references/AGENTS.md` 的概览表。
 > 新增/删除文章时，必须**同一次提交**更新本文 + 所有下游缓存。
 >
-> **当前规模：187 篇文章**。最近一次同步：2026-12-26。
+> **当前规模：188 篇文章**。最近一次同步：2026-12-26。
 
 ---
 
@@ -3826,7 +3826,28 @@ ho^*=0.5$）、自联想/异联想容量、存储效率 $pprox L/\ln 2$、多�
 - **抓取与档案说明**：`baoyu-url-to-markdown` 一次成功（未用 fallback），全文 55 KB + 14 图（webp）+ 封面 jpg；另存 `source.html` 与 JSON-LD 核对日期。图改名 `fig01..fig14.webp` + `cover.jpg` 归档于 `works/imgs/anthropic-ai-changing-ai-research/`。全文 3 个 chunk 并行 refined 逐译；脚本核对脚注 `[^1]`–`[^4]`、14 图、标题层级、外链一致；prompt 代码块保留英文原文；评审指出的 3 处硬伤已修（`in-person work`→「线下（面对面）工作」、`each person's own agent use`→「自身智能体使用量」、脚注 3「我们遗漏的空间」），六要素术语统一为「主动性（initiative）/ 职责授权（remit）/ 访问权（access）/ 上下文（context）/ 能力（capability）/ 决策权限（authority）」，containment 统一为「隔离」，并润色 2 处。
 - **未核对项（诚实记录）**：未逐句人工复核「零增写」；少量 ASCII 直引号与个别润色级措辞未逐一统一；原始内部数据不可获得，数字按原文照录未独立复算。
 
-## 🔍 观察项 / 候选材料（不计入 187 篇）
+### 188. 在 bank 级存内计算上刻画分组查询注意力
+
+- **原标题**：Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory
+- **作者**：Gunjan Jha、Anshul Jha、Jeeho Ryoo、Eugene John
+- **日期**：2026-12-19
+- **类型**：学术论文（硬件体系结构 / bank 级 PIM / GQA / MoE / 推理加速；命令级仿真）
+- **来源**：arXiv:2612.31869v1 [cs.AR]（11 页；正文 8 节 + Acknowledgment + References 43 条；12 图 4 表）
+- **译文**：[works/arxiv-2612-31869-translation.md](../works/arxiv-2612-31869-translation.md)
+- **原文**：https://arxiv.org/abs/2612.31869 · [HTML](https://arxiv.org/html/2612.31869v1)
+- **核心内容**：
+  - **问题**：既有 bank-level PIM（AttAcc、DCC）只用 MHA 评估；现实 LLM 采用 GQA（g 个 query head 共享 1 个 K/V head）与 MoE。本文在 DCC 的 Ramulator 2.0 命令级仿真上把 attention tiling 扩展到 GQA，分离硬件固有成本与数据映射成本。
+  - **关键阈值**：GQA 成本更取决于每设备持有的 K/V 头数（乘 batch）而非组大小 g；当 K/V 头多到占满 16 个 PIM 组时 attention 耗时与 MHA 相差 ≤9%；更少时短上下文必然 MAC 受限（利用率 67%/22%），长上下文必然查询复制，tuned mapping 最多比 fixed 快 2.01×。
+  - **映射规则与预测器**：从最佳 tiling 结构推出无副本映射规则——32 个 GQA kernel 形状 32/32 命中最佳，315 个端到端推理表 73% 命中、平均达最佳 98.6%（优于 fixed 82.2% 与含 g 重训预测器 94.4%）；DCC 的 MHA 训练 XGBoost 预测器在 GQA kernel 上仅 46% 选最佳，g 必须进特征且需密集 profiling。
+  - **端到端与 MoE**：GQA 降低的是 PIM 端到端加速上界而非效率（AttAcc Base+DCC 1.50→1.34×，≥89% 增益来自把 QKV 生成/投影放上 PIM，而非 attention 映射）；MoE 专家层仅每 expert ≤4–8 token 时从 PIM 获益；相对复用 K/V 数据的 GPU 下界，PIM 在 MQA 下全面落后（0.21–0.91×）。
+  - **表格**：Table 1 仿真系统时序；Table 2 模型规格（GPT-3 13B、LLaMA 65B、Llama-3-70B、Mixtral-8x7B、Qwen2.5-72B）；Table 3 逐 (g,L) 最佳 tiling；Table 4 DCC 预测器在 GQA 形状上的表现。
+- **技术价值**：中偏高（体系结构刻画与评测，非新硬件/新算法；阈值判据、无副本映射规则与对 AttAcc/Duplex 对立判断的修正有实质新意；单模拟器/单架构族参数化扫描）
+- **为何收录**：仓库已有模拟 CIM（#133 3D-NAND-CIM）、DRAM-PU 数制（#176 PolyPUM）、HBF-HBM 异构内存与专家迁移（#175）、KV 缓存卸载（#162 MFlashKV、#167 KVCC）、2.5D chiplet/晶圆级/光计算/量子存储等，但缺 HBM-PIM / bank-level DRAM PIM 具体架构（AttAcc、Samsung HBM-PIM）、PIM 编译器数据映射（DCC tiling search）与 GQA/MoE 适配性。本文提供「K/V 并行度 16 阈值」「g 必须为编译器特征」「层放置优先于映射」等可引用判据，与 #175 在 MoE 层交叉互补而非重复；属「硬件基础设施 + 推理优化」支线。
+- **反向理由（一并记录）**：(1) **纯仿真无实测无硅验证**——全部结论依赖 DCC 仿真器（AttAcc/HBM-PIM 后端 + A100 性能模型），GPU 基线为两种解析模型，作者自承真实 GPU 介于其间，绝对加速比（4.5–5.6×、1.50× 等）不可直接外推；(2) **模型/形状覆盖有限**——端到端仅 5 类模型，d_head 固定 128、FP16、5 台 16 GB HBM3，未覆盖 FP8/FP4、MLA/稀疏注意力、>4096 长上下文；(3) **未指明开源**——无代码/数据链接，复现需自建 DCC 仿真链路；(4) **原文表述含糊**——V-C「表 IV 以两种版本应用」与随后三组配置表述含糊，译文照译；Table 4 的 %of-best 与 Subopt. 看似反直觉（对应不同子集）；(5) **写作合规披露**——致谢明示 Claude 润色文字并编写绘图脚本（作者负责代码/数据/文本），译文原样保留；(6) **定位**——与仓库主线（模型/训练/对齐/数据）弱相关，强相关为硬件基础设施 + 推理优化支线。
+- **抓取与档案说明**：`baoyu-url-to-markdown` 抓 abs 页成功（未用 fallback）；arXiv HTML（LaTeXML 266 KB）+ 11 页 PDF 重建 `source-full.md`。修复 `build_source.js`：`TABLE I:` 原先匹配到 `TABLE` 中 `L` 得 50，改为剥离 `TABLE`/`Table` 前缀后转罗马数字（Table 1–4 正确）；12 图（11 SVG + fig07 PNG）按正文图序重命名归档于 `works/imgs/arxiv-2612-31869/`。全文 3 个 chunk 并行 refined 逐译；核对 44 处引用、12 图、4 表行数一致、关键数字一致；评审 2 处硬伤已修（V-B「全部调优分块」→「全部分块」；V-C「形状态」→「形状」），摘要/III-E 润色 3 处（PIM 组（bank 分组）、最多快 2.01×、覆盖任何路由）。43 条参考文献保留英文原文。
+- **未核对项（诚实记录）**：未逐句人工复核「零增写」；表题在正文「表 1/表 2」与「表 III/表 IV」及 `**Table 3**` 之间存在体例混用；少量中英混用（attention/kernel/inference 模式）未逐一统一；表格数字按原文照录未独立复算；无代码环境未复现其仿真。
+
+## 🔍 观察项 / 候选材料（不计入 188 篇）
 
 | 候选                                             | 类型         | 去向   | 角度 / 为何只做观察项                                                                                                                                                                                                                                    | 原文                                                                                                                                                                                              |
 | ------------------------------------------------ | ------------ | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

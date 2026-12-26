@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（185 篇）
+### 翻译作品（186 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 在 bank 级存内计算上刻画分组查询注意力 | 学术论文（bank 级 PIM / GQA / MoE / 数据映射与编译 / LLM 推理加速；仿真） | 2026-12-19 | [works/arxiv-2612-31869-translation.md](works/arxiv-2612-31869-translation.md) |
 | AI 如何改变 AI 研究 | 官方研究报告（内部 AI 使用度量 / AI 研发自动化 / 递归自我改进节奏；边界材料） | 2026-12-21 | [works/anthropic-ai-changing-ai-research-translation.md](works/anthropic-ai-changing-ai-research-translation.md) |
 | 面向 MLIR 编译器优化的多智能体强化学习 | 学术论文（MLIR 编译器自动调优 / 协作多智能体强化学习 / 图神经网络代价模型 / 瓦片配置预测） | 2026-12-19 | [works/arxiv-2612-32670-translation.md](works/arxiv-2612-32670-translation.md) |
 | 以大语言模型生命周期为中心的数据视角 | 学术综述（数据中心化 LLM 全生命周期 / 数据基底-创建选择-摄入策略 / 合成数据 / 智能体环境） | 2026-12-21 | [works/arxiv-2612-34128-translation.md](works/arxiv-2612-34128-translation.md) |
