@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（184 篇）
+### 翻译作品（185 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| AI 如何改变 AI 研究 | 官方研究报告（内部 AI 使用度量 / AI 研发自动化 / 递归自我改进节奏；边界材料） | 2026-12-21 | [works/anthropic-ai-changing-ai-research-translation.md](works/anthropic-ai-changing-ai-research-translation.md) |
 | 面向 MLIR 编译器优化的多智能体强化学习 | 学术论文（MLIR 编译器自动调优 / 协作多智能体强化学习 / 图神经网络代价模型 / 瓦片配置预测） | 2026-12-19 | [works/arxiv-2612-32670-translation.md](works/arxiv-2612-32670-translation.md) |
 | 以大语言模型生命周期为中心的数据视角 | 学术综述（数据中心化 LLM 全生命周期 / 数据基底-创建选择-摄入策略 / 合成数据 / 智能体环境） | 2026-12-21 | [works/arxiv-2612-34128-translation.md](works/arxiv-2612-34128-translation.md) |
 | 一种面向大语言模型推理的可扩展光计算架构 | 学术论文（光计算 / 多芯片 WDM / LLM 推理加速 / 读出校准与系统建模；仿真） | 2026-12-20 | [works/arxiv-2612-33469-translation.md](works/arxiv-2612-33469-translation.md) |
