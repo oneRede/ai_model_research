@@ -46,10 +46,11 @@ ai_application_research/
 
 ## 📚 收录内容
 
-### 翻译作品（186 篇）
+### 翻译作品（187 篇）
 
 | 标题 | 类型 | 发布日期 | 译文 |
 |------|------|---------|------|
+| 大语言模型中上位性电路的进化搜索 | 学术论文（机制可解释性 / 电路发现 / 进化搜索 / 适应度景观与上位性） | 2026-12-21 | [works/arxiv-2612-35760-translation.md](works/arxiv-2612-35760-translation.md) |
 | 在 bank 级存内计算上刻画分组查询注意力 | 学术论文（bank 级 PIM / GQA / MoE / 数据映射与编译 / LLM 推理加速；仿真） | 2026-12-19 | [works/arxiv-2612-31869-translation.md](works/arxiv-2612-31869-translation.md) |
 | AI 如何改变 AI 研究 | 官方研究报告（内部 AI 使用度量 / AI 研发自动化 / 递归自我改进节奏；边界材料） | 2026-12-21 | [works/anthropic-ai-changing-ai-research-translation.md](works/anthropic-ai-changing-ai-research-translation.md) |
 | 面向 MLIR 编译器优化的多智能体强化学习 | 学术论文（MLIR 编译器自动调优 / 协作多智能体强化学习 / 图神经网络代价模型 / 瓦片配置预测） | 2026-12-19 | [works/arxiv-2612-32670-translation.md](works/arxiv-2612-32670-translation.md) |
